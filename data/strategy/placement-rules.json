@@ -1,0 +1,1337 @@
+{
+ "about": "Placement, spell and trade rules from public guides, as trigger -> action -> reason. Complements data/arena-tactics.json (geometry) and data/counters.json (per-card counters).",
+ "built": "2026-12-20",
+ "by": "strategy research agent (web, public pages only; facts reworded)",
+ "grid": "X 0-18 from the left wall, Y 0-32 from MY back wall (data/arena-tactics.md). Left-lane numbers; right lane X -> 18 - X.",
+ "confidence": "high = 2+ sources or numbers that match data/card-mechanics.json; medium = one good source; low = sources disagree or unverified",
+ "levels": "numbers quoted from guides are Level 11 unless noted; our bot plays ~L3-5 cards vs ~L6 enemies (outbox/2026-12-20-card-mechanics.md)",
+ "rules": [
+  {
+   "id": "centre-building-vs-building-targeter",
+   "category": "defence",
+   "trigger": {
+    "enemy": [
+     "Hog Rider",
+     "Giant",
+     "Battle Ram",
+     "Ram Rider",
+     "Royal Hogs",
+     "Golem",
+     "Electro Giant",
+     "Goblin Giant",
+     "Elixir Golem",
+     "Wall Breakers"
+    ]
+   },
+   "action": {
+    "card": [
+     "Cannon",
+     "Tesla",
+     "Goblin Cage",
+     "Tombstone",
+     "Bomb Tower",
+     "Inferno Tower",
+     "Goblin Hut",
+     "Barbarian Hut"
+    ],
+    "spot": "middle of my half, between the towers, close enough that the attacker reaches it before my tower (\"4-3\": about 4 tiles below the river, 3 tiles in from the tower)",
+    "tiles": "~4 from river, ~3 inside the tower column",
+    "grid_left_lane": [
+     9,
+     10
+    ],
+    "timing": "fast ones (Hog, Ram Rider, Royal Hogs): the moment they land past the river; slow tanks: as they cross the bridge. Never after it locks on my tower, never ~5 s early (Earthquake/Fireball time, lifetime lost)."
+   },
+   "reason": "A buildings-only attacker goes for the nearest building; in the middle both Princess Towers shoot it while it hits the building.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-hog-cycle-deck",
+    "https://trophycoach.com/guides/how-to-counter-beatdown-decks",
+    "https://trophycoach.com/guides/arena-4-best-deck-guide",
+    "data/arena-tactics.json (ours)"
+   ],
+   "confidence": "high",
+   "arena_tactic": "centre-pull-building (4-3 plant)"
+  },
+  {
+   "id": "building-too-early-vs-earthquake",
+   "category": "defence",
+   "trigger": {
+    "enemy": [
+     "Hog Rider",
+     "Royal Hogs"
+    ],
+    "their_deck_has": [
+     "Earthquake"
+    ]
+   },
+   "action": {
+    "card": [
+     "Cannon",
+     "Tesla",
+     "Goblin Cage",
+     "Tombstone",
+     "Bomb Tower",
+     "Inferno Tower",
+     "Goblin Hut",
+     "Barbarian Hut"
+    ],
+    "spot": "same centre spot, but only after the attacker has crossed the river; keep a troop answer too"
+   },
+   "reason": "Earthquake (3 elixir) knocks a fresh building down in the same push; a building alone is not enough vs Hog/Royal Hogs + Earthquake.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-hog-cycle-deck",
+    "https://trophycoach.com/guides/how-to-counter-royal-hogs-deck",
+    "https://trophycoach.com/guides/how-to-read-opponent-deck-clash-royale"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "building-misplaced-corner",
+   "category": "defence",
+   "trigger": {
+    "enemy": [
+     "Giant",
+     "Battle Ram",
+     "Hog Rider",
+     "Royal Hogs"
+    ]
+   },
+   "action": {
+    "card": [
+     "Cannon",
+     "Tesla",
+     "Goblin Cage",
+     "Tombstone",
+     "Bomb Tower",
+     "Inferno Tower",
+     "Goblin Hut",
+     "Barbarian Hut"
+    ],
+    "spot": "NOT in the corner or deep near the King: buildings there are ignored (the attacker reaches the Princess Tower first); not far to one side vs Royal Hogs (only that pair turns)"
+   },
+   "reason": "Common low-trophy mistake from the arena guides.",
+   "sources": [
+    "https://trophycoach.com/guides/arena-4-best-deck-guide",
+    "https://trophycoach.com/guides/how-to-counter-royal-hogs-deck"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "hog-one-card-answer",
+   "category": "defence",
+   "trigger": {
+    "enemy": [
+     "Hog Rider"
+    ]
+   },
+   "action": {
+    "card": [
+     "Cannon",
+     "Tesla",
+     "Goblin Cage",
+     "Mini P.E.K.K.A",
+     "Skeleton Army",
+     "Goblin Gang",
+     "Inferno Tower",
+     "Tornado"
+    ],
+    "spot": "building in the centre spot, or the troop in its path just after it lands; Tornado drags it to the King"
+   },
+   "reason": "Hog never hits troops, so one cheap card should stop it; spend <= 4 elixir per Hog. Valkyrie, The Log, Fireball, Zap, Arrows, Musketeer, Princess and Firecracker do NOT stop it alone; Knight, Archers, Dart Goblin need a partner.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-hog-cycle-deck",
+    "https://trophycoach.com/guides/arena-7-best-deck-guide"
+   ],
+   "confidence": "high",
+   "note": "Our deck answer: Mini P.E.K.K.A in its path (two hits + tower kill it). Skeletons in its path also work if in the deck."
+  },
+  {
+   "id": "mini-pekka-skeletons",
+   "category": "defence",
+   "trigger": {
+    "enemy": [
+     "Mini P.E.K.K.A"
+    ]
+   },
+   "action": {
+    "card": [
+     "Skeletons",
+     "Goblins",
+     "Spear Goblins",
+     "Skeleton Army"
+    ],
+    "spot": "a cheap swarm right on/around it as it reaches my side"
+   },
+   "reason": "Single-target slow hitter: 1-3 elixir of swarm wins the trade (+3 with Skeletons). Do not answer it with a big card.",
+   "sources": [
+    "https://trophycoach.com/guides/arena-5-best-deck-guide",
+    "https://trophycoach.com/guides/elixir-management-mastery-guide"
+   ],
+   "confidence": "high",
+   "note": "Our deck: Spear Goblins / Archers placed around it + tower; Minions also safe (it cannot hit air)."
+  },
+  {
+   "id": "mega-knight-inside-or-bait-jump",
+   "category": "defence",
+   "trigger": {
+    "enemy": [
+     "Mega Knight"
+    ]
+   },
+   "action": {
+    "card": [
+     "Knight",
+     "Valkyrie",
+     "Mini P.E.K.K.A",
+     "P.E.K.K.A",
+     "Inferno Tower",
+     "Inferno Dragon",
+     "Minion Horde",
+     "Skeletons"
+    ],
+    "spot": "defender within 3.5 tiles of it (it swings instead of jumping), or 1-elixir Skeletons ~4 tiles in front to soak the jump, then the real defender where it lands",
+    "tiles": "inside 3.5, or bait at ~4"
+   },
+   "reason": "Its jump hits 3.5-5 tiles away for ~2x damage (537 at L11); a Musketeer or Wizard placed ~4 tiles away eats it. Do not drop swarms before it lands (deploy splash).",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-mega-knight-deck"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "bandit-close",
+   "category": "defence",
+   "trigger": {
+    "enemy": [
+     "Bandit"
+    ]
+   },
+   "action": {
+    "card": [
+     "Mini P.E.K.K.A",
+     "Knight",
+     "Skeleton Army"
+    ],
+    "spot": "directly in front of it, within 3.5 tiles",
+    "tiles": "< 3.5"
+   },
+   "reason": "Her dash triggers on targets 3.5-6 tiles away, deals 389 and she cannot be hit mid-dash.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "prince-before-charge",
+   "category": "defence",
+   "trigger": {
+    "enemy": [
+     "Prince"
+    ]
+   },
+   "action": {
+    "card": [
+     "Skeleton Army",
+     "Goblin Gang",
+     "Mini P.E.K.K.A",
+     "Knight",
+     "Skeletons"
+    ],
+    "spot": "in front of it as it crosses the bridge, before it has walked 2.5 tiles unstopped",
+    "tiles": "< 2.5 tiles of its run"
+   },
+   "reason": "After 2.5 tiles its next hit doubles (783 at L11); a late swarm takes the charged hit. Stuns (Zap, Ice/Electro Spirit) reset the charge but do not kill.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-prince-dark-prince-double-prince-decks"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "dark-prince-knight",
+   "category": "defence",
+   "trigger": {
+    "enemy": [
+     "Dark Prince"
+    ]
+   },
+   "action": {
+    "card": [
+     "Knight",
+     "Dark Prince",
+     "Mini P.E.K.K.A"
+    ],
+    "spot": "Knight in its path early; swarms AROUND it, never in its path"
+   },
+   "reason": "Dark Prince charges after 3 tiles for a 532 splash hit and has a 240 shield; splash clears skeletons in a line. Knight outlasts it.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-prince-dark-prince-double-prince-decks"
+   ],
+   "confidence": "high",
+   "note": "Our logs: vs Dark Prince our win rate is 32% (25 matches) and the bot answered with Knight only 4 of 46 times."
+  },
+  {
+   "id": "ram-before-bridge",
+   "category": "defence",
+   "trigger": {
+    "enemy": [
+     "Battle Ram"
+    ]
+   },
+   "action": {
+    "card": [
+     "Cannon",
+     "Tesla",
+     "Tombstone",
+     "Bomb Tower",
+     "Inferno Tower",
+     "Mini P.E.K.K.A",
+     "Skeleton Army",
+     "Barbarians"
+    ],
+    "spot": "building in the centre as the Ram reaches the bridge (sight 6.5 tiles); a Valkyrie/Wizard beside it for the 2 Barbarians that pop out"
+   },
+   "reason": "Once the Ram locks on the tower it will not turn; Knight, Valkyrie and Skeletons alone do not stop it.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck",
+    "https://trophycoach.com/guides/arena-4-best-deck-guide"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ram-stun-timing",
+   "category": "defence",
+   "trigger": {
+    "enemy": [
+     "Battle Ram",
+     "Ram Rider"
+    ]
+   },
+   "action": {
+    "card": [
+     "Zap",
+     "Electro Wizard",
+     "Electro Spirit",
+     "Ice Spirit"
+    ],
+    "spot": "stun as the charge STARTS, with the building/defender already down"
+   },
+   "reason": "An early stun lets it charge again.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "balloon-building-before-river",
+   "category": "defence",
+   "trigger": {
+    "enemy": [
+     "Balloon"
+    ]
+   },
+   "action": {
+    "card": [
+     "Tesla",
+     "Inferno Tower",
+     "Goblin Hut",
+     "Bomb Tower",
+     "Cannon",
+     "Goblin Cage",
+     "Tombstone"
+    ],
+    "spot": "building placed BEFORE the Balloon crosses the river, slightly toward the threatened lane; air shooters (Musketeer, Archers, Minions, Electro Wizard, Dart Goblin) behind/beside the targeted tower"
+   },
+   "reason": "Balloon hits buildings for 640 per hit at L11 plus a 240 death bomb. A building after it locks on the tower does nothing. Cannon/Bomb Tower/Goblin Cage only draw it; add an air shooter. Keep two air answers > 6 tiles apart vs Freeze.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-balloon-deck",
+    "https://trophycoach.com/guides/arena-8-best-deck-guide"
+   ],
+   "confidence": "high",
+   "note": "Our logs: vs Balloon 3 wins / 8 losses. Tombstone and Goblin Cage are in our collection (L3)."
+  },
+  {
+   "id": "royal-hogs-centre-splash",
+   "category": "defence",
+   "trigger": {
+    "enemy": [
+     "Royal Hogs"
+    ]
+   },
+   "action": {
+    "card": [
+     "Valkyrie",
+     "Skeleton Army",
+     "Goblin Gang",
+     "Dark Prince",
+     "Bomb Tower",
+     "Wizard",
+     "Barbarians",
+     "Executioner",
+     "Bowler",
+     "Witch",
+     "Mega Knight"
+    ],
+    "spot": "troops in the pair's path right after the river jump (Barbarians centred on the pack); a building in the centre right after they appear"
+   },
+   "reason": "4 hogs x 837 HP (L11): Arrows/Zap cannot kill a hog, Inferno Tower locks one hog. Keep the defence <= 5 elixir; let one pair through if stopping it costs more, unless that pair would kill the tower.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-royal-hogs-deck",
+    "https://trophycoach.com/guides/arena-7-best-deck-guide"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "xbow-tank-at-river",
+   "category": "defence",
+   "trigger": {
+    "enemy": [
+     "X-Bow"
+    ]
+   },
+   "action": {
+    "card": [
+     "Knight",
+     "Valkyrie",
+     "Giant",
+     "Mega Knight",
+     "P.E.K.K.A",
+     "Ice Golem",
+     "Skeletons",
+     "Ice Spirit"
+    ],
+    "spot": "a tank in its lane at the river during its 3.5 s deploy (anything closer than my tower takes the lock), or a building in the middle a few tiles back"
+   },
+   "reason": "X-Bow range 11.5 tiles hits my tower from the river; it keeps its target until that target dies. Then kill it: Mini P.E.K.K.A 3 hits, Knight 8 swings. Fireball/Log/Arrows/Zap do not kill it.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-xbow-deck"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "elixir-golem-ignore-blobs",
+   "category": "defence",
+   "trigger": {
+    "enemy": [
+     "Elixir Golem"
+    ]
+   },
+   "action": {
+    "card": [
+     "Mini P.E.K.K.A",
+     "Inferno Tower",
+     "Goblin Cage"
+    ],
+    "spot": "kill the Golem, let the towers finish the small pieces"
+   },
+   "reason": "Killing an Elixir Golem hands the defender 4 elixir in total; do not spend a card on each blob.",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide",
+    "https://trophycoach.com/guides/how-to-counter-beatdown-decks"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "golem-building-centre-late",
+   "category": "defence",
+   "trigger": {
+    "enemy": [
+     "Golem",
+     "Giant"
+    ]
+   },
+   "action": {
+    "card": [
+     "Inferno Tower",
+     "Cannon",
+     "Tombstone",
+     "Goblin Cage"
+    ],
+    "spot": "centre building as the tank crosses the bridge; never two defenders inside one Lightning/Fireball radius"
+   },
+   "reason": "Earlier = less lifetime + invites Lightning; hit the support (Night Witch, Baby Dragon) before the tank; tank killer only after the support is split off.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-beatdown-decks",
+    "https://trophycoach.com/guides/giant-guide"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "giant-not-answered-by",
+   "category": "defence",
+   "trigger": {
+    "enemy": [
+     "Giant"
+    ]
+   },
+   "action": {
+    "card": [
+     "Mini P.E.K.K.A",
+     "P.E.K.K.A",
+     "Cannon",
+     "Goblin Cage",
+     "Inferno Tower",
+     "Skeleton Army",
+     "Minion Horde"
+    ],
+    "spot": "Mini P.E.K.K.A in its path at the bridge; ranged support goes for the Giant's support"
+   },
+   "reason": "Valkyrie, Mega Knight, Archers and all spells do not stop a Giant alone. Tombstone/Tesla/Knight/Minions/Musketeer are weak alone.",
+   "sources": [
+    "https://trophycoach.com/guides/giant-guide"
+   ],
+   "confidence": "high",
+   "note": "Our bot \"Held Mini PEKKA for their Giant\" already; learned-live says play it sooner."
+  },
+  {
+   "id": "witch-not-fireball",
+   "category": "spell",
+   "trigger": {
+    "enemy": [
+     "Witch",
+     "Wizard",
+     "Musketeer"
+    ]
+   },
+   "action": {
+    "card": [
+     "Mini P.E.K.K.A",
+     "Knight",
+     "Valkyrie",
+     "Minions",
+     "Fireball"
+    ],
+    "spot": "a troop on it; Fireball only if it also hits a second unit or the tower"
+   },
+   "reason": "Fireball does NOT kill Witch, Wizard or Musketeer at equal level (Musketeer left on 33 HP, Wizard 67 at L11).",
+   "sources": [
+    "https://trophycoach.com/guides/spell-cycling-strategy-guide",
+    "https://trophycoach.com/guides/arena-5-best-deck-guide",
+    "https://trophycoach.com/guides/arena-6-best-deck-guide",
+    "https://trophycoach.com/guides/arena-7-best-deck-guide"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "graveyard-splash-hold",
+   "category": "defence",
+   "trigger": {
+    "enemy": [
+     "Graveyard"
+    ]
+   },
+   "action": {
+    "card": [
+     "Valkyrie",
+     "Arrows",
+     "The Log",
+     "Poison",
+     "Wizard",
+     "Bowler"
+    ],
+    "spot": "splash/small spell on the skeletons near the tower"
+   },
+   "reason": "Save splash/small spell for Graveyard; do not commit tank killers on their side at 5 elixir.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-read-opponent-deck-clash-royale"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "goblin-barrel-log-landing",
+   "category": "spell",
+   "trigger": {
+    "enemy": [
+     "Goblin Barrel"
+    ]
+   },
+   "action": {
+    "card": [
+     "The Log",
+     "Arrows",
+     "Barbarian Barrel",
+     "Valkyrie",
+     "Skeleton Army",
+     "Zap"
+    ],
+    "spot": "Log started just behind the landing spot once the barrel is in the air; Arrows centred on the landing spot when Princess/Goblin Gang share the radius"
+   },
+   "reason": "Goblins swing 0.3 s after landing. Zap leaves them on 10 HP at equal level. Cannon/Inferno Tower do not stop the Barrel.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-logbait-deck",
+    "https://trophycoach.com/guides/arena-7-best-deck-guide"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "skeleton-barrel-after-burst",
+   "category": "spell",
+   "trigger": {
+    "enemy": [
+     "Skeleton Barrel"
+    ]
+   },
+   "action": {
+    "card": [
+     "The Log",
+     "Zap",
+     "Arrows",
+     "Archers",
+     "Dart Goblin",
+     "Bats",
+     "Electro Spirit",
+     "Ice Spirit"
+    ],
+    "spot": "shoot the barrel in the air with air hitters, or spell the drop after it bursts; never Log it in the air"
+   },
+   "reason": "The Log is ground only.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-logbait-deck"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ranged-behind-mini-tank",
+   "category": "defence",
+   "trigger": {
+    "situation": "defending with a mini-tank + ranged unit"
+   },
+   "action": {
+    "card": [
+     "Musketeer",
+     "Archers",
+     "Wizard",
+     "Electro Wizard",
+     "Magic Archer"
+    ],
+    "spot": "about 3 tiles behind my mini-tank; vs P.E.K.K.A/Mini P.E.K.K.A keep Musketeer behind the tower",
+    "tiles": "3 behind the tank"
+   },
+   "reason": "Keeps the shooter out of melee and splash while the tank holds; one P.E.K.K.A swing kills a Musketeer.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck",
+    "https://trophycoach.com/guides/arena-6-best-deck-guide"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "spread-vs-big-spells",
+   "category": "spell",
+   "trigger": {
+    "situation": "enemy has Fireball/Poison/Rocket/Lightning in cycle"
+   },
+   "action": {
+    "card": [
+     "Musketeer",
+     "Wizard",
+     "Archers",
+     "Electro Wizard"
+    ],
+    "spot": "keep two support units > 2.5 tiles apart (Fireball/Rocket radius ~2.5/2); Lightning hits 3 targets"
+   },
+   "reason": "One spell on two cards is the classic positive trade for the spell user.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck",
+    "https://trophycoach.com/guides/how-to-counter-logbait-deck",
+    "https://trophycoach.com/guides/how-to-counter-beatdown-decks"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "air-vs-ground-only",
+   "category": "defence",
+   "trigger": {
+    "enemy": [
+     "Mega Knight",
+     "P.E.K.K.A",
+     "Giant Skeleton",
+     "Golem",
+     "Valkyrie",
+     "X-Bow",
+     "Mortar"
+    ]
+   },
+   "action": {
+    "card": [
+     "Minions",
+     "Minion Horde",
+     "Mega Minion",
+     "Inferno Dragon",
+     "Baby Dragon",
+     "Bats"
+    ],
+    "spot": "air units on it once it is engaged"
+   },
+   "reason": "They cannot hit air; air pressure also punishes the other lane.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-mega-knight-deck",
+    "https://trophycoach.com/guides/how-to-counter-xbow-deck"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "king-activation-pull",
+   "category": "king",
+   "trigger": {
+    "enemy": [
+     "Knight",
+     "Mini P.E.K.K.A",
+     "P.E.K.K.A",
+     "Valkyrie",
+     "Mega Knight",
+     "Prince",
+     "Dark Prince",
+     "Bandit",
+     "Wizard",
+     "Witch",
+     "Bomber",
+     "Baby Dragon"
+    ]
+   },
+   "action": {
+    "card": [
+     "Knight",
+     "Archers",
+     "Spear Goblins",
+     "Skeletons",
+     "Ice Golem"
+    ],
+    "spot": "a cheap troop touching my King's corner on the attacked side, while the attacker is still ~5 tiles away"
+   },
+   "reason": "The attacker follows the bait into the King's reach and wakes the King; an awake King shoots for the rest of the match.",
+   "sources": [
+    "data/arena-tactics.json (ours)"
+   ],
+   "confidence": "medium",
+   "arena_tactic": "king-activation-bait",
+   "note": "The trophycoach pages read here do not cover King activation; the geometry is ours (arena-tactics, card-mechanics king zone)."
+  },
+  {
+   "id": "tornado-king",
+   "category": "king",
+   "trigger": {
+    "enemy": [
+     "Hog Rider",
+     "Balloon",
+     "Miner",
+     "Ram Rider",
+     "Electro Wizard"
+    ]
+   },
+   "action": {
+    "card": [
+     "Tornado"
+    ],
+    "spot": "Tornado on the attacker so it is dragged over the King's range"
+   },
+   "reason": "Tornado (5.5-tile radius, ~2 s pull) moves troops onto the King and wakes it.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-hog-cycle-deck",
+    "https://trophycoach.com/guides/how-to-counter-balloon-deck",
+    "data/arena-tactics.json (ours)"
+   ],
+   "confidence": "high",
+   "arena_tactic": "tornado-king-activation (if a deck has Tornado)"
+  },
+  {
+   "id": "never-wake-their-king",
+   "category": "king",
+   "trigger": {
+    "situation": "both enemy Princess Towers standing"
+   },
+   "action": {
+    "card": [
+     "Fireball",
+     "Arrows",
+     "Rocket",
+     "Lightning",
+     "The Log",
+     "Zap",
+     "Earthquake"
+    ],
+    "spot": "no spell that touches their King; never roll the Log up the middle"
+   },
+   "reason": "Damage on their King wakes it and gives them a third shooting tower.",
+   "sources": [
+    "data/arena-tactics.json (ours)"
+   ],
+   "confidence": "high",
+   "arena_tactic": "no-waking-their-king"
+  },
+  {
+   "id": "tank-from-back-single",
+   "category": "attack",
+   "trigger": {
+    "situation": "single elixir, no lead, own slow tank in hand"
+   },
+   "action": {
+    "card": [
+     "Giant",
+     "Golem",
+     "Electro Giant",
+     "Goblin Giant",
+     "Lava Hound"
+    ],
+    "spot": "behind my King / back corner of the lane, not at the bridge",
+    "grid_left_lane": [
+     3.5,
+     1.5
+    ],
+    "timing": "at 10 elixir right after they spend, or with an elixir lead"
+   },
+   "reason": "At the bridge in single elixir it arrives alone and is defended cheaply.",
+   "sources": [
+    "https://trophycoach.com/guides/giant-guide",
+    "https://trophycoach.com/guides/how-to-play-beatdown-decks",
+    "https://trophycoach.com/guides/arena-4-best-deck-guide",
+    "https://trophycoach.com/guides/arena-5-best-deck-guide"
+   ],
+   "confidence": "medium",
+   "arena_tactic": "slow-tank-from-the-back",
+   "note": "Our logs disagree partly: our bridge Giants in single elixir won 48 of 68, back Giants 51 of 91. Most bridge Giants were counter-pushes after a defence, which the guides also allow (next rule)."
+  },
+  {
+   "id": "tank-at-bridge-counterpush",
+   "category": "attack",
+   "trigger": {
+    "situation": "they just spent 7+ on defence, or 5+ in the other lane"
+   },
+   "action": {
+    "card": [
+     "Giant"
+    ],
+    "spot": "at the bridge with ONE support behind it",
+    "grid_left_lane": [
+     3.5,
+     14.5
+    ]
+   },
+   "reason": "They cannot answer a bridge tank with 0-3 elixir.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-play-beatdown-decks",
+    "https://trophycoach.com/guides/giant-guide"
+   ],
+   "confidence": "high",
+   "arena_tactic": "bridge-spam"
+  },
+  {
+   "id": "support-when-tank-at-river",
+   "category": "attack",
+   "trigger": {
+    "situation": "my tank walking from the back"
+   },
+   "action": {
+    "card": [
+     "Musketeer",
+     "Archers",
+     "Minions",
+     "Wizard",
+     "Baby Dragon",
+     "Night Witch",
+     "Mega Minion"
+    ],
+    "spot": "behind the tank at the bridge as the tank reaches the river (2-3 tiles behind its feet), 1-2 cards then stop; keep a cheap defender and the small spell back",
+    "tiles": "2-3 behind the tank"
+   },
+   "reason": "Support placed while the tank is still at the back walks ahead and dies first; 9+ elixir in one lane invites a counter in the other.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-play-beatdown-decks",
+    "https://trophycoach.com/guides/giant-guide",
+    "data/arena-tactics.json (ours)"
+   ],
+   "confidence": "high",
+   "arena_tactic": "support-behind-tank"
+  },
+  {
+   "id": "tank-killer-for-their-answer",
+   "category": "attack",
+   "trigger": {
+    "situation": "my Giant push, they answer with Mini P.E.K.K.A / Inferno / swarm"
+   },
+   "action": {
+    "card": [
+     "Mini P.E.K.K.A",
+     "Arrows",
+     "Zap",
+     "Fireball"
+    ],
+    "spot": "hold the small spell for the swarm, the tank killer/stun for their tank killer (reset Inferno Tower at its top step)"
+   },
+   "reason": "Protecting the tank is the push; Lightning/Fireball on cheap troops wastes it.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-play-beatdown-decks"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "bridge-spam-split",
+   "category": "attack",
+   "trigger": {
+    "situation": "they spent 7+ behind their King or 5+ in one lane"
+   },
+   "action": {
+    "card": [
+     "Hog Rider",
+     "Battle Ram",
+     "Royal Hogs",
+     "Bandit",
+     "Ram Rider",
+     "Dark Prince",
+     "Prince"
+    ],
+    "spot": "at the bridge of the OTHER lane, immediately"
+   },
+   "reason": "With <= 3 elixir they must take damage or answer badly.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck",
+    "https://trophycoach.com/guides/how-to-counter-beatdown-decks",
+    "https://trophycoach.com/guides/how-to-counter-xbow-deck",
+    "https://trophycoach.com/guides/arena-6-best-deck-guide"
+   ],
+   "confidence": "high",
+   "arena_tactic": "opposite-lane-punish"
+  },
+  {
+   "id": "royal-hogs-split",
+   "category": "attack",
+   "trigger": {
+    "situation": "own Royal Hogs, both their towers up"
+   },
+   "action": {
+    "card": [
+     "Royal Hogs"
+    ],
+    "spot": "middle of my side at the last row before the river (2 per lane)",
+    "grid_left_lane": [
+     9,
+     14.5
+    ]
+   },
+   "reason": "One Log/Arrows/building cannot stop all four.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-royal-hogs-deck",
+    "data/arena-tactics.json (ours)"
+   ],
+   "confidence": "medium",
+   "arena_tactic": "split-royal-hogs"
+  },
+  {
+   "id": "barrel-after-small-spell",
+   "category": "attack",
+   "trigger": {
+    "situation": "their small spell (Log/Zap/Arrows) just used"
+   },
+   "action": {
+    "card": [
+     "Goblin Barrel",
+     "Graveyard",
+     "Skeleton Barrel"
+    ],
+    "spot": "on the tower"
+   },
+   "reason": "The spell cannot come back for 4 more of their plays.",
+   "sources": [
+    "https://trophycoach.com/guides/arena-6-best-deck-guide",
+    "https://trophycoach.com/guides/arena-7-best-deck-guide",
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "hog-after-building",
+   "category": "attack",
+   "trigger": {
+    "situation": "their building / Hog answer just used"
+   },
+   "action": {
+    "card": [
+     "Hog Rider",
+     "Battle Ram",
+     "Ram Rider"
+    ],
+    "spot": "at the bridge"
+   },
+   "reason": "Sequence the win condition after the card that answers it leaves their hand.",
+   "sources": [
+    "https://trophycoach.com/guides/arena-6-best-deck-guide",
+    "https://trophycoach.com/guides/arena-7-best-deck-guide",
+    "https://trophycoach.com/guides/elixir-management-mastery-guide"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "spell-value-test",
+   "category": "spell",
+   "trigger": {
+    "situation": "any spell"
+   },
+   "action": {
+    "card": [
+     "Fireball",
+     "Arrows",
+     "Zap",
+     "The Log",
+     "Rocket",
+     "Lightning",
+     "Poison"
+    ],
+    "spot": "cast only when the elixir of troops it kills (+ tower damage) beats its cost; Fireball should take 4+ elixir"
+   },
+   "reason": "Spells do reduced damage to Crown Towers (Fireball 159, Log 35, Rocket 342 at L11).",
+   "sources": [
+    "https://trophycoach.com/guides/spell-cycling-strategy-guide"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "log-on-princess-goblin-gang",
+   "category": "spell",
+   "trigger": {
+    "enemy": [
+     "Princess",
+     "Goblin Gang",
+     "Dart Goblin",
+     "Goblins",
+     "Spear Goblins"
+    ]
+   },
+   "action": {
+    "card": [
+     "The Log"
+    ],
+    "spot": "roll from behind the pack"
+   },
+   "reason": "Log (268 L11) kills Princess (261), Dart Goblin, Goblin Gang; NOT Archers or Firecracker (304). Vs bait decks, save it for the Barrel and answer Gang/Princess with troops/Fireball.",
+   "sources": [
+    "https://trophycoach.com/guides/spell-cycling-strategy-guide",
+    "https://trophycoach.com/guides/how-to-counter-logbait-deck"
+   ],
+   "confidence": "high",
+   "note": "Sources disagree on Log vs Princess: spell guide says Log kills her; bait guide says do not Log her in a bait deck (save it). Both true: depends on Goblin Barrel in their deck."
+  },
+  {
+   "id": "arrows-on-swarm-pairs",
+   "category": "spell",
+   "trigger": {
+    "enemy": [
+     "Minions",
+     "Minion Horde",
+     "Goblins",
+     "Spear Goblins",
+     "Archers",
+     "Bats",
+     "Skeleton Army",
+     "Princess",
+     "Goblin Gang",
+     "Electro Spirit"
+    ]
+   },
+   "action": {
+    "card": [
+     "Arrows"
+    ],
+    "spot": "centre the 4-tile circle on two or more of them"
+   },
+   "reason": "Arrows (366 L11) is the only small spell that kills Minion Horde; kills Archers (304), Goblins (202), Electro Spirit (215). Vs Goblin Barrel decks keep it for the Barrel.",
+   "sources": [
+    "https://trophycoach.com/guides/spell-cycling-strategy-guide",
+    "https://trophycoach.com/guides/how-to-counter-logbait-deck",
+    "https://trophycoach.com/guides/how-to-counter-xbow-deck",
+    "data/card-mechanics.json (ours, from RoyaleAPI cr-api-data)"
+   ],
+   "confidence": "high",
+   "note": "At our levels (Arrows L5 = 210) it still kills Goblins/Minions/Spear Goblins/Bats at L6-7, Archers up to L7 (outbox/2026-12-20-card-mechanics.md)."
+  },
+  {
+   "id": "zap-limits",
+   "category": "spell",
+   "trigger": {
+    "enemy": [
+     "Goblins",
+     "Minions",
+     "Archers",
+     "Inferno Tower",
+     "Inferno Dragon",
+     "Sparky"
+    ]
+   },
+   "action": {
+    "card": [
+     "Zap"
+    ],
+    "spot": "reset Inferno/charges at the top of the ramp; do not count on it to kill Goblins/Minions at equal level"
+   },
+   "reason": "Zap 192 vs Goblin 202, Minion 230.",
+   "sources": [
+    "https://trophycoach.com/guides/spell-cycling-strategy-guide",
+    "https://trophycoach.com/guides/how-to-counter-logbait-deck"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "no-spell-on-lone-cheap",
+   "category": "spell",
+   "trigger": {
+    "situation": "lone Skeletons, lone Musketeer in the open, lone Goblin Gang"
+   },
+   "action": {
+    "card": [
+     "Fireball",
+     "Arrows",
+     "The Log"
+    ],
+    "spot": "do not cast; answer with a troop"
+   },
+   "reason": "Negative trade; keeps the spell for the Barrel/swarm that matters.",
+   "sources": [
+    "https://trophycoach.com/guides/spell-cycling-strategy-guide",
+    "https://trophycoach.com/guides/how-to-counter-logbait-deck",
+    "https://trophycoach.com/guides/arena-7-best-deck-guide"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "rocket-finish",
+   "category": "spell",
+   "trigger": {
+    "situation": "enemy tower HP <= spell tower damage"
+   },
+   "action": {
+    "card": [
+     "Rocket",
+     "Lightning",
+     "Fireball",
+     "The Log",
+     "Arrows",
+     "Zap"
+    ],
+    "spot": "on the tower now"
+   },
+   "reason": "Finishing thresholds at L11: Rocket 342, Lightning 265, Fireball 159, Log 35.",
+   "sources": [
+    "https://trophycoach.com/guides/spell-cycling-strategy-guide",
+    "https://trophycoach.com/guides/how-to-counter-xbow-deck"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "freeze-earlier-building",
+   "category": "defence",
+   "trigger": {
+    "situation": "their Freeze seen"
+   },
+   "action": {
+    "card": [
+     "Cannon",
+     "Tesla",
+     "Goblin Cage",
+     "Tombstone",
+     "Bomb Tower",
+     "Inferno Tower",
+     "Goblin Hut",
+     "Barbarian Hut"
+    ],
+    "spot": "place the defensive building a bit earlier than usual"
+   },
+   "reason": "A frozen defence lets the attacker land extra hits.",
+   "sources": [
+    "https://trophycoach.com/guides/arena-8-best-deck-guide"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "trade-cannon-vs-hog-rider",
+   "category": "trade",
+   "trigger": {
+    "enemy": [
+     "Hog Rider"
+    ]
+   },
+   "action": {
+    "card": [
+     "Cannon"
+    ],
+    "spot": "standard defence spot for the pair"
+   },
+   "reason": "elixir trade +1 for the defender",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide",
+    "https://trophycoach.com/guides/how-to-counter-prince-dark-prince-double-prince-decks",
+    "https://trophycoach.com/guides/how-to-counter-balloon-deck"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "trade-knight-vs-mega-knight",
+   "category": "trade",
+   "trigger": {
+    "enemy": [
+     "Mega Knight"
+    ]
+   },
+   "action": {
+    "card": [
+     "Knight"
+    ],
+    "spot": "standard defence spot for the pair"
+   },
+   "reason": "elixir trade +4 for the defender",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide",
+    "https://trophycoach.com/guides/how-to-counter-prince-dark-prince-double-prince-decks",
+    "https://trophycoach.com/guides/how-to-counter-balloon-deck"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "trade-valkyrie-vs-mega-knight",
+   "category": "trade",
+   "trigger": {
+    "enemy": [
+     "Mega Knight"
+    ]
+   },
+   "action": {
+    "card": [
+     "Valkyrie"
+    ],
+    "spot": "standard defence spot for the pair"
+   },
+   "reason": "elixir trade +3 for the defender",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide",
+    "https://trophycoach.com/guides/how-to-counter-prince-dark-prince-double-prince-decks",
+    "https://trophycoach.com/guides/how-to-counter-balloon-deck"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "trade-skeletons-vs-mini-pekka",
+   "category": "trade",
+   "trigger": {
+    "enemy": [
+     "Mini P.E.K.K.A"
+    ]
+   },
+   "action": {
+    "card": [
+     "Skeletons"
+    ],
+    "spot": "standard defence spot for the pair"
+   },
+   "reason": "elixir trade +3 for the defender",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide",
+    "https://trophycoach.com/guides/how-to-counter-prince-dark-prince-double-prince-decks",
+    "https://trophycoach.com/guides/how-to-counter-balloon-deck"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "trade-pekka-vs-hog-rider",
+   "category": "trade",
+   "trigger": {
+    "enemy": [
+     "Hog Rider"
+    ]
+   },
+   "action": {
+    "card": [
+     "P.E.K.K.A"
+    ],
+    "spot": "standard defence spot for the pair"
+   },
+   "reason": "elixir trade -3 for the defender",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide",
+    "https://trophycoach.com/guides/how-to-counter-prince-dark-prince-double-prince-decks",
+    "https://trophycoach.com/guides/how-to-counter-balloon-deck"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "trade-skeleton-army-vs-prince",
+   "category": "trade",
+   "trigger": {
+    "enemy": [
+     "Prince"
+    ]
+   },
+   "action": {
+    "card": [
+     "Skeleton Army"
+    ],
+    "spot": "standard defence spot for the pair"
+   },
+   "reason": "elixir trade +2 for the defender",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide",
+    "https://trophycoach.com/guides/how-to-counter-prince-dark-prince-double-prince-decks",
+    "https://trophycoach.com/guides/how-to-counter-balloon-deck"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "trade-tesla-vs-balloon",
+   "category": "trade",
+   "trigger": {
+    "enemy": [
+     "Balloon"
+    ]
+   },
+   "action": {
+    "card": [
+     "Tesla"
+    ],
+    "spot": "standard defence spot for the pair"
+   },
+   "reason": "elixir trade +1 for the defender",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide",
+    "https://trophycoach.com/guides/how-to-counter-prince-dark-prince-double-prince-decks",
+    "https://trophycoach.com/guides/how-to-counter-balloon-deck"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "trade-knight-vs-dark-prince",
+   "category": "trade",
+   "trigger": {
+    "enemy": [
+     "Dark Prince"
+    ]
+   },
+   "action": {
+    "card": [
+     "Knight"
+    ],
+    "spot": "standard defence spot for the pair"
+   },
+   "reason": "elixir trade +1 for the defender",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide",
+    "https://trophycoach.com/guides/how-to-counter-prince-dark-prince-double-prince-decks",
+    "https://trophycoach.com/guides/how-to-counter-balloon-deck"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "counter-cost-cap",
+   "category": "trade",
+   "trigger": {
+    "situation": "any defence"
+   },
+   "action": {
+    "card": [
+     "*"
+    ],
+    "spot": "use the cheapest rated counter"
+   },
+   "reason": "A counter costing ~3x the threat is a weak counter; e.g. Knight+Musketeer+Ice Spirit (8) on a 4-elixir Hog.",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide",
+    "https://trophycoach.com/guides/how-to-counter-hog-cycle-deck"
+   ],
+   "confidence": "high"
+  }
+ ]
+}

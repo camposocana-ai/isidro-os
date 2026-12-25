@@ -1,0 +1,46 @@
+{
+ "about": "Game modes in brief.",
+ "built": "2026-12-20",
+ "by": "strategy research agent (web, public pages only; facts reworded)",
+ "grid": "X 0-18 from the left wall, Y 0-32 from MY back wall (data/arena-tactics.md). Left-lane numbers; right lane X -> 18 - X.",
+ "confidence": "high = 2+ sources or numbers that match data/card-mechanics.json; medium = one good source; low = sources disagree or unverified",
+ "levels": "numbers quoted from guides are Level 11 unless noted; our bot plays ~L3-5 cards vs ~L6 enemies (outbox/2026-12-20-card-mechanics.md)",
+ "modes": [
+  {
+   "mode": "Trophy Road",
+   "what": "Main ladder by trophies and arenas (Arena 4 Spell Valley 1,000-1,300, Arena 5 Builder's Workshop 1,300-1,600, Arena 6 P.E.K.K.A's Playhouse 1,600-2,000, Arena 7 Royal Arena 2,000-2,300, Arena 8 Frozen Peak 2,300-2,600). Your own card levels. Seasonal holiday road to 1,000 seasonal trophies in S90. Our bots play here.",
+   "sources": [
+    "https://trophycoach.com/guides/arena-4-best-deck-guide",
+    "https://trophycoach.com/guides/arena-5-best-deck-guide",
+    "https://trophycoach.com/guides/arena-6-best-deck-guide",
+    "https://trophycoach.com/guides/arena-7-best-deck-guide",
+    "https://trophycoach.com/guides/arena-8-best-deck-guide",
+    "https://trophycoach.com/guides/clash-royale-fight-the-holiday-spirit-season-90-guide"
+   ]
+  },
+  {
+   "mode": "Ranked (Path of Legends)",
+   "what": "Competitive 1v1 from 13,500 trophies (raised from 13,000 on Dec 7 2026). Seven Leagues: Master I-III, Champion, Grand Champion, Royal Champion, Ultimate Champion (rating + top-3 Hall of Fame). Own card levels; the season's boosted cards play at your King Tower level. League resets each season.",
+   "sources": [
+    "https://trophycoach.com/modes/ranked",
+    "https://trophycoach.com/guides/clash-royale-fight-the-holiday-spirit-season-90-guide"
+   ]
+  },
+  {
+   "mode": "Overtime and tiebreak",
+   "what": "Regulation 3:00 (double elixir in the last 1:00). Level crowns -> overtime (first part double, then triple elixir; next tower wins). Still level at the end: all towers drain evenly until the lowest falls, so the side with the lowest tower loses.",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide",
+    "https://trophycoach.com/guides/how-to-play-beatdown-decks"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "mode": "C.H.A.O.S / events",
+   "what": "Rotating modifier modes (C.H.A.O.S Draft Dec 7-21, Legends of C.H.A.O.S Dec 21-Jan 4), Choose Your Path, Reigning Champ, Crown Series, Daily Puzzles. Rules differ: do not mix their logs into ladder training without a mode tag.",
+   "sources": [
+    "https://trophycoach.com/guides/clash-royale-fight-the-holiday-spirit-season-90-guide"
+   ]
+  }
+ ]
+}

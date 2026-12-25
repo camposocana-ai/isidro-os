@@ -1,0 +1,222 @@
+{
+ "about": "Cards newer than our 120 (not in data/card-mechanics.json). Stats are partial: the wiki and stat sites with full tables refused automated reads (Fandom 402, RoyaleAPI/StatsRoyale/noff.gg 403) and RoyaleAPI cr-api-data stopped updating in Oct 2023.",
+ "built": "2026-12-20",
+ "by": "strategy research agent (web, public pages only; facts reworded)",
+ "grid": "X 0-18 from the left wall, Y 0-32 from MY back wall (data/arena-tactics.md). Left-lane numbers; right lane X -> 18 - X.",
+ "confidence": "high = 2+ sources or numbers that match data/card-mechanics.json; medium = one good source; low = sources disagree or unverified",
+ "levels": "numbers quoted from guides are Level 11 unless noted; our bot plays ~L3-5 cards vs ~L6 enemies (outbox/2026-12-20-card-mechanics.md)",
+ "cards": [
+  {
+   "card": "Goblinstein",
+   "elixir": 5,
+   "rarity": "Champion",
+   "type": "Troop",
+   "arena": 18,
+   "what": "two units, a Doctor and a Monster, each with a job; ability lasts 3.5 s (was 4), single-use",
+   "stats": {
+    "doctor_damage": 135,
+    "monster_hp": 2240,
+    "ability_dps": 188,
+    "level": "L11 (patch notes)"
+   },
+   "counters_seen": [
+    "Cannon",
+    "Fisherman",
+    "Tesla"
+   ],
+   "sources": [
+    "https://trophycoach.com/tools/meta-tracker/goblinstein",
+    "https://games.gg/clash-royale/guides/clash-royale-goblins-hero-goblins-every-goblin-card/",
+    "https://www.deckshop.pro/card/detail/hog-rider"
+   ],
+   "confidence": "medium",
+   "note": "PocketTactics lists it as 2 elixir (+5 ability): conflicting; 5 is the card cost on 3 other pages."
+  },
+  {
+   "card": "Rune Giant",
+   "elixir": 4,
+   "rarity": "Epic",
+   "type": "Troop",
+   "released": "2025-01-06",
+   "what": "medium-speed melee giant; enchants the 2 nearest friendly troops so every 3rd attack deals bonus damage",
+   "stats": {
+    "hp_L11": 2803,
+    "damage_L11": 120,
+    "hit_speed_s": 1.5
+   },
+   "sources": [
+    "https://sportskeeda.com/mobile-games/clash-royale-rune-giant-ability-stats",
+    "https://www.pockettactics.com/clash-royale/cards"
+   ],
+   "confidence": "medium",
+   "note": "nerfed Oct 19 2026 (trophycoach rune-giant-nerf page, not read)."
+  },
+  {
+   "card": "Boss Bandit",
+   "elixir": 6,
+   "rarity": "Champion",
+   "type": "Troop",
+   "what": "melee champion; ability turns her invisible and teleports her back; the only champion whose ability can be used repeatedly",
+   "stats": {
+    "hp": 2624,
+    "damage": 223
+   },
+   "sources": [
+    "https://www.pockettactics.com/clash-royale/cards",
+    "https://trophycoach.com/tools/meta-tracker/goblinstein"
+   ],
+   "confidence": "low",
+   "note": "Elixir unclear: PocketTactics shows \"1 (6 for ability)\"; likely 6 card + ability. Check in-game."
+  },
+  {
+   "card": "Little Prince",
+   "elixir": 3,
+   "rarity": "Champion",
+   "type": "Troop",
+   "what": "single-target ranged troop that hits air and ground; ability (cost given as 1 or 3 by different pages) summons the melee tank Guardienne; damage 104->110 (Dec 8)",
+   "sources": [
+    "https://www.pockettactics.com/clash-royale/cards",
+    "https://mobilematters.gg/clash-royale/all-clash-royale-cards-costs-rarity-card-type-abilities",
+    "https://trophycoach.com/guides/clash-royale-fight-the-holiday-spirit-season-90-guide"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "card": "Goblin Machine",
+   "elixir": 5,
+   "rarity": "Legendary",
+   "type": "Troop",
+   "what": "melee + ranged goblin vehicle; 56 tower damage noted",
+   "sources": [
+    "https://www.pockettactics.com/clash-royale/cards",
+    "https://games.gg/clash-royale/guides/clash-royale-goblins-hero-goblins-every-goblin-card/"
+   ],
+   "confidence": "low"
+  },
+  {
+   "card": "Berserker",
+   "elixir": 2,
+   "rarity": "Common",
+   "type": "Troop",
+   "what": "cheap short-range melee; Hero form (Savage Survival, 3 elixir) released Aug 2026; seen in Hyperbait lists",
+   "sources": [
+    "https://www.pockettactics.com/clash-royale/cards",
+    "https://trophycoach.com/heroes",
+    "https://games.gg/clash-royale/guides/best-clash-royale-decks-top-meta-decks-full-card-lists/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "card": "Spirit Empress",
+   "elixir": "3 (ground) / 6 (flying)",
+   "rarity": "Legendary",
+   "type": "Troop",
+   "released": "2025-07 (Season 73)",
+   "what": "dual-form: played on foot (3) when you have < 6 elixir, riding a flying spirit dragon (6) when you have more; form is fixed once deployed",
+   "stats": {
+    "hp_L11": 1254,
+    "damage_L11": 307,
+    "range_tiles": 4.5,
+    "hit_speed_s": 1.5,
+    "speed": "Medium",
+    "note": "page did not split stats by form"
+   },
+   "sources": [
+    "https://mobilematters.gg/guides/clash-royale/spirit-empress-abilities-overview",
+    "https://www.pockettactics.com/clash-royale/cards"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "card": "Goblin Demolisher",
+   "elixir": 4,
+   "rarity": "Rare",
+   "type": "Troop (ranged)",
+   "what": "no ability text found",
+   "sources": [
+    "https://www.pockettactics.com/clash-royale/cards",
+    "https://games.gg/clash-royale/guides/clash-royale-goblins-hero-goblins-every-goblin-card/"
+   ],
+   "confidence": "low"
+  },
+  {
+   "card": "Goblin Curse",
+   "elixir": 2,
+   "rarity": "Epic",
+   "type": "Spell",
+   "what": "curses units in a 3-tile radius; an enemy that dies while cursed turns into a Goblin for you; seen in the Skeleton King top deck",
+   "sources": [
+    "https://www.pockettactics.com/clash-royale/cards",
+    "https://trophycoach.com/clash-royale/decks?band=9000%2B",
+    "https://games.gg/clash-royale/guides/clash-royale-goblins-hero-goblins-every-goblin-card/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "card": "Suspicious Bush",
+   "elixir": 2,
+   "rarity": "Rare",
+   "type": "Troop",
+   "what": "a bush that walks to buildings; Bush Goblins come out when it breaks or dies",
+   "sources": [
+    "https://www.pockettactics.com/clash-royale/cards"
+   ],
+   "confidence": "low"
+  },
+  {
+   "card": "Vines",
+   "elixir": 3,
+   "rarity": "Epic",
+   "type": "Spell",
+   "what": "2.5-tile radius; 192 damage (48 to Crown Towers)",
+   "sources": [
+    "https://www.pockettactics.com/clash-royale/cards"
+   ],
+   "confidence": "low"
+  },
+  {
+   "card": "Void",
+   "elixir": 3,
+   "rarity": "Epic",
+   "type": "Spell",
+   "what": "2.5-tile radius; damage depends on how many units it hits (960 / 480 / 228 at the level shown; 144/72/48 to towers); buffed Dec 8 (first hit 1.0->0.8 s); in the Ram Rider and Skeleton King top decks",
+   "sources": [
+    "https://www.pockettactics.com/clash-royale/cards",
+    "https://trophycoach.com/guides/clash-royale-fight-the-holiday-spirit-season-90-guide",
+    "https://trophycoach.com/clash-royale/decks?band=9000%2B"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "card": "Barbarian King",
+   "elixir": 7,
+   "rarity": "Champion",
+   "type": "Troop",
+   "released": "2026-12 (Season 90)",
+   "what": "Rage builds from enemy cards played (4 to activate); Gauntlet Grab (3 elixir) deals 563 in a 5.5-tile radius to air and ground (419 to Crown Towers since Dec 16); damage 419, hit speed 1.4 s (Dec 16)",
+   "sources": [
+    "https://trophycoach.com/guides/clash-royale-fight-the-holiday-spirit-season-90-guide"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "card": "Minion Giant",
+   "what": "win condition of a Dec 2026 pro list (Minion Giant, Evo Bats, Evo Cannon, Hero Ice Wizard, Knight, Skeletons, Barbarian Barrel, Lightning); no stats found; trophycoach has a counter guide (not read)",
+   "sources": [
+    "https://games.gg/clash-royale/guides/best-clash-royale-decks-top-meta-decks-full-card-lists/"
+   ],
+   "confidence": "low"
+  },
+  {
+   "card": "Heal",
+   "what": "picture in card-art-extra (heal.png); no current card page found",
+   "confidence": "low"
+  },
+  {
+   "card": "Rocket Silo / Barbarian Launcher / Wizard Trio / Warmth / Baby Goblins / Fire Spirits / Super Hog Rider / Super Knight",
+   "what": "pictures in data/card-art-extra; likely event or mode-only cards; no public stat page found",
+   "confidence": "low"
+  }
+ ],
+ "how_to_fill": "Best route: our own replay-watch labels (tools/replay-watch.py) + the in-game card info screen read by OCR, or Isidro opening the Fandom pages in his browser."
+}

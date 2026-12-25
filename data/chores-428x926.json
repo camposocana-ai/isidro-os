@@ -1,0 +1,41 @@
+{
+  "measured": "iPhone 12 Pro Max, 428x926 points, Dec 19 2026 ~21:15 from WDA screenshots of account-a's home, Cards (Decks + Collection), a Bomber upgrade (5 gold) and Pass Royale claims.",
+  "cardsTab": [
+    116,
+    877
+  ],
+  "battleTab": [
+    244,
+    890
+  ],
+  "passTap": [
+    316,
+    205
+  ],
+  "continueTap": [
+    214,
+    600
+  ],
+  "closeMenuTap": [
+    214,
+    262
+  ],
+  "goldBox": [
+    160,
+    54,
+    110,
+    30
+  ],
+  "reserveGold": 3000,
+  "maxOtherCost": 1000,
+  "maxUpgrades": 8,
+  "everyMatches": 3,
+  "barOffset": 32,
+  "tapAbove": 45,
+  "offerClose": [
+    [
+      368,
+      173
+    ]
+  ]
+}

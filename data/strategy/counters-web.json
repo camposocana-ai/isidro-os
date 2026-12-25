@@ -1,0 +1,1114 @@
+{
+ "about": "Counters and synergies from public guides, per enemy card. new_vs_counters_json = web counters our table does not list; disagreements = where the web and data/counters.json differ. counters.json was NOT changed.",
+ "built": "2026-12-20",
+ "by": "strategy research agent (web, public pages only; facts reworded)",
+ "grid": "X 0-18 from the left wall, Y 0-32 from MY back wall (data/arena-tactics.md). Left-lane numbers; right lane X -> 18 - X.",
+ "confidence": "high = 2+ sources or numbers that match data/card-mechanics.json; medium = one good source; low = sources disagree or unverified",
+ "levels": "numbers quoted from guides are Level 11 unless noted; our bot plays ~L3-5 cards vs ~L6 enemies (outbox/2026-12-20-card-mechanics.md)",
+ "cards": {
+  "Hog Rider": {
+   "counters": [
+    "Cannon",
+    "Tesla",
+    "Goblin Cage",
+    "Bomb Tower",
+    "Inferno Tower",
+    "Mini P.E.K.K.A",
+    "Electro Wizard",
+    "Wizard",
+    "Skeleton Army",
+    "Goblin Gang",
+    "Tornado"
+   ],
+   "weak_counters_need_partner": [
+    "Knight",
+    "Archers",
+    "Dart Goblin"
+   ],
+   "not_answers_alone": [
+    "Valkyrie",
+    "The Log",
+    "Fireball",
+    "Zap",
+    "Arrows",
+    "Musketeer",
+    "Princess",
+    "Firecracker",
+    "Skeletons"
+   ],
+   "tips": [
+    "building as it lands; <= 4 elixir per Hog",
+    "Skeleton Army into an unplayed Log = -3 for you"
+   ],
+   "synergies_seen_in_meta_decks": [
+    "Musketeer",
+    "Cannon",
+    "Ice Golem",
+    "Ice Spirit",
+    "Skeletons",
+    "Fireball",
+    "The Log",
+    "Earthquake",
+    "Firecracker"
+   ],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-hog-cycle-deck",
+    "https://trophycoach.com/guides/arena-7-best-deck-guide"
+   ],
+   "confidence": "high",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Electro Wizard",
+    "Wizard",
+    "Skeleton Army",
+    "Goblin Gang",
+    "Tornado"
+   ]
+  },
+  "Giant": {
+   "counters": [
+    "Cannon",
+    "Bomb Tower",
+    "Goblin Cage",
+    "Goblin Hut",
+    "Barbarian Hut",
+    "Inferno Tower",
+    "Mini P.E.K.K.A",
+    "P.E.K.K.A",
+    "Lumberjack",
+    "Prince",
+    "Inferno Dragon",
+    "Hunter",
+    "Night Witch",
+    "Witch",
+    "Skeleton Army",
+    "Minion Horde",
+    "Elite Barbarians",
+    "Royal Recruits"
+   ],
+   "weak_counters_need_partner": [
+    "Tesla",
+    "Tombstone",
+    "Mortar",
+    "X-Bow",
+    "Knight",
+    "Minions",
+    "Musketeer"
+   ],
+   "not_answers_alone": [
+    "Valkyrie",
+    "Mega Knight",
+    "Archers",
+    "Fireball",
+    "Lightning",
+    "Rocket",
+    "Zap",
+    "Arrows",
+    "The Log",
+    "Tornado",
+    "Freeze"
+   ],
+   "tips": [
+    "Cannon (3) is the cheapest full answer",
+    "kill its support first"
+   ],
+   "synergies_seen_in_meta_decks": [
+    "Musketeer",
+    "Mini P.E.K.K.A",
+    "Wizard",
+    "Prince",
+    "Dark Prince",
+    "Minions",
+    "Archers",
+    "Fireball",
+    "Arrows",
+    "Electro Spirit",
+    "Spear Goblins"
+   ],
+   "sources": [
+    "https://trophycoach.com/guides/giant-guide",
+    "https://trophycoach.com/guides/how-to-counter-beatdown-decks"
+   ],
+   "confidence": "high",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Cannon",
+    "Bomb Tower",
+    "Goblin Hut",
+    "Barbarian Hut",
+    "Lumberjack",
+    "Prince",
+    "Hunter",
+    "Night Witch",
+    "Witch",
+    "Elite Barbarians",
+    "Royal Recruits"
+   ]
+  },
+  "Golem": {
+   "counters": [
+    "Inferno Tower",
+    "P.E.K.K.A",
+    "Inferno Dragon"
+   ],
+   "weak_counters_need_partner": [
+    "Bomb Tower",
+    "Tombstone",
+    "Goblin Cage",
+    "Skeleton Army"
+   ],
+   "not_answers_alone": [],
+   "tips": [
+    "punish the other lane when it is placed; its death damage wipes swarms"
+   ],
+   "synergies_seen_in_meta_decks": [
+    "Night Witch",
+    "Baby Dragon",
+    "Lumberjack",
+    "Phoenix",
+    "Elite Barbarians",
+    "Bomber",
+    "Arrows",
+    "Zap"
+   ],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-beatdown-decks"
+   ],
+   "confidence": "high",
+   "in_counters_json": true,
+   "new_vs_counters_json": []
+  },
+  "Mega Knight": {
+   "counters": [
+    "Knight",
+    "Mini P.E.K.K.A",
+    "Valkyrie",
+    "Inferno Dragon",
+    "Minion Horde",
+    "Inferno Tower",
+    "P.E.K.K.A",
+    "Giant Skeleton",
+    "Mighty Miner",
+    "Bowler",
+    "Prince",
+    "Elite Barbarians",
+    "Mega Knight"
+   ],
+   "weak_counters_need_partner": [
+    "Skeleton Army",
+    "Cannon",
+    "Tesla",
+    "Goblin Hut",
+    "X-Bow",
+    "Electro Wizard",
+    "Musketeer",
+    "Guards",
+    "Golden Knight",
+    "Goblin Cage",
+    "Ice Golem",
+    "Fisherman"
+   ],
+   "not_answers_alone": [
+    "Zap",
+    "The Log",
+    "Arrows"
+   ],
+   "tips": [
+    "inside 3.5 tiles or Skeletons as jump bait",
+    "push the other lane after 7 elixir"
+   ],
+   "synergies_seen_in_meta_decks": [
+    "Prince",
+    "Bandit",
+    "Goblin Gang",
+    "Goblin Barrel",
+    "Dart Goblin",
+    "Skeleton Barrel",
+    "Bats",
+    "Zap",
+    "Arrows",
+    "Wall Breakers",
+    "Archer Queen"
+   ],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-mega-knight-deck"
+   ],
+   "confidence": "high",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Knight",
+    "Valkyrie",
+    "Giant Skeleton",
+    "Mighty Miner",
+    "Bowler",
+    "Prince",
+    "Elite Barbarians",
+    "Mega Knight"
+   ]
+  },
+  "Prince": {
+   "counters": [
+    "Skeleton Army",
+    "Goblin Gang",
+    "Mini P.E.K.K.A",
+    "Zappies",
+    "Prince",
+    "Elite Barbarians",
+    "Giant Skeleton",
+    "Mega Knight",
+    "P.E.K.K.A"
+   ],
+   "weak_counters_need_partner": [
+    "Knight",
+    "Valkyrie",
+    "Bomb Tower",
+    "Royal Ghost",
+    "Bandit",
+    "Tombstone",
+    "Lumberjack",
+    "Wizard",
+    "Witch",
+    "Goblins"
+   ],
+   "not_answers_alone": [
+    "Cannon",
+    "Tesla",
+    "Ice Golem",
+    "Baby Dragon",
+    "Inferno Dragon",
+    "Bats"
+   ],
+   "tips": [
+    "stop it before 2.5 tiles of run"
+   ],
+   "synergies_seen_in_meta_decks": [],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-prince-dark-prince-double-prince-decks",
+    "https://games.gg/clash-royale/guides/clash-royale-goblins-hero-goblins-every-goblin-card/"
+   ],
+   "confidence": "high",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Zappies",
+    "Prince",
+    "Elite Barbarians",
+    "Giant Skeleton",
+    "Mega Knight",
+    "P.E.K.K.A"
+   ]
+  },
+  "Dark Prince": {
+   "counters": [
+    "Knight",
+    "Dark Prince"
+   ],
+   "weak_counters_need_partner": [
+    "Skeleton Army",
+    "Royal Ghost",
+    "Cannon",
+    "Tesla",
+    "Baby Dragon",
+    "Inferno Dragon",
+    "Bomb Tower",
+    "Inferno Tower",
+    "Bowler"
+   ],
+   "not_answers_alone": [
+    "Ice Golem"
+   ],
+   "tips": [
+    "swarms around it, not in its path"
+   ],
+   "synergies_seen_in_meta_decks": [],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-prince-dark-prince-double-prince-decks"
+   ],
+   "confidence": "high",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Dark Prince"
+   ]
+  },
+  "Battle Ram": {
+   "counters": [
+    "Skeleton Army",
+    "Mini P.E.K.K.A",
+    "Cannon",
+    "Mega Knight",
+    "Tesla",
+    "Tombstone",
+    "Bomb Tower",
+    "Inferno Tower",
+    "Barbarians",
+    "Goblin Cage"
+   ],
+   "weak_counters_need_partner": [],
+   "not_answers_alone": [
+    "Valkyrie",
+    "Knight",
+    "Skeletons"
+   ],
+   "tips": [
+    "building before it reaches the bridge; something for the 2 Barbarians"
+   ],
+   "synergies_seen_in_meta_decks": [
+    "P.E.K.K.A",
+    "Bandit",
+    "Royal Ghost",
+    "Magic Archer",
+    "Electro Wizard",
+    "Giant Skeleton",
+    "Lumberjack",
+    "Furnace"
+   ],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck",
+    "https://trophycoach.com/guides/arena-4-best-deck-guide"
+   ],
+   "confidence": "high",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Skeleton Army",
+    "Mega Knight",
+    "Tesla",
+    "Inferno Tower",
+    "Barbarians"
+   ],
+   "disagreements": [
+    "counters.json lists Valkyrie as a counter; web says it does not stop Battle Ram alone",
+    "counters.json lists Knight as a counter; web says it does not stop Battle Ram alone"
+   ]
+  },
+  "Ram Rider": {
+   "counters": [
+    "Tesla",
+    "Bomb Tower",
+    "Barbarian Hut"
+   ],
+   "weak_counters_need_partner": [
+    "Cannon",
+    "Zap",
+    "Electro Wizard"
+   ],
+   "not_answers_alone": [],
+   "tips": [
+    "building as it crosses the bridge"
+   ],
+   "synergies_seen_in_meta_decks": [
+    "Royal Ghost",
+    "Bandit",
+    "Wizard",
+    "Barbarian Barrel",
+    "Zap",
+    "Void"
+   ],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck"
+   ],
+   "confidence": "high",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Tesla",
+    "Bomb Tower",
+    "Barbarian Hut"
+   ]
+  },
+  "Bandit": {
+   "counters": [
+    "Mini P.E.K.K.A",
+    "Knight"
+   ],
+   "weak_counters_need_partner": [],
+   "not_answers_alone": [],
+   "tips": [
+    "defender within 3.5 tiles, in front"
+   ],
+   "synergies_seen_in_meta_decks": [],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck"
+   ],
+   "confidence": "medium",
+   "in_counters_json": true,
+   "new_vs_counters_json": []
+  },
+  "Royal Ghost": {
+   "counters": [
+    "Mini P.E.K.K.A"
+   ],
+   "weak_counters_need_partner": [],
+   "not_answers_alone": [],
+   "tips": [
+    "spells and splash hit it while invisible; a ground troop in its path reveals it"
+   ],
+   "synergies_seen_in_meta_decks": [],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck"
+   ],
+   "confidence": "medium",
+   "in_counters_json": true,
+   "new_vs_counters_json": []
+  },
+  "Royal Hogs": {
+   "counters": [
+    "Skeleton Army",
+    "Goblin Gang",
+    "Valkyrie",
+    "Dark Prince",
+    "Bomb Tower",
+    "Wizard",
+    "Executioner",
+    "Bowler",
+    "Barbarians",
+    "Witch",
+    "Mega Knight"
+   ],
+   "weak_counters_need_partner": [
+    "Fireball",
+    "The Log",
+    "Fire Spirit",
+    "Furnace",
+    "Elite Barbarians",
+    "Firecracker",
+    "Mini P.E.K.K.A",
+    "Tesla",
+    "Cannon",
+    "Goblin Cage",
+    "Tombstone",
+    "Goblin Hut",
+    "Royal Delivery",
+    "Inferno Tower"
+   ],
+   "not_answers_alone": [
+    "Knight",
+    "Electro Wizard",
+    "Arrows",
+    "Zap",
+    "Princess",
+    "Dart Goblin",
+    "Archers",
+    "Musketeer"
+   ],
+   "tips": [
+    "splash troop in the path after the jump; defence <= 5 elixir"
+   ],
+   "synergies_seen_in_meta_decks": [
+    "Royal Recruits",
+    "Zappies",
+    "Flying Machine",
+    "Goblin Cage",
+    "Earthquake",
+    "Royal Delivery",
+    "Archer Queen",
+    "Cannon",
+    "Barbarian Barrel"
+   ],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-royal-hogs-deck",
+    "https://trophycoach.com/guides/arena-7-best-deck-guide"
+   ],
+   "confidence": "high",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Dark Prince",
+    "Wizard",
+    "Executioner",
+    "Barbarians",
+    "Witch"
+   ]
+  },
+  "Balloon": {
+   "counters": [
+    "Tesla",
+    "Inferno Tower",
+    "Goblin Hut",
+    "Electro Wizard",
+    "Dart Goblin",
+    "Archers",
+    "Tornado",
+    "Musketeer",
+    "Minions"
+   ],
+   "weak_counters_need_partner": [
+    "Bomb Tower",
+    "Cannon",
+    "Goblin Cage",
+    "Rocket",
+    "Lightning"
+   ],
+   "not_answers_alone": [
+    "Knight",
+    "Valkyrie",
+    "Mini P.E.K.K.A",
+    "Skeleton Army",
+    "Arrows",
+    "Zap",
+    "The Log",
+    "Fireball",
+    "Barbarian Barrel"
+   ],
+   "tips": [
+    "building before it crosses the river; air shooters behind the tower"
+   ],
+   "synergies_seen_in_meta_decks": [
+    "Lava Hound",
+    "Miner",
+    "Lumberjack",
+    "Freeze",
+    "Giant Snowball",
+    "Bomb Tower",
+    "Musketeer"
+   ],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-balloon-deck",
+    "https://trophycoach.com/guides/arena-8-best-deck-guide"
+   ],
+   "confidence": "high",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Goblin Hut",
+    "Dart Goblin",
+    "Tornado"
+   ]
+  },
+  "X-Bow": {
+   "counters": [
+    "Rocket",
+    "Bowler",
+    "Flying Machine",
+    "Mini P.E.K.K.A",
+    "Mega Knight",
+    "Valkyrie",
+    "Knight",
+    "Giant",
+    "P.E.K.K.A"
+   ],
+   "weak_counters_need_partner": [
+    "Lightning",
+    "Earthquake",
+    "Skeletons",
+    "Ice Spirit"
+   ],
+   "not_answers_alone": [
+    "Fireball",
+    "The Log",
+    "Arrows",
+    "Zap"
+   ],
+   "tips": [
+    "tank at the river during deploy"
+   ],
+   "synergies_seen_in_meta_decks": [
+    "Tesla",
+    "Knight",
+    "Archers",
+    "Skeletons",
+    "Electro Spirit",
+    "Ice Spirit",
+    "Fireball",
+    "The Log",
+    "Ice Wizard",
+    "Tornado"
+   ],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-xbow-deck"
+   ],
+   "confidence": "high",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Bowler",
+    "Flying Machine",
+    "Mini P.E.K.K.A",
+    "Mega Knight",
+    "Valkyrie",
+    "Giant",
+    "P.E.K.K.A"
+   ]
+  },
+  "Goblin Barrel": {
+   "counters": [
+    "The Log",
+    "Arrows",
+    "Barbarian Barrel",
+    "Valkyrie",
+    "Skeleton Army",
+    "Fireball"
+   ],
+   "weak_counters_need_partner": [
+    "Zap"
+   ],
+   "not_answers_alone": [
+    "Cannon",
+    "Inferno Tower"
+   ],
+   "tips": [
+    "Log rolled from just behind the landing spot"
+   ],
+   "synergies_seen_in_meta_decks": [
+    "Princess",
+    "Goblin Gang",
+    "Knight",
+    "Ice Spirit",
+    "Inferno Tower",
+    "Rocket",
+    "The Log",
+    "Dart Goblin"
+   ],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-logbait-deck",
+    "https://trophycoach.com/guides/arena-7-best-deck-guide"
+   ],
+   "confidence": "high",
+   "in_counters_json": false,
+   "new_vs_counters_json": [
+    "The Log",
+    "Arrows",
+    "Barbarian Barrel",
+    "Valkyrie",
+    "Skeleton Army",
+    "Fireball"
+   ]
+  },
+  "Skeleton Barrel": {
+   "counters": [
+    "Archers",
+    "Dart Goblin",
+    "Bats",
+    "The Log",
+    "Zap",
+    "Electro Spirit",
+    "Ice Spirit",
+    "Arrows"
+   ],
+   "weak_counters_need_partner": [],
+   "not_answers_alone": [],
+   "tips": [
+    "never Log it in the air"
+   ],
+   "synergies_seen_in_meta_decks": [],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-logbait-deck"
+   ],
+   "confidence": "high",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Zap",
+    "Electro Spirit",
+    "Ice Spirit"
+   ]
+  },
+  "P.E.K.K.A": {
+   "counters": [
+    "Skeleton Army",
+    "Goblin Gang",
+    "Inferno Tower",
+    "Guards"
+   ],
+   "weak_counters_need_partner": [],
+   "not_answers_alone": [],
+   "tips": [
+    "bait Zap/big spell first; meet it at the tower after the Ram"
+   ],
+   "synergies_seen_in_meta_decks": [
+    "Battle Ram",
+    "Bandit",
+    "Royal Ghost",
+    "Magic Archer",
+    "Electro Wizard",
+    "Fireball",
+    "Zap",
+    "Mini P.E.K.K.A",
+    "Spear Goblins",
+    "Minions"
+   ],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck"
+   ],
+   "confidence": "medium",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Goblin Gang"
+   ]
+  },
+  "Mini P.E.K.K.A": {
+   "counters": [
+    "Skeletons",
+    "Skeleton Army",
+    "Goblins",
+    "Spear Goblins",
+    "Minions",
+    "Bats"
+   ],
+   "weak_counters_need_partner": [],
+   "not_answers_alone": [],
+   "tips": [
+    "1-3 elixir of swarm wins the trade"
+   ],
+   "synergies_seen_in_meta_decks": [],
+   "sources": [
+    "https://trophycoach.com/guides/arena-5-best-deck-guide",
+    "https://trophycoach.com/guides/elixir-management-mastery-guide"
+   ],
+   "confidence": "high",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Spear Goblins"
+   ]
+  },
+  "Elite Barbarians": {
+   "counters": [
+    "Mini P.E.K.K.A",
+    "Cannon",
+    "Skeleton Army"
+   ],
+   "weak_counters_need_partner": [],
+   "not_answers_alone": [],
+   "tips": [
+    "keep the answer when they hold E-Barbs for the other lane"
+   ],
+   "synergies_seen_in_meta_decks": [],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-beatdown-decks"
+   ],
+   "confidence": "medium",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Mini P.E.K.K.A",
+    "Cannon"
+   ]
+  },
+  "Witch": {
+   "counters": [
+    "Valkyrie",
+    "Wizard",
+    "Witch",
+    "Lightning",
+    "Mini P.E.K.K.A",
+    "Knight"
+   ],
+   "weak_counters_need_partner": [],
+   "not_answers_alone": [
+    "Fireball"
+   ],
+   "tips": [
+    "kill the Witch first"
+   ],
+   "synergies_seen_in_meta_decks": [],
+   "sources": [
+    "https://trophycoach.com/guides/arena-6-best-deck-guide",
+    "https://trophycoach.com/guides/arena-8-best-deck-guide",
+    "https://trophycoach.com/guides/spell-cycling-strategy-guide"
+   ],
+   "confidence": "medium",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Wizard",
+    "Witch",
+    "Mini P.E.K.K.A"
+   ],
+   "disagreements": [
+    "counters.json lists Fireball as a counter; web says it does not stop Witch alone"
+   ]
+  },
+  "Wizard": {
+   "counters": [
+    "Rocket",
+    "Lightning",
+    "Mini P.E.K.K.A",
+    "Knight",
+    "Valkyrie"
+   ],
+   "weak_counters_need_partner": [],
+   "not_answers_alone": [
+    "Fireball"
+   ],
+   "tips": [
+    "Fireball leaves it on 67 (L11) / 519 (L7) HP"
+   ],
+   "synergies_seen_in_meta_decks": [],
+   "sources": [
+    "https://trophycoach.com/guides/spell-cycling-strategy-guide",
+    "https://trophycoach.com/guides/arena-5-best-deck-guide"
+   ],
+   "confidence": "medium",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Rocket"
+   ],
+   "disagreements": [
+    "counters.json lists Fireball as a counter; web says it does not stop Wizard alone"
+   ]
+  },
+  "Musketeer": {
+   "counters": [
+    "Fireball (with tower or a 2nd unit)",
+    "Mini P.E.K.K.A",
+    "Knight",
+    "Valkyrie",
+    "Rocket"
+   ],
+   "weak_counters_need_partner": [],
+   "not_answers_alone": [
+    "Fireball"
+   ],
+   "tips": [
+    "Fireball leaves it on 33 HP at L11"
+   ],
+   "synergies_seen_in_meta_decks": [],
+   "sources": [
+    "https://trophycoach.com/guides/spell-cycling-strategy-guide",
+    "https://trophycoach.com/guides/arena-7-best-deck-guide"
+   ],
+   "confidence": "medium",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Rocket"
+   ],
+   "disagreements": [
+    "counters.json lists Fireball as a counter; web says it does not stop Musketeer alone"
+   ]
+  },
+  "Magic Archer": {
+   "counters": [
+    "Fireball",
+    "Tornado"
+   ],
+   "weak_counters_need_partner": [],
+   "not_answers_alone": [],
+   "tips": [],
+   "synergies_seen_in_meta_decks": [],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck"
+   ],
+   "confidence": "medium",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Tornado"
+   ]
+  },
+  "Electro Wizard": {
+   "counters": [
+    "Fireball + Zap",
+    "Tornado"
+   ],
+   "weak_counters_need_partner": [],
+   "not_answers_alone": [
+    "Fireball"
+   ],
+   "tips": [],
+   "synergies_seen_in_meta_decks": [],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck"
+   ],
+   "confidence": "medium",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Tornado"
+   ],
+   "disagreements": [
+    "counters.json lists Fireball as a counter; web says it does not stop Electro Wizard alone"
+   ]
+  },
+  "Graveyard": {
+   "counters": [
+    "Valkyrie",
+    "Arrows",
+    "The Log",
+    "Poison",
+    "Wizard",
+    "Bowler"
+   ],
+   "weak_counters_need_partner": [],
+   "not_answers_alone": [],
+   "tips": [
+    "save splash for it"
+   ],
+   "synergies_seen_in_meta_decks": [
+    "Poison",
+    "Ice Wizard",
+    "Tombstone",
+    "Tornado",
+    "Knight",
+    "Goblin Hut",
+    "Barbarian Barrel",
+    "Skeletons",
+    "Furnace"
+   ],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-read-opponent-deck-clash-royale"
+   ],
+   "confidence": "medium",
+   "in_counters_json": false,
+   "new_vs_counters_json": [
+    "Valkyrie",
+    "Arrows",
+    "The Log",
+    "Poison",
+    "Wizard",
+    "Bowler"
+   ]
+  },
+  "Elixir Golem": {
+   "counters": [
+    "Mini P.E.K.K.A",
+    "Inferno Tower"
+   ],
+   "weak_counters_need_partner": [],
+   "not_answers_alone": [],
+   "tips": [
+    "do not spend on blobs; killing it gives you 4 elixir"
+   ],
+   "synergies_seen_in_meta_decks": [
+    "Battle Healer",
+    "Night Witch",
+    "Witch",
+    "Skeleton King"
+   ],
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide",
+    "https://trophycoach.com/guides/how-to-counter-beatdown-decks"
+   ],
+   "confidence": "medium",
+   "in_counters_json": true,
+   "new_vs_counters_json": []
+  },
+  "Inferno Tower": {
+   "counters": [
+    "Zap",
+    "Electro Wizard",
+    "Electro Spirit",
+    "Earthquake",
+    "Lightning"
+   ],
+   "weak_counters_need_partner": [],
+   "not_answers_alone": [
+    "The Log"
+   ],
+   "tips": [
+    "reset at the top step (3rd tier), not the first"
+   ],
+   "synergies_seen_in_meta_decks": [],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-logbait-deck",
+    "https://trophycoach.com/guides/how-to-play-beatdown-decks"
+   ],
+   "confidence": "high",
+   "in_counters_json": true,
+   "new_vs_counters_json": []
+  },
+  "Princess": {
+   "counters": [
+    "Fireball",
+    "Arrows",
+    "The Log"
+   ],
+   "weak_counters_need_partner": [],
+   "not_answers_alone": [],
+   "tips": [
+    "vs bait decks do not spend the Log on her"
+   ],
+   "synergies_seen_in_meta_decks": [],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-logbait-deck",
+    "https://trophycoach.com/guides/spell-cycling-strategy-guide"
+   ],
+   "confidence": "high",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Fireball"
+   ]
+  },
+  "Goblin Gang": {
+   "counters": [
+    "Knight",
+    "Firecracker",
+    "Baby Dragon",
+    "The Log",
+    "Arrows",
+    "Valkyrie"
+   ],
+   "weak_counters_need_partner": [],
+   "not_answers_alone": [
+    "Fireball (alone)"
+   ],
+   "tips": [
+    "do not Log it in a bait deck"
+   ],
+   "synergies_seen_in_meta_decks": [],
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-logbait-deck"
+   ],
+   "confidence": "high",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Knight",
+    "Firecracker",
+    "Baby Dragon"
+   ]
+  },
+  "Minion Horde": {
+   "counters": [
+    "Arrows",
+    "Fireball",
+    "Wizard",
+    "Baby Dragon"
+   ],
+   "weak_counters_need_partner": [],
+   "not_answers_alone": [
+    "Zap",
+    "The Log"
+   ],
+   "tips": [
+    "Arrows is the only small spell that kills it"
+   ],
+   "synergies_seen_in_meta_decks": [],
+   "sources": [
+    "https://trophycoach.com/guides/spell-cycling-strategy-guide"
+   ],
+   "confidence": "high",
+   "in_counters_json": true,
+   "new_vs_counters_json": []
+  },
+  "Skeleton Dragons": {
+   "counters": [
+    "Fireball",
+    "Musketeer",
+    "Wizard"
+   ],
+   "weak_counters_need_partner": [],
+   "not_answers_alone": [
+    "Arrows"
+   ],
+   "tips": [
+    "Arrows does not kill Skeleton Dragons"
+   ],
+   "synergies_seen_in_meta_decks": [],
+   "sources": [
+    "https://trophycoach.com/guides/arena-4-best-deck-guide"
+   ],
+   "confidence": "medium",
+   "in_counters_json": true,
+   "new_vs_counters_json": []
+  },
+  "Mortar": {
+   "counters": [
+    "Rocket",
+    "Knight",
+    "Battle Ram"
+   ],
+   "weak_counters_need_partner": [],
+   "not_answers_alone": [],
+   "tips": [
+    "Rocket L7 (1,020) kills it"
+   ],
+   "synergies_seen_in_meta_decks": [],
+   "sources": [
+    "https://trophycoach.com/guides/arena-5-best-deck-guide"
+   ],
+   "confidence": "medium",
+   "in_counters_json": true,
+   "new_vs_counters_json": [
+    "Battle Ram"
+   ]
+  }
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "about": "Progression for a new account: what to level, how to spend gold, forms. Feeds tools/deck-builder.py and the auto-upgrade agent (gold only; gems and real money stay off).",
+ "built": "2026-12-20",
+ "by": "strategy research agent (web, public pages only; facts reworded)",
+ "grid": "X 0-18 from the left wall, Y 0-32 from MY back wall (data/arena-tactics.md). Left-lane numbers; right lane X -> 18 - X.",
+ "confidence": "high = 2+ sources or numbers that match data/card-mechanics.json; medium = one good source; low = sources disagree or unverified",
+ "levels": "numbers quoted from guides are Level 11 unless noted; our bot plays ~L3-5 cards vs ~L6 enemies (outbox/2026-12-20-card-mechanics.md)",
+ "rules": [
+  {
+   "rule": "Pick ONE main deck and put gold into its 8 cards; switching decks resets both your gold and your timing.",
+   "sources": [
+    "https://trophycoach.com/guides/f2p-progression-guide",
+    "https://trophycoach.com/guides/arena-7-best-deck-guide"
+   ],
+   "confidence": "high"
+  },
+  {
+   "rule": "Gold order: win condition first, then the card that answers the most common enemy win condition (a building: Cannon/Goblin Cage/Inferno Tower vs Giant/Hog/Battle Ram; Arrows vs Goblin Barrel), then the key spell, then the tank killer, then support, then cycle cards.",
+   "sources": [
+    "https://trophycoach.com/guides/f2p-progression-guide",
+    "https://trophycoach.com/guides/arena-4-best-deck-guide",
+    "https://trophycoach.com/guides/arena-5-best-deck-guide",
+    "https://trophycoach.com/guides/arena-6-best-deck-guide",
+    "https://trophycoach.com/guides/arena-8-best-deck-guide"
+   ],
+   "confidence": "high"
+  },
+  {
+   "rule": "Exception: spare gold can take any card from level 1 to 9 cheaply (a Common costs 7,625 gold for those 8 levels).",
+   "numbers": {
+    "common_L1_to_L9_gold": 7625
+   },
+   "sources": [
+    "https://trophycoach.com/guides/f2p-progression-guide"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "rule": "Level 11->15 costs 215,000 gold per card whatever the rarity (1,720,000 for a deck); 15->16 120,000 per card. Bring the whole deck to 15 before any 16.",
+   "numbers": {
+    "L11_to_L15_gold_per_card": 215000,
+    "L15_to_L16": 120000
+   },
+   "sources": [
+    "https://trophycoach.com/guides/f2p-progression-guide"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "rule": "Cards needed L11->15 per card: Common 13,000, Rare 2,700, Epic 350, Legendary 41, Champion 26.",
+   "sources": [
+    "https://trophycoach.com/guides/f2p-progression-guide"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "rule": "Forms: Evolution slot at Arena 3, Hero at Arena 5 (first Hero 200 Hero Coins; free pass gives 75/season; extra coins become gems 1:1), Wild at Arena 10. Use Wild Shards on an Evolution of a main-deck card. Most decks at 1,000-2,600 run no forms: a form is a bonus on a deck that already works.",
+   "sources": [
+    "https://trophycoach.com/guides/f2p-progression-guide",
+    "https://trophycoach.com/guides/arena-4-best-deck-guide",
+    "https://trophycoach.com/guides/arena-5-best-deck-guide",
+    "https://trophycoach.com/guides/arena-6-best-deck-guide",
+    "https://trophycoach.com/guides/arena-8-best-deck-guide"
+   ],
+   "confidence": "high"
+  },
+  {
+   "rule": "Lucky Chests skip copies of max-level cards while you own < 60 max cards (since Feb 23 2026); do not max spare Commons to game it.",
+   "sources": [
+    "https://trophycoach.com/guides/f2p-progression-guide"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "rule": "Free income: daily battle rewards, free Pass Royale track (Hero Coins, Wild Shards, gems, gold crates), Clan Gifts (up to 10 a season, up to 850 gold each), Mastery tasks (gold). Request/donate in a clan.",
+   "sources": [
+    "https://trophycoach.com/guides/f2p-progression-guide"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "rule": "Do not spend gems on cosmetics.",
+   "sources": [
+    "https://trophycoach.com/guides/f2p-progression-guide"
+   ],
+   "confidence": "high"
+  },
+  {
+   "rule": "Level gaps matter at low trophies: arena medians are 6-7 (Arena 4), 7 (Arena 5), 7-8 (Arena 6-7), ~8 (Arena 8, Giant/Royal Giant 9). Our cards are L3-5 vs ~L6 enemies.",
+   "sources": [
+    "https://trophycoach.com/guides/arena-4-best-deck-guide",
+    "https://trophycoach.com/guides/arena-5-best-deck-guide",
+    "https://trophycoach.com/guides/arena-6-best-deck-guide",
+    "https://trophycoach.com/guides/arena-7-best-deck-guide",
+    "https://trophycoach.com/guides/arena-8-best-deck-guide",
+    "matches/ (our own logs; tools/strategy-evidence.py)"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "deck_upgrade_orders_seen": {
+  "Hog Cycle": [
+   "Hog Rider",
+   "Cannon",
+   "Musketeer"
+  ],
+  "Training Camp Giant": [
+   "Giant",
+   "Musketeer",
+   "Mini P.E.K.K.A"
+  ],
+  "Goblin Barrel Witch": [
+   "Goblin Barrel",
+   "Witch",
+   "Mini P.E.K.K.A"
+  ],
+  "P.E.K.K.A Battle Ram": [
+   "P.E.K.K.A",
+   "Battle Ram"
+  ],
+  "Battle Ram Wizard": [
+   "Battle Ram",
+   "Wizard"
+  ],
+  "Battle Ram Giant": [
+   "Giant",
+   "Wizard"
+  ]
+ },
+ "for_account-a": "Our deck is the \"Training Camp Giant\" list with Spear Goblins in place of Fireball. The public list runs Fireball; we own Fireball (L3), Goblin Cage (L3) and Tombstone (L3). Upgrade order from the guides: Giant -> Musketeer -> Mini P.E.K.K.A.",
+ "gaps": "Trade tokens, King-level gates, Star Points and Evolution shard costs were not on the pages read."
+}

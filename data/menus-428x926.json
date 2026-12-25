@@ -1,0 +1,15 @@
+{
+  "device": "iPhone 12 Pro Max, portrait, Clash Royale full screen",
+  "size": [428, 926],
+  "measured": "Dec 19 2026 ~20:10 from WDA screenshots (1284x2778 px = 3x) of account-a's home and a Training result screen. Boxes [x, y, w, h], taps [x, y], device points.",
+  "menus": {
+    "name":       [10, 190, 130, 32],
+    "trophies":   [172, 192, 52, 30],
+    "battleText": [148, 705, 142, 75],
+    "battleTap":  [218, 742],
+    "okBand":     [30, 560, 368, 366],
+    "okMinHeight": 9,
+    "resultTap":  [212, 784],
+    "roadTap":    [214, 870]
+  }
+}

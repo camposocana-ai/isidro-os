@@ -1,0 +1,274 @@
+{
+ "about": "Evolutions and Heroes (Season 90, Dec 2026).",
+ "built": "2026-12-20",
+ "by": "strategy research agent (web, public pages only; facts reworded)",
+ "grid": "X 0-18 from the left wall, Y 0-32 from MY back wall (data/arena-tactics.md). Left-lane numbers; right lane X -> 18 - X.",
+ "confidence": "high = 2+ sources or numbers that match data/card-mechanics.json; medium = one good source; low = sources disagree or unverified",
+ "levels": "numbers quoted from guides are Level 11 unless noted; our bot plays ~L3-5 cards vs ~L6 enemies (outbox/2026-12-20-card-mechanics.md)",
+ "slots": {
+  "rule": "Three form slots: Evolution (Arena 3), Hero (Arena 5), Wild (Arena 10 / ~3,000 trophies). Max 2 Evolutions (2nd goes in Wild). A Champion takes the Hero slot (or Wild). Archer Queen Evo takes Wild and merges the other two (2 forms). Default top layout: 2 Evos + 1 Hero (66.9% of Ranked sides).",
+  "sources": [
+   "https://trophycoach.com/guides/evolution-tier-list-december-2026",
+   "https://trophycoach.com/guides/f2p-progression-guide",
+   "https://trophycoach.com/guides/arena-7-best-deck-guide"
+  ]
+ },
+ "evo_cycle_rule": "An Evolution card is played as its evolved form after it has been cycled N times (N = \"cycles\" below, 1-2); the evolved copy is visible in hand. Count it like a normal card for elixir.",
+ "evolutions": [
+  {
+   "card": "Knight",
+   "tier": "S",
+   "cycles": 2,
+   "does": "takes much less damage while it is not attacking",
+   "play_against": "do not waste damage on it while it walks; hit it when it is swinging"
+  },
+  {
+   "card": "Skeletons",
+   "tier": "S",
+   "does": "unchanged in S90 (details not on page)"
+  },
+  {
+   "card": "Royal Giant",
+   "tier": "S",
+   "does": "best win-condition Evo (details not on page)"
+  },
+  {
+   "card": "Valkyrie",
+   "tier": "A"
+  },
+  {
+   "card": "Archers",
+   "tier": "A"
+  },
+  {
+   "card": "Executioner",
+   "tier": "A",
+   "does": "axe hits through a line of troops; base dmg 179->186 (S90)"
+  },
+  {
+   "card": "Bats",
+   "tier": "A"
+  },
+  {
+   "card": "Goblin Barrel",
+   "tier": "A",
+   "does": "adds a decoy barrel (Log the real one); base first hit 0.4->0.3 s"
+  },
+  {
+   "card": "Cannon",
+   "tier": "B",
+   "does": "fires an area barrage with knockback; 0.75 s barrage delay since Dec 8, so place it slightly earlier"
+  },
+  {
+   "card": "Electro Giant",
+   "tier": "B"
+  },
+  {
+   "card": "Royal Ghost",
+   "tier": "B"
+  },
+  {
+   "card": "Witch",
+   "tier": "B",
+   "cycles": 1,
+   "does": "heals when a first-wave skeleton dies, can go above its starting HP",
+   "play_against": "kill the skeletons with splash all at once or kill the Witch first"
+  },
+  {
+   "card": "Barbarians",
+   "tier": "B"
+  },
+  {
+   "card": "Skeleton Barrel",
+   "tier": "B"
+  },
+  {
+   "card": "Elite Barbarians",
+   "tier": "C",
+   "cycles": 1,
+   "does": "throws spears (192 since Dec 8, no longer one-shots Spirits) and rages nearby troops"
+  },
+  {
+   "card": "Battle Ram",
+   "tier": "C",
+   "does": "knocks troops back 2 tiles while charging; charges again (repeat charge 286 since Dec 8); leaves 2 Evo Barbarians",
+   "play_against": "a building that survives the first charge takes half damage from later charges"
+  },
+  {
+   "card": "Mega Knight",
+   "tier": "C",
+   "cycles": 1
+  },
+  {
+   "card": "Tesla",
+   "tier": "C"
+  },
+  {
+   "card": "Wall Breakers",
+   "tier": "C"
+  },
+  {
+   "card": "Royal Hogs",
+   "tier": "C",
+   "does": "43 landing damage per hog to troops under it",
+   "play_against": "hold swarms until the hogs land"
+  },
+  {
+   "card": "Furnace",
+   "tier": "C",
+   "does": "Fire Spirit spawn 6 s (was 5)"
+  },
+  {
+   "card": "Giant Snowball",
+   "tier": "C"
+  },
+  {
+   "card": "Wizard",
+   "tier": "C"
+  },
+  {
+   "card": "Giant",
+   "tier": "C",
+   "cycles": 1,
+   "does": "below half HP it leaves a Rage trail that boosts troops behind it",
+   "play_against": "kill it before half HP or splash the troops behind it"
+  },
+  {
+   "card": "Mirror",
+   "tier": "C",
+   "cycles": 2,
+   "does": "copies the last card (its Evo if it has one) for +1 elixir"
+  },
+  {
+   "card": "Goblin Drill",
+   "tier": "D"
+  },
+  {
+   "card": "Archer Queen",
+   "tier": "unranked",
+   "cycles": 1,
+   "does": "adds 2 Sneaky Archers; ability makes the squad invisible and faster-hitting (DPS boost removed Dec 16)"
+  }
+ ],
+ "all_evos_with_pictures_in_card_art_extra": "archers, baby-dragon, barbarians, bats, battle-ram, bomber, cannon, dart-goblin, electro-dragon, executioner, firecracker, furnace, giant-snowball, goblin-barrel, goblin-cage, goblin-drill, goblin-giant, hunter, ice-spirit, inferno-dragon, knight, lumberjack, mega-knight, mortar, musketeer, pekka, royal-ghost, royal-giant, royal-hogs, royal-recruits, skeleton-army, skeleton-barrel, skeletons, tesla, valkyrie, wall-breakers, witch, wizard, zap (+ hero-ev1 forms)",
+ "heroes": [
+  {
+   "card": "Electro Wizard",
+   "ability": "Surging Strikes",
+   "cost": 2,
+   "ranked_use": 0.077
+  },
+  {
+   "card": "Ice Wizard",
+   "ability": "Frosty Fella",
+   "cost": 2,
+   "ranked_use": 0.047,
+   "does": "companion (81 HP since Dec 8), 4.5 s, no slow after"
+  },
+  {
+   "card": "Berserker",
+   "ability": "Savage Survival",
+   "cost": 3
+  },
+  {
+   "card": "Valkyrie",
+   "ability": "Wild Whirlwind",
+   "cost": 3,
+   "ranked_use": 0.11,
+   "does": "dash 5.0 tiles, 10% damage reduction (Dec 8)"
+  },
+  {
+   "card": "Tombstone",
+   "ability": "Regal Revival",
+   "cost": 5
+  },
+  {
+   "card": "Dark Prince",
+   "ability": "Destructive Dismount",
+   "cost": 3
+  },
+  {
+   "card": "Bowler",
+   "ability": "Stone Swish",
+   "cost": 2,
+   "does": "ability damage 366"
+  },
+  {
+   "card": "Balloon",
+   "ability": "Coffin Cadets",
+   "cost": 2,
+   "does": "Skeletrooper targets the nearest ground troop within 6 tiles: keep ground air-defenders 1-2 tiles further back"
+  },
+  {
+   "card": "Magic Archer",
+   "ability": "Triple Threat",
+   "cost": 2
+  },
+  {
+   "card": "Barbarian Barrel",
+   "ability": "Rowdy Reroll",
+   "cost": 1
+  },
+  {
+   "card": "Mega Minion",
+   "ability": "Wounding Warp",
+   "cost": 2
+  },
+  {
+   "card": "Goblins",
+   "ability": "Banner Brigade",
+   "cost": 1,
+   "does": "when the last Goblin falls a banner stays briefly; 1 elixir calls 2 Goblins to it"
+  },
+  {
+   "card": "Wizard",
+   "ability": "Fiery Flight",
+   "cost": 1
+  },
+  {
+   "card": "Ice Golem",
+   "ability": "Snowstorm",
+   "cost": 2
+  },
+  {
+   "card": "Knight",
+   "ability": "Triumphant Taunt",
+   "cost": 2,
+   "does": "pulls enemy fire onto the Knight (protects a Hog or a Musketeer)"
+  },
+  {
+   "card": "Mini P.E.K.K.A",
+   "ability": "Breakfast Boost",
+   "cost": 1,
+   "does": "save for a full meter"
+  },
+  {
+   "card": "Musketeer",
+   "ability": "Trusty Turret",
+   "cost": 3
+  },
+  {
+   "card": "Giant",
+   "ability": "Heroic Hurl",
+   "cost": 2,
+   "does": "grabs a troop within 2 tiles and throws it; buildings cannot be thrown",
+   "play_against": "answer Hero Giant with buildings, or melee after the Hurl is spent"
+  }
+ ],
+ "hero_rules": [
+  "abilities are single-use per deployment since Aug 4 2026 (Boss Bandit excepted)",
+  "first Hero costs 200 Hero Coins (from Arena 5); free pass gives 75 a season",
+  "use a Hero only on a card that is on the field when you need it, in a deck that already works"
+ ],
+ "gaps": "Most Evo/Hero ability numbers are not on the public pages read (Fandom refused automated reads, HTTP 402). Hero ability effects listed only where a page described them.",
+ "sources": [
+  "https://trophycoach.com/guides/evolution-tier-list-december-2026",
+  "https://trophycoach.com/heroes",
+  "https://trophycoach.com/guides/clash-royale-fight-the-holiday-spirit-season-90-guide",
+  "https://trophycoach.com/guides/giant-guide",
+  "https://trophycoach.com/guides/how-to-counter-balloon-deck",
+  "https://trophycoach.com/guides/arena-7-best-deck-guide",
+  "https://games.gg/clash-royale/guides/clash-royale-goblins-hero-goblins-every-goblin-card/",
+  "https://trophycoach.com/guides/f2p-progression-guide"
+ ]
+}

@@ -1,0 +1,337 @@
+{
+ "Archers": {
+  "air": false,
+  "counters": [
+   {
+    "card": "Arrows",
+    "spot": "on_top",
+    "why": "Learned from losses: in hand and affordable in 33 lost tower moments vs Archers, and the bot waited. Play it sooner. (kills both archers in one cast)",
+    "elixir_trade": "even"
+   },
+   {
+    "card": "Knight",
+    "spot": "path",
+    "why": "Learned from losses: in hand and affordable in 20 lost tower moments vs Archers, and the bot waited. Play it sooner. (tanks and kills them one by one)",
+    "elixir_trade": "even"
+   },
+   {
+    "card": "Musketeer",
+    "spot": "behind_tower",
+    "why": "Learned from losses: in hand and affordable in 19 lost tower moments vs Archers, and the bot waited. Play it sooner. ([mechanics Dec 20] Range 6 vs 5: she shoots first and keeps ~2/3 of her HP (our L5 vs their L6).)",
+    "elixir_trade": "even"
+   },
+   {
+    "card": "The Log",
+    "spot": "on_top",
+    "why": "Learned from losses: in hand and affordable in 5 lost tower moments vs Archers, and the bot waited. Play it sooner. (rolls through both; tower finishes them)",
+    "elixir_trade": "positive"
+   }
+  ],
+  "avoid": [
+   {
+    "card": "Minions",
+    "why": "Learned from losses: played against Archers in 26 lost tower moments and the tower still lost a big chunk."
+   },
+   {
+    "card": "Archers",
+    "why": "Learned from losses: played against Archers in 10 lost tower moments and the tower still lost a big chunk."
+   }
+  ],
+  "notes": "Learned from losses (tools/loss-review.py, 68 lost tower moments with Archers near). Knight is a table counter but was played in 12 lost tower moments vs Archers: check its spot and timing. Arrows is a table counter but was played in 5 lost tower moments vs Archers: check its spot and timing."
+ },
+ "Balloon": {
+  "air": true,
+  "counters": [],
+  "avoid": [],
+  "notes": "Learned from losses (tools/loss-review.py, 12 lost tower moments with Balloon near). No table counter for Balloon was in hand in 4 lost tower moments: deck gap."
+ },
+ "Bats": {
+  "air": true,
+  "counters": [
+   {
+    "card": "Arrows",
+    "spot": "on_top",
+    "why": "Learned from losses: in hand and affordable in 25 lost tower moments vs Bats, and the bot waited. Play it sooner. (Wide splash guarantees the kill)",
+    "elixir_trade": "negative"
+   }
+  ],
+  "avoid": [
+   {
+    "card": "Mini P.E.K.K.A",
+    "why": "Learned from losses: played against Bats in 13 lost tower moments and the tower still lost a big chunk."
+   },
+   {
+    "card": "Musketeer",
+    "why": "Learned from losses: played against Bats in 4 lost tower moments and the tower still lost a big chunk."
+   },
+   {
+    "card": "Knight",
+    "why": "Learned from losses: played against Bats in 3 lost tower moments and the tower still lost a big chunk."
+   },
+   {
+    "card": "Spear Goblins",
+    "why": "Learned from losses: played against Bats in 3 lost tower moments and the tower still lost a big chunk."
+   },
+   {
+    "card": "Archers",
+    "why": "Learned from losses: played against Bats in 3 lost tower moments and the tower still lost a big chunk."
+   }
+  ],
+  "notes": "Learned from losses (tools/loss-review.py, 53 lost tower moments with Bats near). Arrows is a table counter but was played in 4 lost tower moments vs Bats: check its spot and timing. No table counter for Bats was in hand in 11 lost tower moments: deck gap."
+ },
+ "Elixir Golem": {
+  "air": false,
+  "counters": [],
+  "avoid": [],
+  "notes": "Learned from losses (tools/loss-review.py, 5 lost tower moments with Elixir Golem near). No table counter for Elixir Golem was in hand in 5 lost tower moments: deck gap."
+ },
+ "Giant": {
+  "air": false,
+  "counters": [
+   {
+    "card": "Mini P.E.K.K.A",
+    "spot": "path",
+    "why": "Learned from losses: in hand and affordable in 41 lost tower moments vs Giant, and the bot waited. Play it sooner. (Huge hits kill the Giant fast and survive)",
+    "elixir_trade": "positive"
+   },
+   {
+    "card": "Minions",
+    "spot": "path",
+    "why": "Learned from losses: in hand and affordable in 35 lost tower moments vs Giant, and the bot waited. Play it sooner. (The Giant can't hit air: 3 Minions on it with my tower's help take it down for 3 (opponent review Dec 20: Minions were in hand in Giant losses but missing from this list))",
+    "elixir_trade": "positive"
+   }
+  ],
+  "avoid": [
+   {
+    "card": "Archers",
+    "why": "Learned from losses: played against Giant in 38 lost tower moments and the tower still lost a big chunk."
+   },
+   {
+    "card": "Knight",
+    "why": "Learned from losses: played against Giant in 36 lost tower moments and the tower still lost a big chunk."
+   },
+   {
+    "card": "Spear Goblins",
+    "why": "Learned from losses: played against Giant in 34 lost tower moments and the tower still lost a big chunk."
+   },
+   {
+    "card": "Musketeer",
+    "why": "Learned from losses: played against Giant in 27 lost tower moments and the tower still lost a big chunk."
+   },
+   {
+    "card": "Arrows",
+    "why": "Learned from losses: played against Giant in 15 lost tower moments and the tower still lost a big chunk."
+   }
+  ],
+  "notes": "Learned from losses (tools/loss-review.py, 206 lost tower moments with Giant near). Minions is a table counter but was played in 29 lost tower moments vs Giant: check its spot and timing. Mini PEKKA is a table counter but was played in 12 lost tower moments vs Giant: check its spot and timing. No table counter for Giant was in hand in 27 lost tower moments: deck gap."
+ },
+ "Goblin Cage": {
+  "air": false,
+  "counters": [
+   {
+    "card": "Mini P.E.K.K.A",
+    "spot": "path",
+    "why": "Learned from losses: in hand and affordable in 4 lost tower moments vs Goblin Cage, and the bot waited. Play it sooner. (kills the Brawler in a few hits)",
+    "elixir_trade": "even"
+   },
+   {
+    "card": "Knight",
+    "spot": "path",
+    "why": "Learned from losses: in hand and affordable in 4 lost tower moments vs Goblin Cage, and the bot waited. Play it sooner. (tanks and kills the Brawler)",
+    "elixir_trade": "positive"
+   }
+  ],
+  "avoid": [],
+  "notes": "Learned from losses (tools/loss-review.py, 7 lost tower moments with Goblin Cage near). Minions is a table counter but was played in 3 lost tower moments vs Goblin Cage: check its spot and timing."
+ },
+ "Goblin Hut": {
+  "air": false,
+  "counters": [],
+  "avoid": [],
+  "notes": "Learned from losses (tools/loss-review.py, 8 lost tower moments with Goblin Hut near). No table counter for Goblin Hut was in hand in 8 lost tower moments: deck gap."
+ },
+ "Goblins": {
+  "air": false,
+  "counters": [
+   {
+    "card": "Arrows",
+    "spot": "on_top",
+    "why": "Learned from losses: in hand and affordable in 121 lost tower moments vs Goblins, and the bot waited. Play it sooner. (sure kill, a little overspent)",
+    "elixir_trade": "negative"
+   },
+   {
+    "card": "Minions",
+    "spot": "path",
+    "why": "Learned from losses: in hand and affordable in 56 lost tower moments vs Goblins, and the bot waited. Play it sooner. (Goblins can't hit air: Minions kill all of them and live (opponent review Dec 20))",
+    "elixir_trade": "positive"
+   },
+   {
+    "card": "Archers",
+    "spot": "behind_tower",
+    "why": "Learned from losses: in hand and affordable in 29 lost tower moments vs Goblins, and the bot waited. Play it sooner. (Out of the Goblins' reach behind the tower; the tower and Archers kill them before they arrive (opponent review Dec 20))",
+    "elixir_trade": "even"
+   },
+   {
+    "card": "Spear Goblins",
+    "spot": "behind_tower",
+    "why": "Learned from losses: in hand and affordable in 26 lost tower moments vs Goblins, and the bot waited. Play it sooner. ([mechanics Dec 20] Range 5 vs melee: they shoot first; 2 for 2. Ours L4 vs their L6 Goblins: win with 1 of 3 left, no tower damage.)",
+    "elixir_trade": "even"
+   },
+   {
+    "card": "The Log",
+    "spot": "on_top",
+    "why": "Learned from losses: in hand and affordable in 7 lost tower moments vs Goblins, and the bot waited. Play it sooner. (kills all four in one roll)",
+    "elixir_trade": "even"
+   }
+  ],
+  "avoid": [
+   {
+    "card": "Musketeer",
+    "why": "Learned from losses: played against Goblins in 65 lost tower moments and the tower still lost a big chunk."
+   },
+   {
+    "card": "Knight",
+    "why": "Learned from losses: played against Goblins in 37 lost tower moments and the tower still lost a big chunk."
+   },
+   {
+    "card": "Mini P.E.K.K.A",
+    "why": "Learned from losses: played against Goblins in 27 lost tower moments and the tower still lost a big chunk."
+   }
+  ],
+  "notes": "Learned from losses (tools/loss-review.py, 212 lost tower moments with Goblins near). Archers is a table counter but was played in 36 lost tower moments vs Goblins: check its spot and timing. Spear Goblins is a table counter but was played in 33 lost tower moments vs Goblins: check its spot and timing. Arrows is a table counter but was played in 27 lost tower moments vs Goblins: check its spot and timing. Minions is a table counter but was played in 20 lost tower moments vs Goblins: check its spot and timing. No table counter for Goblins was in hand in 3 lost tower moments: deck gap."
+ },
+ "Knight": {
+  "air": false,
+  "counters": [
+   {
+    "card": "Mini P.E.K.K.A",
+    "spot": "path",
+    "why": "Learned from losses: in hand and affordable in 19 lost tower moments vs Knight, and the bot waited. Play it sooner. ([mechanics Dec 20] Kills it in 3-5 hits and survives: about half its HP left at our levels (MP L5 vs Knight L6), 70% at equal level.)",
+    "elixir_trade": "even"
+   },
+   {
+    "card": "Musketeer",
+    "spot": "behind_tower",
+    "why": "Learned from losses: in hand and affordable in 17 lost tower moments vs Knight, and the bot waited. Play it sooner. (Shoots him from range with tower help)",
+    "elixir_trade": "even"
+   },
+   {
+    "card": "Minions",
+    "spot": "path",
+    "why": "Learned from losses: in hand and affordable in 14 lost tower moments vs Knight, and the bot waited. Play it sooner. ([mechanics Dec 20] The Knight cannot hit air: 3 Minions kill it untouched. Drop them on it before it reaches the tower, or it hits the tower meanwhile (~380 at our levels).)",
+    "elixir_trade": "even"
+   }
+  ],
+  "avoid": [
+   {
+    "card": "Archers",
+    "why": "Learned from losses: played against Knight in 10 lost tower moments and the tower still lost a big chunk."
+   },
+   {
+    "card": "Knight",
+    "why": "Learned from losses: played against Knight in 8 lost tower moments and the tower still lost a big chunk."
+   },
+   {
+    "card": "Spear Goblins",
+    "why": "Learned from losses: played against Knight in 3 lost tower moments and the tower still lost a big chunk."
+   }
+  ],
+  "notes": "Learned from losses (tools/loss-review.py, 61 lost tower moments with Knight near). Minions is a table counter but was played in 8 lost tower moments vs Knight: check its spot and timing. Mini PEKKA is a table counter but was played in 3 lost tower moments vs Knight: check its spot and timing. Musketeer is a table counter but was played in 3 lost tower moments vs Knight: check its spot and timing."
+ },
+ "Minions": {
+  "air": true,
+  "counters": [
+   {
+    "card": "Arrows",
+    "spot": "on_top",
+    "why": "Learned from losses: in hand and affordable in 10 lost tower moments vs Minions, and the bot waited. Play it sooner. (Kills all three minions for 3 elixir)",
+    "elixir_trade": "even"
+   },
+   {
+    "card": "Musketeer",
+    "spot": "behind_tower",
+    "why": "Learned from losses: in hand and affordable in 5 lost tower moments vs Minions, and the bot waited. Play it sooner. ([mechanics Dec 20] Outranges them (6 vs 1.6) and kills them one by one with the tower; she lives (100% at our L5 vs their L6).)",
+    "elixir_trade": "even"
+   },
+   {
+    "card": "Archers",
+    "spot": "behind_tower",
+    "why": "Learned from losses: in hand and affordable in 3 lost tower moments vs Minions, and the bot waited. Play it sooner. (With tower help they win the duel)",
+    "elixir_trade": "even"
+   },
+   {
+    "card": "Spear Goblins",
+    "spot": "behind_tower",
+    "why": "Learned from losses: in hand and affordable in 3 lost tower moments vs Minions, and the bot waited. Play it sooner. ([mechanics Dec 20] Three spears hit air from range 5; 2 for 3. Ours L4 vs their L6 Minions: win with 2 of 3 left.)",
+    "elixir_trade": "positive"
+   }
+  ],
+  "avoid": [
+   {
+    "card": "Minions",
+    "why": "Learned from losses: played against Minions in 4 lost tower moments and the tower still lost a big chunk."
+   }
+  ],
+  "notes": "Learned from losses (tools/loss-review.py, 29 lost tower moments with Minions near). Spear Goblins is a table counter but was played in 3 lost tower moments vs Minions: check its spot and timing. Archers is a table counter but was played in 3 lost tower moments vs Minions: check its spot and timing."
+ },
+ "Musketeer": {
+  "air": false,
+  "counters": [
+   {
+    "card": "Mini P.E.K.K.A",
+    "spot": "path",
+    "why": "Learned from losses: in hand and affordable in 7 lost tower moments vs Musketeer, and the bot waited. Play it sooner. (One hit kills it at equal level)",
+    "elixir_trade": "even"
+   },
+   {
+    "card": "Knight",
+    "spot": "path",
+    "why": "Learned from losses: in hand and affordable in 3 lost tower moments vs Musketeer, and the bot waited. Play it sooner. ([mechanics Dec 20] At equal level the Knight tanks and kills her; at our levels (Knight L3 vs Musketeer L6) it wins with ~2% HP: only with the tower. Mini P.E.K.K.A reaches her faster (1.5 tiles/s).)",
+    "elixir_trade": "even"
+   }
+  ],
+  "avoid": [
+   {
+    "card": "Archers",
+    "why": "Learned from losses: played against Musketeer in 3 lost tower moments and the tower still lost a big chunk."
+   }
+  ],
+  "notes": "Learned from losses (tools/loss-review.py, 9 lost tower moments with Musketeer near). "
+ },
+ "Night Witch": {
+  "air": false,
+  "counters": [],
+  "avoid": [],
+  "notes": "Learned from losses (tools/loss-review.py, 5 lost tower moments with Night Witch near). No table counter for Night Witch was in hand in 5 lost tower moments: deck gap."
+ },
+ "Skeletons": {
+  "air": false,
+  "counters": [],
+  "avoid": [],
+  "notes": "Learned from losses (tools/loss-review.py, 18 lost tower moments with Skeletons near). Archers is a table counter but was played in 3 lost tower moments vs Skeletons: check its spot and timing."
+ },
+ "Spear Goblins": {
+  "air": false,
+  "counters": [
+   {
+    "card": "Arrows",
+    "spot": "on_top",
+    "why": "Learned from losses: in hand and affordable in 11 lost tower moments vs Spear Goblins, and the bot waited. Play it sooner. (sure kill, small overspend)",
+    "elixir_trade": "negative"
+   }
+  ],
+  "avoid": [
+   {
+    "card": "Knight",
+    "why": "Learned from losses: played against Spear Goblins in 3 lost tower moments and the tower still lost a big chunk."
+   }
+  ],
+  "notes": "Learned from losses (tools/loss-review.py, 20 lost tower moments with Spear Goblins near). Archers is a table counter but was played in 4 lost tower moments vs Spear Goblins: check its spot and timing. Spear Goblins is a table counter but was played in 3 lost tower moments vs Spear Goblins: check its spot and timing."
+ },
+ "Tombstone": {
+  "air": false,
+  "counters": [],
+  "avoid": [],
+  "notes": "Learned from losses (tools/loss-review.py, 10 lost tower moments with Tombstone near). No table counter for Tombstone was in hand in 10 lost tower moments: deck gap."
+ }
+}

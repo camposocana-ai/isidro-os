@@ -1,0 +1,227 @@
+{
+ "about": "Elixir, timing, phase and King rules.",
+ "built": "2026-12-20",
+ "by": "strategy research agent (web, public pages only; facts reworded)",
+ "grid": "X 0-18 from the left wall, Y 0-32 from MY back wall (data/arena-tactics.md). Left-lane numbers; right lane X -> 18 - X.",
+ "confidence": "high = 2+ sources or numbers that match data/card-mechanics.json; medium = one good source; low = sources disagree or unverified",
+ "levels": "numbers quoted from guides are Level 11 unless noted; our bot plays ~L3-5 cards vs ~L6 enemies (outbox/2026-12-20-card-mechanics.md)",
+ "rules": [
+  {
+   "id": "elixir-rates",
+   "topic": "phases",
+   "rule": "Start with 7. Single elixir 1 per 2.8 s (3:00-1:00 on the clock); double 1 per 1.4 s (last minute + first minute of overtime); triple ~1 per 0.93 s (last minute of overtime). Max 10.",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide",
+    "https://trophycoach.com/guides/how-to-play-beatdown-decks"
+   ],
+   "confidence": "high",
+   "numbers": {
+    "start": 7,
+    "single_s_per_elixir": 2.8,
+    "double_s": 1.4,
+    "triple_s": 0.93,
+    "regen_starts_s": 2.8,
+    "last_minute_income": 43,
+    "first_two_minutes_income": 49
+   },
+   "note": "Overtime length: the beatdown guide implies 2 minutes (double then triple). Our Brain counts overtime as timer reset after <= 10 s; our results flag overtime on 119/328 matches, but several of those logs run only ~3:00. Check the results writer."
+  },
+  {
+   "id": "card-cycle",
+   "topic": "cycle",
+   "rule": "A played card comes back after 4 more of your plays (8-card deck, 4 in hand).",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide",
+    "https://trophycoach.com/guides/how-to-counter-hog-cycle-deck"
+   ],
+   "confidence": "high",
+   "numbers": {
+    "plays_until_back": 4
+   }
+  },
+  {
+   "id": "play-second",
+   "topic": "opening",
+   "rule": "Let the opponent play first when you can; the first ~30 s are for information. With a heavy deck always let them play first.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-read-opponent-deck-clash-royale",
+    "https://trophycoach.com/guides/elixir-management-mastery-guide"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "opener",
+   "topic": "opening",
+   "rule": "If you must play first: a cheap card you do not need on defence, in the back. A 5+ opener shows your deck and invites a cheap counter. At most one card before they show one.",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide",
+    "https://trophycoach.com/guides/how-to-read-opponent-deck-clash-royale"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "count-enemy-elixir",
+   "topic": "elixir",
+   "rule": "Start their count at 7, add ~1 per 2.8 s (1.4 in double), subtract every card and Hero ability. If idle for several seconds assume 10. Push after they spend 6+.",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide"
+   ],
+   "confidence": "high",
+   "numbers": {
+    "push_after_spend": 6
+   }
+  },
+  {
+   "id": "leak",
+   "topic": "elixir",
+   "rule": "Sitting at 10 wastes ~0.36 elixir/s in single. Ranked losers leaked 5.13 elixir a game on average, winners 3.36. A short leak while holding the answer to a known threat is fine.",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide"
+   ],
+   "confidence": "high",
+   "numbers": {
+    "loser_leak": 5.13,
+    "winner_leak": 3.36
+   }
+  },
+  {
+   "id": "lead-decay",
+   "topic": "punish",
+   "rule": "An elixir lead fades as both bars fill: +4 in single elixir lasts ~11 s. Use it now.",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide"
+   ],
+   "confidence": "medium",
+   "numbers": {
+    "plus4_lasts_s": 11
+   }
+  },
+  {
+   "id": "punish-tank-back",
+   "topic": "punish",
+   "rule": "When they spend 5+ on a tank at the back (single elixir), push the opposite lane at once. A Golem at 10 leaves them 2; a 7-elixir P.E.K.K.A leaves <= 3.",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide",
+    "https://trophycoach.com/guides/how-to-counter-beatdown-decks",
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck",
+    "https://trophycoach.com/guides/arena-6-best-deck-guide"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "punish-xbow",
+   "topic": "punish",
+   "rule": "After an X-Bow lands they have <= 4: hit the other bridge with a fast win condition.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-xbow-deck"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "counter-push-timing",
+   "topic": "counter-push",
+   "rule": "Push on their 1st or 2nd play after they spend the card that answers your win condition, not the 3rd/4th. After a defence, put the win condition or support in front of survivors right away; best right after they spent 7-9 on one defence.",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide",
+    "https://trophycoach.com/guides/how-to-play-beatdown-decks"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "dont-split-mid-push",
+   "topic": "double elixir",
+   "rule": "Mid-push, answer the other lane with ONE cheap defender only, unless they would take a tower.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-play-beatdown-decks"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "double-elixir",
+   "topic": "double elixir",
+   "rule": "Double elixir (clock 1:00): commit to the plan; beatdown starts its biggest push (a Giant then reaches the bridge with 7-10 elixir for support); cycle decks cycle the win condition more; push both lanes when you can afford a defender and an attack. Overspending on defence now is costly.",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide",
+    "https://trophycoach.com/guides/how-to-play-beatdown-decks",
+    "https://trophycoach.com/guides/arena-7-best-deck-guide",
+    "https://trophycoach.com/guides/how-to-counter-hog-cycle-deck"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "triple-elixir",
+   "topic": "triple elixir",
+   "rule": "Once triple elixir starts, put tanks in both lanes; do not wait for a perfect push.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-play-beatdown-decks"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "tiebreak",
+   "topic": "overtime",
+   "rule": "If crowns are level when overtime ends, all towers drain evenly until the lowest one falls: the side with the lowest tower loses. Behind on lowest tower: any chip wins. Ahead: defend cheaply and only attack right after they spend.",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "spell-chip",
+   "topic": "end game",
+   "rule": "Casts to kill a full 3,052 HP Princess Tower: Rocket 9, Lightning 12, Fireball 20, Log 88. Finish thresholds Rocket 342, Lightning 265, Fireball 159, Log 35 (L11).",
+   "sources": [
+    "https://trophycoach.com/guides/spell-cycling-strategy-guide"
+   ],
+   "confidence": "high",
+   "numbers": {
+    "rocket": 342,
+    "lightning": 265,
+    "fireball": 159,
+    "log": 35
+   }
+  },
+  {
+   "id": "heavy-in-single",
+   "topic": "opening",
+   "rule": "Do not spend 7+ behind the King in single elixir (leaves <= 3 to defend the other lane); hold heavy cards until double elixir or right after a defence.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "take-chip",
+   "topic": "defence",
+   "rule": "Take a little tower damage rather than commit to a play you cannot back up; do not spend elixir only to save tower HP.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-read-opponent-deck-clash-royale",
+    "https://trophycoach.com/guides/how-to-play-beatdown-decks",
+    "https://trophycoach.com/guides/how-to-counter-beatdown-decks"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "king-activation",
+   "topic": "king",
+   "rule": "Waking your own King early (a troop pulled onto the King, or Tornado on an attacker) gives you a third shooter for the rest of the match; never let your spells touch THEIR King while both their towers stand.",
+   "sources": [
+    "data/arena-tactics.json (ours)",
+    "https://trophycoach.com/guides/how-to-counter-hog-cycle-deck"
+   ],
+   "confidence": "medium",
+   "note": "No trophycoach page read here covers King activation; rules come from our arena-tactics geometry and the Tornado line in the Hog guide."
+  },
+  {
+   "id": "hero-ability-single-use",
+   "topic": "abilities",
+   "rule": "Since Aug 4 2026 Hero and Champion abilities are single-use per deployment (except Boss Bandit). Count their ability cost (1-5 elixir) in the enemy elixir.",
+   "sources": [
+    "https://trophycoach.com/tools/meta-tracker/goblinstein",
+    "https://games.gg/clash-royale/guides/clash-royale-goblins-hero-goblins-every-goblin-card/",
+    "https://trophycoach.com/guides/elixir-management-mastery-guide"
+   ],
+   "confidence": "medium"
+  }
+ ]
+}

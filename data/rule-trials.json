@@ -1,0 +1,741 @@
+{
+  "note" : "Rule A\/B trials. A = rule on, B = rule off. Seeded 12\/19\/26 with the 5 rules that played the most cards: counter-push 122, defend-swarm 96, defend-ranged 94, defend-knight 78, defend-tank 52.",
+  "state" : [
+    {
+      "arm" : "A",
+      "at" : "2026-12-19 22:20:20",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-19_22-20-20",
+      "rule" : "counter-push"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-19 22:24:11",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-19_22-24-11",
+      "rule" : "counter-push"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-19 22:29:23",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-19_22-29-23",
+      "rule" : "counter-push"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-19 22:34:04",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-19_22-34-04",
+      "rule" : "counter-push"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-19 22:37:31",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-19_22-37-31",
+      "rule" : "counter-push"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-19 22:41:05",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-19_22-41-05",
+      "rule" : "counter-push"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-19 22:45:20",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-19_22-45-20",
+      "rule" : "counter-push"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-19 22:48:50",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-19_22-48-50",
+      "rule" : "counter-push"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-19 22:52:24",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-19_22-52-24",
+      "rule" : "counter-push"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-19 22:56:00",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-19_22-56-00",
+      "rule" : "counter-push"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-19 23:05:49",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-19_23-05-49",
+      "rule" : "counter-push"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-19 23:09:13",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-19_23-09-13",
+      "rule" : "counter-push"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-19 23:13:38",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-19_23-13-38",
+      "rule" : "counter-push"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-19 23:18:14",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-19_23-18-14",
+      "rule" : "counter-push"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-19 23:21:40",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-19_23-21-40",
+      "rule" : "counter-push"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-19 23:27:01",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-19_23-27-01",
+      "rule" : "counter-push"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-19 23:31:22",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-19_23-31-22",
+      "rule" : "counter-push"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-19 23:35:47",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-19_23-35-47",
+      "rule" : "counter-push"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-19 23:39:45",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-19_23-39-45",
+      "rule" : "counter-push"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-19 23:56:34",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-19_23-56-34",
+      "rule" : "counter-push"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 00:00:00",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_00-00-00",
+      "rule" : "defend-swarm"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 00:03:28",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_00-03-28",
+      "rule" : "defend-swarm"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 00:09:54",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_00-09-54",
+      "rule" : "defend-swarm"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 00:12:04",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_00-12-04",
+      "rule" : "defend-swarm"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 00:15:32",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_00-15-32",
+      "rule" : "defend-swarm"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 00:20:04",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_00-20-04",
+      "rule" : "defend-swarm"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 00:31:59",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_00-31-59",
+      "rule" : "defend-swarm"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 00:35:27",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_00-35-27",
+      "rule" : "defend-swarm"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 00:39:27",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_00-39-27",
+      "rule" : "defend-swarm"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 00:44:42",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_00-44-42",
+      "rule" : "defend-swarm"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 00:48:38",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_00-48-38",
+      "rule" : "defend-swarm"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 00:52:16",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_00-52-16",
+      "rule" : "defend-swarm"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 00:56:23",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_00-56-23",
+      "rule" : "defend-swarm"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 00:59:52",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_00-59-52",
+      "rule" : "defend-swarm"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 01:03:15",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_01-03-15",
+      "rule" : "defend-swarm"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 01:07:38",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_01-07-38",
+      "rule" : "defend-swarm"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 01:11:03",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_01-11-03",
+      "rule" : "defend-swarm"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 01:13:01",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_01-13-01",
+      "rule" : "defend-swarm"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 01:17:30",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_01-17-30",
+      "rule" : "defend-swarm"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 01:20:56",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_01-20-56",
+      "rule" : "defend-swarm"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 01:24:45",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_01-24-45",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 01:29:00",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_01-29-00",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 01:32:59",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_01-32-59",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 01:36:24",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_01-36-24",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 01:41:03",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_01-41-03",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 01:44:39",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_01-44-39",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 01:48:03",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_01-48-03",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 01:52:51",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_01-52-51",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 01:54:44",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_01-54-44",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 01:58:10",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_01-58-10",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 02:04:52",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_02-04-52",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 02:10:58",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_02-10-58",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 02:12:32",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_02-12-32",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 02:15:57",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_02-15-57",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 02:21:42",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_02-21-42",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 02:25:07",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_02-25-07",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 02:26:15",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_02-26-15",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 02:31:58",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_02-31-58",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 02:36:15",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_02-36-15",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 02:39:42",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_02-39-42",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 02:44:49",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_02-44-49",
+      "rule" : "defend-ranged"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 02:48:43",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_02-48-43",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 02:52:42",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_02-52-42",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 02:57:18",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_02-57-18",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 03:00:43",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_03-00-43",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 03:04:09",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_03-04-09",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 03:08:50",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_03-08-50",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 03:12:53",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_03-12-53",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 03:16:31",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_03-16-31",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 03:21:25",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_03-21-25",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 03:25:04",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_03-25-04",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 03:28:37",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_03-28-37",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 03:33:30",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_03-33-29",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 03:36:53",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_03-36-53",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 03:43:06",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_03-43-06",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 03:46:32",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_03-46-32",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 03:49:59",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_03-49-59",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 03:54:54",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_03-54-54",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 03:58:59",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_03-58-59",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 04:02:24",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_04-02-24",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 04:07:07",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_04-07-07",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 04:10:32",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_04-10-32",
+      "rule" : "defend-knight"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 04:12:55",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_04-12-55",
+      "rule" : "defend-tank"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 04:18:00",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_04-18-00",
+      "rule" : "defend-tank"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 04:22:23",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_04-22-23",
+      "rule" : "defend-tank"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 04:23:44",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_04-23-44",
+      "rule" : "defend-tank"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 04:28:02",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_04-28-02",
+      "rule" : "defend-tank"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 04:31:59",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_04-31-59",
+      "rule" : "defend-tank"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 04:35:45",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_04-35-45",
+      "rule" : "defend-tank"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 04:40:30",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_04-40-30",
+      "rule" : "defend-tank"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 04:44:10",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_04-44-10",
+      "rule" : "defend-tank"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 04:47:37",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_04-47-37",
+      "rule" : "defend-tank"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 04:52:21",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_04-52-21",
+      "rule" : "defend-tank"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 04:55:48",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_04-55-48",
+      "rule" : "defend-tank"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 05:00:00",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_05-00-00",
+      "rule" : "defend-tank"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 05:12:44",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_05-12-44",
+      "rule" : "defend-tank"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 05:16:09",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_05-16-09",
+      "rule" : "defend-tank"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 05:21:40",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_05-21-40",
+      "rule" : "defend-tank"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 05:26:29",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_05-26-29",
+      "rule" : "defend-tank"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 05:29:33",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_05-29-33",
+      "rule" : "defend-tank"
+    },
+    {
+      "arm" : "A",
+      "at" : "2026-12-20 05:33:01",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_05-33-01",
+      "rule" : "defend-tank"
+    },
+    {
+      "arm" : "B",
+      "at" : "2026-12-20 05:38:20",
+      "device" : "http:\/\/localhost:8792",
+      "match" : "2026-12-20_05-38-20",
+      "rule" : "defend-tank"
+    }
+  ],
+  "trials" : [
+    {
+      "matches" : 10,
+      "rule" : "counter-push"
+    },
+    {
+      "matches" : 10,
+      "rule" : "defend-swarm"
+    },
+    {
+      "matches" : 10,
+      "rule" : "defend-ranged"
+    },
+    {
+      "matches" : 10,
+      "rule" : "defend-knight"
+    },
+    {
+      "matches" : 10,
+      "rule" : "defend-tank"
+    }
+  ]
+}

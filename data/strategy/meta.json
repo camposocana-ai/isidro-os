@@ -1,0 +1,582 @@
+{
+ "about": "Current meta (Season 90, Dec 2026) from public stats/guides, plus what OUR bots actually meet (matches/results.jsonl).",
+ "built": "2026-12-20",
+ "by": "strategy research agent (web, public pages only; facts reworded)",
+ "grid": "X 0-18 from the left wall, Y 0-32 from MY back wall (data/arena-tactics.md). Left-lane numbers; right lane X -> 18 - X.",
+ "confidence": "high = 2+ sources or numbers that match data/card-mechanics.json; medium = one good source; low = sources disagree or unverified",
+ "levels": "numbers quoted from guides are Level 11 unless noted; our bot plays ~L3-5 cards vs ~L6 enemies (outbox/2026-12-20-card-mechanics.md)",
+ "season": {
+  "name": "Season 90 \"Fight the Holiday Spirit\"",
+  "dates": "2026-12-07 to 2027-01-04",
+  "source": "https://trophycoach.com/guides/clash-royale-fight-the-holiday-spirit-season-90-guide",
+  "new": [
+   "Barbarian King (Champion, 7 elixir; Gauntlet Grab 3 elixir)",
+   "Archer Queen Evolution (first Champion Evo, 1 cycle, takes the Wild slot)"
+  ],
+  "balance_dec8": {
+   "nerfs": [
+    "Hero Ice Wizard",
+    "Hero Valkyrie",
+    "Furnace (spawn 5->6 s)",
+    "Goblin Hut (2.2->2.4 s)",
+    "Royal Chef (cook speed halved)",
+    "Evo Elite Barbarians",
+    "Evo Battle Ram (repeat charge 573->286)",
+    "Evo Cannon (0.75 s barrage delay)"
+   ],
+   "buffs": [
+    "Ram Rider (HP 1766->1861, hit 1.1->1.0 s)",
+    "P.E.K.K.A (dmg 842->867, HP 3760->3891, sight 5.5)",
+    "Void",
+    "Fisherman (1.3->1.1 s)",
+    "Golden Knight",
+    "Skeleton King",
+    "Little Prince",
+    "Executioner"
+   ],
+   "reworks": [
+    "Giant Skeleton (sight 5.5)",
+    "Bowler (speed 45->60, Medium)",
+    "Hero Bowler"
+   ]
+  },
+  "note": "card-mechanics.json is from the 2023 RoyaleAPI snapshot; these 2026 changes are NOT in it (e.g. P.E.K.K.A, Ram Rider, Bowler speed)."
+ },
+ "bands": {
+  "arena4_1000-1300": {
+   "source": "https://trophycoach.com/guides/arena-4-best-deck-guide",
+   "common_enemy_cards": {
+    "Mini P.E.K.K.A": 0.83,
+    "Valkyrie": 0.6,
+    "Battle Ram": 0.52,
+    "Giant": 0.51
+   },
+   "levels": "median 6-7",
+   "evo_share": "25/703 sides",
+   "top_decks": [
+    [
+     "Battle Ram",
+     "Cannon",
+     "Musketeer",
+     "Knight",
+     "Bomber",
+     "Skeletons",
+     "Fireball",
+     "Arrows"
+    ],
+    [
+     "Giant",
+     "Valkyrie",
+     "Musketeer",
+     "Mini P.E.K.K.A",
+     "Mega Minion",
+     "Knight",
+     "Goblin Hut",
+     "Goblin Cage"
+    ],
+    [
+     "Battle Ram",
+     "Barbarians",
+     "Cannon",
+     "Knight",
+     "Mega Minion",
+     "Mini P.E.K.K.A",
+     "Tombstone",
+     "Fireball"
+    ],
+    [
+     "Giant",
+     "Wizard",
+     "Mini P.E.K.K.A",
+     "Archers",
+     "Minions",
+     "Skeletons",
+     "Cannon",
+     "Fireball"
+    ]
+   ]
+  },
+  "arena5_1300-1600": {
+   "source": "https://trophycoach.com/guides/arena-5-best-deck-guide",
+   "common_enemy_cards": {
+    "Mini P.E.K.K.A": 0.68,
+    "Wizard": 0.63,
+    "Giant": 0.42,
+    "Battle Ram": 0.34,
+    "Hog Rider": 0.27
+   },
+   "levels": "7 (Giant 8, Fireball 6)",
+   "top_decks": [
+    [
+     "Hog Rider",
+     "Musketeer",
+     "Cannon",
+     "Knight",
+     "Skeletons",
+     "Electro Spirit",
+     "Fireball",
+     "Arrows"
+    ],
+    [
+     "Battle Ram",
+     "Wizard",
+     "Barbarians",
+     "Valkyrie",
+     "Mini P.E.K.K.A",
+     "Skeleton Dragons",
+     "Inferno Tower",
+     "Rocket"
+    ],
+    [
+     "Giant",
+     "Musketeer",
+     "Mini P.E.K.K.A",
+     "Knight",
+     "Archers",
+     "Minions",
+     "Fireball",
+     "Arrows"
+    ],
+    [
+     "Giant",
+     "Battle Ram",
+     "Wizard",
+     "Valkyrie",
+     "Barbarians",
+     "Mini P.E.K.K.A",
+     "Mega Minion",
+     "Goblin Cage"
+    ]
+   ]
+  },
+  "arena6_1600-2000": {
+   "source": "https://trophycoach.com/guides/arena-6-best-deck-guide",
+   "common_enemy_cards": {
+    "Mini P.E.K.K.A": 0.56,
+    "Wizard": 0.5,
+    "Hog Rider": 0.45,
+    "Witch": 0.35,
+    "Goblin Barrel": 0.27,
+    "Skeleton Army": 0.25,
+    "P.E.K.K.A": 0.23,
+    "Baby Dragon": 0.2
+   },
+   "levels": "7-8",
+   "top_decks": [
+    [
+     "Hog Rider",
+     "Musketeer",
+     "Cannon",
+     "Knight",
+     "Skeletons",
+     "Electro Spirit",
+     "Fireball",
+     "Zap"
+    ],
+    [
+     "Giant",
+     "Musketeer",
+     "Mini P.E.K.K.A",
+     "Knight",
+     "Archers",
+     "Minions",
+     "Fireball",
+     "Arrows"
+    ],
+    [
+     "Hog Rider",
+     "Goblin Barrel",
+     "Witch",
+     "Wizard",
+     "Valkyrie",
+     "Mini P.E.K.K.A",
+     "Skeleton Army",
+     "Baby Dragon"
+    ],
+    [
+     "P.E.K.K.A",
+     "Battle Ram",
+     "Hog Rider",
+     "Wizard",
+     "Valkyrie",
+     "Barbarians",
+     "Mini P.E.K.K.A",
+     "Skeleton Dragons"
+    ]
+   ]
+  },
+  "arena7_2000-2300": {
+   "source": "https://trophycoach.com/guides/arena-7-best-deck-guide",
+   "common_enemy_cards": {
+    "Mini P.E.K.K.A": 0.481,
+    "Wizard": 0.459,
+    "Witch": 0.391,
+    "Hog Rider": 0.369,
+    "Royal Hogs": 0.113,
+    "Royal Giant": 0.083,
+    "Royal Recruits": 0.064,
+    "Prince": 0.06,
+    "Three Musketeers": 0.053,
+    "Balloon": 0.05,
+    "Dark Prince": 0.049
+   },
+   "evo_share": 0.359,
+   "hero_share": 0.114
+  },
+  "arena8_2300-2600": {
+   "source": "https://trophycoach.com/guides/arena-8-best-deck-guide",
+   "common_enemy_cards": {
+    "Wizard": 0.51,
+    "Witch": 0.49,
+    "Hog Rider": 0.35,
+    "Goblin Barrel": 0.33
+   },
+   "most_faced_deck": [
+    "Goblin Barrel",
+    "Hog Rider",
+    "Witch",
+    "Wizard",
+    "Valkyrie",
+    "Mini P.E.K.K.A",
+    "Skeleton Army",
+    "Arrows"
+   ]
+  },
+  "under_5000": {
+   "source": "https://trophycoach.com/clash-royale/decks?band=under_5000",
+   "date": "2026-12-20 (7-day window, 83,131 decks)",
+   "deck_types_usage": {
+    "Hog Rider": 0.188,
+    "Royal Hogs": 0.103,
+    "Log Bait": 0.086,
+    "Giant Beatdown": 0.074,
+    "Mega Knight": 0.062,
+    "X-Bow": 0.045,
+    "PEKKA Control": 0.032,
+    "Miner Control": 0.029,
+    "Balloon": 0.027,
+    "Witch": 0.024,
+    "Royal Giant": 0.024,
+    "Prince": 0.023,
+    "Ram Rider": 0.021
+   },
+   "lists": {
+    "Hog Rider": [
+     "Skeletons",
+     "Musketeer",
+     "Hog Rider",
+     "Fireball",
+     "Ice Golem",
+     "Cannon",
+     "The Log",
+     "Ice Spirit"
+    ],
+    "Royal Hogs": [
+     "Royal Recruits",
+     "Zappies",
+     "Flying Machine",
+     "Royal Hogs",
+     "Arrows",
+     "Fireball",
+     "Barbarian Barrel",
+     "Goblin Cage"
+    ],
+    "Log Bait": [
+     "Knight",
+     "Princess",
+     "Ice Spirit",
+     "Inferno Tower",
+     "Goblin Barrel",
+     "The Log",
+     "Rocket",
+     "Goblin Gang"
+    ],
+    "Giant Beatdown": [
+     "Wizard",
+     "Goblins",
+     "Giant",
+     "Skeletons",
+     "Fire Spirit",
+     "Prince",
+     "Electro Spirit",
+     "Spear Goblins"
+    ],
+    "Mega Knight": [
+     "Dart Goblin",
+     "Goblin Gang",
+     "Bats",
+     "Goblin Barrel",
+     "Goblin Cage",
+     "Zap",
+     "Skeleton Barrel",
+     "Mega Knight"
+    ],
+    "X-Bow": [
+     "Archers",
+     "Knight",
+     "Skeletons",
+     "Electro Spirit",
+     "X-Bow",
+     "Tesla",
+     "Fireball",
+     "The Log"
+    ],
+    "PEKKA Control": [
+     "P.E.K.K.A",
+     "Mini P.E.K.K.A",
+     "Spear Goblins",
+     "Minions",
+     "Skeleton Dragons",
+     "Rocket",
+     "Barbarians",
+     "Battle Ram"
+    ],
+    "Miner Control": [
+     "Balloon",
+     "Skeletons",
+     "Musketeer",
+     "Miner",
+     "Bomb Tower",
+     "Giant Snowball",
+     "Barbarian Barrel",
+     "Ice Golem"
+    ]
+   },
+   "note": "no win rates published under 9,000; the band is very wide (0-5,000)."
+  },
+  "top_9000plus_ranked": {
+   "source": "https://trophycoach.com/clash-royale/decks?band=9000%2B",
+   "date": "2026-12-20 (82,631 decks; win rates over 11 days of Ranked)",
+   "decks": [
+    {
+     "type": "Hog Rider",
+     "usage": 0.134,
+     "win": 0.481,
+     "cards": [
+      "Cannon",
+      "Musketeer",
+      "Skeletons",
+      "Ice Golem",
+      "Hog Rider",
+      "The Log",
+      "Ice Spirit",
+      "Fireball"
+     ]
+    },
+    {
+     "type": "Mega Knight",
+     "usage": 0.098,
+     "win": 0.514,
+     "cards": [
+      "Prince",
+      "Mega Knight",
+      "Archer Queen",
+      "Bandit",
+      "Goblin Gang",
+      "Arrows",
+      "Zap",
+      "Wall Breakers"
+     ]
+    },
+    {
+     "type": "Royal Hogs",
+     "usage": 0.086,
+     "win": 0.516,
+     "cards": [
+      "Cannon",
+      "Royal Hogs",
+      "Archer Queen",
+      "Ice Spirit",
+      "Royal Delivery",
+      "Earthquake",
+      "The Log",
+      "Skeletons"
+     ]
+    },
+    {
+     "type": "Log Bait",
+     "usage": 0.063,
+     "win": 0.5,
+     "cards": [
+      "Goblin Barrel",
+      "Knight",
+      "Princess",
+      "Ice Spirit",
+      "Goblin Gang",
+      "The Log",
+      "Inferno Tower",
+      "Rocket"
+     ]
+    },
+    {
+     "type": "Golem Beatdown",
+     "usage": 0.052,
+     "win": 0.502,
+     "cards": [
+      "Elite Barbarians",
+      "Mini P.E.K.K.A",
+      "Zap",
+      "Golem",
+      "Phoenix",
+      "Night Witch",
+      "Bomber",
+      "Arrows"
+     ]
+    },
+    {
+     "type": "Ram Rider",
+     "usage": 0.038,
+     "win": 0.536,
+     "cards": [
+      "Royal Ghost",
+      "Barbarian King",
+      "Zap",
+      "Void",
+      "Wizard",
+      "Ram Rider",
+      "Bandit",
+      "Barbarian Barrel"
+     ]
+    },
+    {
+     "type": "PEKKA Bridge Spam",
+     "usage": 0.036,
+     "win": 0.531,
+     "cards": [
+      "Battle Ram",
+      "Electro Wizard",
+      "Royal Ghost",
+      "P.E.K.K.A",
+      "Bandit",
+      "Magic Archer",
+      "Fireball",
+      "Zap"
+     ]
+    },
+    {
+     "type": "Skeleton King",
+     "usage": 0.025,
+     "win": 0.546,
+     "cards": [
+      "Skeleton Army",
+      "Skeleton King",
+      "Witch",
+      "Night Witch",
+      "Elixir Golem",
+      "Goblin Curse",
+      "Rage",
+      "Void"
+     ]
+    },
+    {
+     "type": "E-Giant Tornado",
+     "usage": 0.024,
+     "win": 0.512,
+     "cards": [
+      "Electro Giant",
+      "Bowler",
+      "Baby Dragon",
+      "Mother Witch",
+      "Lightning",
+      "Goblin Hut",
+      "Tornado",
+      "Barbarian Barrel"
+     ]
+    },
+    {
+     "type": "Miner Control",
+     "usage": 0.023,
+     "win": 0.521,
+     "cards": [
+      "Giant Snowball",
+      "Balloon",
+      "Musketeer",
+      "Barbarian Barrel",
+      "Skeletons",
+      "Miner",
+      "Ice Golem",
+      "Bomb Tower"
+     ]
+    }
+   ]
+  },
+  "pro_lists_with_forms": {
+   "source": "https://games.gg/clash-royale/guides/best-clash-royale-decks-top-meta-decks-full-card-lists/",
+   "date": "2026-12-12",
+   "note": "top-4 of the last King vs King week (Dec 1-7): Giant Skeleton Bridge Spam (Evo Battle Ram, Evo Lumberjack, Hero Electro Wizard, Giant Skeleton, Bandit, Furnace, Arrows, Heal Spirit), Mortar Bait, Graveyard, Log Bait; plus Hog 2.6, Royal Hogs Recruits, Minion Giant, X-Bow, Golem Night Witch, Lava Hound, Hyperbait."
+  }
+ },
+ "ours": {
+  "note": "enemy cards seen in 5+ frames, share of our matches by trophies-before (account-a mostly; 0-1,200 trophies). Our bots play BELOW the public bands.",
+  "bands": {
+   "<800": {
+    "matches": 189,
+    "our_win_rate": 0.52,
+    "enemy_card_share": {
+     "Goblins": 0.99,
+     "Giant": 0.84,
+     "Archers": 0.62,
+     "Knight": 0.61,
+     "Bats": 0.56,
+     "Minions": 0.45,
+     "Goblin Cage": 0.38,
+     "Goblin Hut": 0.37,
+     "Tombstone": 0.28,
+     "Spear Goblins": 0.25,
+     "Skeletons": 0.21,
+     "Dark Prince": 0.1,
+     "Musketeer": 0.07,
+     "Balloon": 0.07,
+     "Night Witch": 0.04
+    }
+   },
+   "1200+": {
+    "matches": 11,
+    "our_win_rate": 0.09,
+    "enemy_card_share": {
+     "Goblins": 1.0,
+     "Giant": 0.73,
+     "Archers": 0.64,
+     "Knight": 0.45,
+     "Balloon": 0.27,
+     "Skeletons": 0.18,
+     "Dark Prince": 0.18,
+     "Minions": 0.18,
+     "Elixir Golem": 0.09,
+     "Bats": 0.09,
+     "Wizard": 0.09,
+     "Spear Goblins": 0.09,
+     "Goblin Hut": 0.09,
+     "Musketeer": 0.09
+    }
+   },
+   "800-1199": {
+    "matches": 122,
+    "our_win_rate": 0.49,
+    "enemy_card_share": {
+     "Giant": 0.98,
+     "Goblins": 0.95,
+     "Knight": 0.66,
+     "Archers": 0.54,
+     "Minions": 0.46,
+     "Bats": 0.34,
+     "Skeletons": 0.28,
+     "Goblin Hut": 0.21,
+     "Tombstone": 0.18,
+     "Goblin Cage": 0.16,
+     "Spear Goblins": 0.12,
+     "Musketeer": 0.07,
+     "Dark Prince": 0.05,
+     "Wizard": 0.02,
+     "Balloon": 0.01
+    }
+   }
+  }
+ },
+ "takeaways": [
+  "At our 400-1,200 trophies opponents are mostly Training-Camp-style Giant/Knight/Goblins/Archers decks with Goblin Hut/Goblin Cage/Tombstone; from 1,300 Hog Rider, Wizard, Witch, Goblin Barrel and Battle Ram take over, so Hog and Barrel answers matter next.",
+  "Mini P.E.K.K.A is in 48-83% of decks at 1,000-2,300: keep a 1-3 elixir swarm answer.",
+  "Hog Rider is the most played deck type at every band.",
+  "Top players use 2 Evolutions + 1 Hero (66.9% of Ranked sides); low-trophy players mostly none (25 of 703 sides at Arena 4)."
+ ]
+}

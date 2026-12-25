@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Dec 20 2026 (review A2): the app and its broadcast extension share the board key (FingerKey in
+	     Sources/CREye/FingerAuth.swift). The team's wildcard profile allows any $(AppIdentifierPrefix) group. -->
+	<key>keychain-access-groups</key>
+	<array>
+		<string>$(AppIdentifierPrefix)com.chenchosapps.clashpilot.shared</string>
+	</array>
+</dict>
+</plist>

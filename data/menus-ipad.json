@@ -1,0 +1,21 @@
+{
+  "device": "iPad 13-inch, portrait, Clash Royale full screen",
+  "size": [1032, 1376],
+  "measured": "Dec 19 2026 from the raw iPad frames in matches/ipad-map-2026-12-19 (1 frame px = 1 point). Boxes are [x, y, w, h], tap spots [x, y], all in device points.",
+  "menus": {
+    "name":       [140, 264, 250, 42],
+    "trophies":   [448, 274, 116, 42],
+    "battleText": [400, 1010, 240, 100],
+    "battleTap":  [520, 1062],
+    "okBand":     [80, 900, 872, 476],
+    "okMinHeight": 22,
+    "resultTap":  [635, 1240],
+    "roadTap":    [517, 1308],
+    "notes": [
+      "home: the big yellow Battle button (button 392-650 x 990-1135, word 435-605 x 1035-1080); the bottom tab bar (y 1235-1376) also says Battle but is not read.",
+      "name: account-c at 155-325 x 272-300; No Clan below starts at y 308. trophies: 10414 at 455-540 x 282-310.",
+      "result / road: not in the recording. The reader looks for a button word exactly OK (at least okMinHeight points tall) inside okBand; Play Again beside it = result, OK alone = reward road. The tap goes to the centre of the OK it found.",
+      "resultTap / roadTap: ESTIMATES only (the iPhone spots carried over through the battle hand panel: x' = 1.025 x + 23, y' = 1.03 y - 74). Replace them with measured spots once a raw iPad result / road frame is saved."
+    ]
+  }
+}

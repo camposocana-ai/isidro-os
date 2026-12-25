@@ -1,0 +1,1298 @@
+{
+  "Baby Dragon": {
+    "air": true,
+    "counters": [
+      {
+        "card": "Mega Minion",
+        "spot": "path",
+        "why": "Single-target air DPS that out-trades it for 3 elixir",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Musketeer",
+        "spot": "behind_tower",
+        "why": "Outranges it (6 vs 3.5) and kills it with tower help",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Inferno Dragon",
+        "spot": "path",
+        "why": "Beam ramps and melts it before splash matters",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Dart Goblin",
+        "spot": "behind_tower",
+        "why": "Long range, fast shots; tower finishes it",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Hunter",
+        "spot": "middle",
+        "why": "Point-blank shotgun shreds it as it flies in",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Tesla",
+        "spot": "middle",
+        "why": "Pulls and zaps it in range of both towers",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Archer Queen",
+        "spot": "behind_tower",
+        "why": "High DPS ranged answer that survives to counterpush",
+        "elixir_trade": "negative"
+      },
+      {
+        "card": "Electro Dragon",
+        "spot": "path",
+        "why": "Outranges its splash and stuns it each hit",
+        "elixir_trade": "negative"
+      }
+    ],
+    "avoid": [
+      {
+        "card": "Minion Horde",
+        "why": "Splash wipes the whole horde"
+      },
+      {
+        "card": "Bats",
+        "why": "Splash kills all five at once"
+      },
+      {
+        "card": "Skeleton Army",
+        "why": "Can't hit air and dies to the splash"
+      },
+      {
+        "card": "Fireball",
+        "why": "Doesn't kill it alone; wasted elixir"
+      }
+    ],
+    "notes": "Splash flier: answer with one strong single-target air unit, never swarms; let the tower help."
+  },
+  "Bats": {
+    "air": true,
+    "counters": [
+      {
+        "card": "Electro Spirit",
+        "spot": "path",
+        "why": "Chain hits all bats for 1 elixir",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Fire Spirit",
+        "spot": "path",
+        "why": "Splash on contact clears them for 1 elixir",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Ice Spirit",
+        "spot": "path",
+        "why": "Splash plus freeze kills the group",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Zap",
+        "spot": "on_top",
+        "why": "Instant kill on the whole swarm",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Giant Snowball",
+        "spot": "on_top",
+        "why": "Kills all bats and knocks back the push",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Arrows",
+        "spot": "on_top",
+        "why": "Wide splash guarantees the kill",
+        "elixir_trade": "negative"
+      },
+      {
+        "card": "Electro Wizard",
+        "spot": "behind_tower",
+        "why": "Spawn zap and split shots wipe them",
+        "elixir_trade": "negative"
+      },
+      {
+        "card": "Wizard",
+        "spot": "behind_tower",
+        "why": "Splash fireballs clear them from range",
+        "elixir_trade": "negative"
+      }
+    ],
+    "avoid": [
+      {
+        "card": "Mini P.E.K.K.A",
+        "why": "Can't hit air"
+      },
+      {
+        "card": "Mega Knight",
+        "why": "Can't hit air"
+      },
+      {
+        "card": "Inferno Tower",
+        "why": "Single target; overpaying 5 elixir on 2"
+      },
+      {
+        "card": "Musketeer",
+        "why": "One kill per shot; gets swarmed"
+      }
+    ],
+    "notes": "Any 1-2 elixir splash or small spell wipes them; never block them with a big single-target unit."
+  },
+  "Bowler": {
+    "air": false,
+    "counters": [
+      {
+        "card": "Minion Horde",
+        "spot": "path",
+        "why": "Bowler can't hit air; horde melts it",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Mini P.E.K.K.A",
+        "spot": "path",
+        "why": "Drop close to it so the knockback is short; two hits kill it",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Inferno Dragon",
+        "spot": "path",
+        "why": "Can't be hit back; beam melts the tank",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Mega Minion",
+        "spot": "path",
+        "why": "Safe air DPS; with tower help kills it",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Minions",
+        "spot": "path",
+        "why": "Free air damage; it can't shoot up",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Bats",
+        "spot": "path",
+        "why": "2-elixir air DPS it can't touch",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Inferno Tower",
+        "spot": "middle",
+        "why": "Pulls it centre and burns it down",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "P.E.K.K.A",
+        "spot": "path",
+        "why": "Tanks the boulders and one-shots its support",
+        "elixir_trade": "negative"
+      }
+    ],
+    "avoid": [
+      {
+        "card": "Skeleton Army",
+        "why": "Boulder rolls through and kills the lot"
+      },
+      {
+        "card": "Goblin Gang",
+        "why": "Wiped by one boulder"
+      },
+      {
+        "card": "Barbarians",
+        "why": "Pushed back and splashed repeatedly"
+      },
+      {
+        "card": "Fireball",
+        "why": "Barely dents its HP"
+      }
+    ],
+    "notes": "It can't hit air: answer with air DPS or a melee unit dropped right next to it; keep ground swarms out of its boulder line."
+  },
+  "Electro Dragon": {
+    "air": true,
+    "counters": [
+      {
+        "card": "Musketeer",
+        "spot": "behind_tower",
+        "why": "Outranges and out-damages it with tower help",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Mega Minion",
+        "spot": "path",
+        "why": "Tanky air DPS; one target means chain does little",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Archers",
+        "spot": "behind_tower",
+        "why": "Two cheap ranged units, spread out, kill it",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Dart Goblin",
+        "spot": "behind_tower",
+        "why": "Fast shots from max range",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Minion Horde",
+        "spot": "path",
+        "why": "Six bodies vs a 3-target chain; shreds it",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Hunter",
+        "spot": "middle",
+        "why": "Shotgun at close range kills it fast",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Archer Queen",
+        "spot": "behind_tower",
+        "why": "High DPS ranged, survives the chain",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Phoenix",
+        "spot": "path",
+        "why": "Revives after the fight and keeps attacking",
+        "elixir_trade": "positive"
+      }
+    ],
+    "avoid": [
+      {
+        "card": "Inferno Dragon",
+        "why": "Chain stun resets the beam every hit"
+      },
+      {
+        "card": "Inferno Tower",
+        "why": "Stun resets the beam"
+      },
+      {
+        "card": "Bats",
+        "why": "Chain kills three per hit"
+      },
+      {
+        "card": "Skeleton Army",
+        "why": "Can't hit air"
+      }
+    ],
+    "notes": "Its stun resets Infernos and Sparky: use spread-out ranged single-target units behind the tower."
+  },
+  "Elixir Golem": {
+    "air": false,
+    "counters": [
+      {
+        "card": "Cannon",
+        "spot": "middle",
+        "why": "Pulls it centre; towers kill it while it hits the building",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Tombstone",
+        "spot": "middle",
+        "why": "Pulls it and skeletons chip the pieces",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Mini P.E.K.K.A",
+        "spot": "path",
+        "why": "It only hits buildings; Mini P kills the big body free",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Valkyrie",
+        "spot": "path",
+        "why": "Spins through the golemites and blobs",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Goblin Gang",
+        "spot": "on_top",
+        "why": "Cheap DPS it can't fight back",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Barbarians",
+        "spot": "path",
+        "why": "Shred every stage; it can't hit troops",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Bomb Tower",
+        "spot": "middle",
+        "why": "Pulls and splashes the split pieces",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Inferno Tower",
+        "spot": "middle",
+        "why": "Melts the big body, then the splits",
+        "elixir_trade": "even"
+      }
+    ],
+    "avoid": [
+      {
+        "card": "Rocket",
+        "why": "6 elixir on a 3-elixir tank"
+      },
+      {
+        "card": "Lightning",
+        "why": "Overpaying on a cheap tank"
+      },
+      {
+        "card": "Freeze",
+        "why": "Only delays a cheap tank"
+      },
+      {
+        "card": "Fireball",
+        "why": "Doesn't kill the pieces efficiently"
+      }
+    ],
+    "notes": "It hits only buildings and pays you elixir as it dies: kill it with cheap ground DPS and save spells for its support (Battle Healer, Night Witch, E-Drag)."
+  },
+  "Flying Machine": {
+    "air": true,
+    "counters": [
+      {
+        "card": "Mega Minion",
+        "spot": "path",
+        "why": "Gets under it and wins the duel",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Musketeer",
+        "spot": "behind_tower",
+        "why": "Matches its range and kills it with tower help",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Minions",
+        "spot": "path",
+        "why": "Fast air DPS; it can only kill one at a time",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Bats",
+        "spot": "path",
+        "why": "Five cheap bodies swarm it",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Archers",
+        "spot": "behind_tower",
+        "why": "Two ranged units plus tower",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Fireball",
+        "spot": "on_top",
+        "why": "Kills it outright",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Dart Goblin",
+        "spot": "behind_tower",
+        "why": "Fast shots from long range",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Inferno Dragon",
+        "spot": "path",
+        "why": "Beam melts its low HP",
+        "elixir_trade": "even"
+      }
+    ],
+    "avoid": [
+      {
+        "card": "Hunter",
+        "why": "Outranged 6 vs 4; gets shot from afar"
+      },
+      {
+        "card": "Mini P.E.K.K.A",
+        "why": "Can't hit air"
+      },
+      {
+        "card": "Arrows",
+        "why": "Doesn't kill it"
+      },
+      {
+        "card": "Inferno Tower",
+        "why": "5 elixir on a 4-cost glass cannon"
+      }
+    ],
+    "notes": "Range 6 outranges most defenders: get cheap air right under it or a Musketeer behind the tower; don't let it lock on your tower."
+  },
+  "Goblin Drill": {
+    "air": false,
+    "counters": [
+      {
+        "card": "The Log",
+        "spot": "on_top",
+        "why": "Kills the goblins and chips the drill",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Earthquake",
+        "spot": "on_top",
+        "why": "Big building damage plus kills goblins",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Barbarian Barrel",
+        "spot": "on_top",
+        "why": "Kills goblins, the barbarian finishes the drill",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Valkyrie",
+        "spot": "on_top",
+        "why": "Spins through goblins and the drill",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Knight",
+        "spot": "on_top",
+        "why": "Cheap tank that kills goblins and drill",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Royal Delivery",
+        "spot": "on_top",
+        "why": "Splash kills goblins, recruit attacks drill",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Bomber",
+        "spot": "behind_tower",
+        "why": "Splash clears goblins as they spawn",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Mini P.E.K.K.A",
+        "spot": "on_top",
+        "why": "Deletes the drill in two hits",
+        "elixir_trade": "even"
+      }
+    ],
+    "avoid": [
+      {
+        "card": "Inferno Tower",
+        "why": "Drill already at your tower; beam wasted on goblins"
+      },
+      {
+        "card": "Rocket",
+        "why": "Overkill for 4 elixir"
+      },
+      {
+        "card": "Fireball",
+        "why": "Doesn't kill the drill, negative trade"
+      },
+      {
+        "card": "Skeletons",
+        "why": "Lose to the goblins"
+      }
+    ],
+    "notes": "It pops up next to your tower: hit the drill at once with splash or a spell so its goblins die as they spawn."
+  },
+  "Golden Knight": {
+    "air": false,
+    "counters": [
+      {
+        "card": "Mega Minion",
+        "spot": "path",
+        "why": "It can't hit air; free damage",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Minions",
+        "spot": "path",
+        "why": "Air DPS it can't touch",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Bats",
+        "spot": "path",
+        "why": "2 elixir of air DPS it can't hit",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Inferno Dragon",
+        "spot": "path",
+        "why": "Air beam melts the champion",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Mini P.E.K.K.A",
+        "spot": "path",
+        "why": "Out-damages it one on one",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Knight",
+        "spot": "path",
+        "why": "Cheap tank that stalls it under the tower",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Cannon",
+        "spot": "middle",
+        "why": "Pulls it centre into both towers",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Tombstone",
+        "spot": "middle",
+        "why": "Pulls it and skeletons stall",
+        "elixir_trade": "positive"
+      }
+    ],
+    "avoid": [
+      {
+        "card": "Skeleton Army",
+        "why": "Dash chain wipes swarms"
+      },
+      {
+        "card": "Goblin Gang",
+        "why": "Dash chains through every goblin"
+      },
+      {
+        "card": "Archers",
+        "why": "Dash jumps to ranged units"
+      },
+      {
+        "card": "Fireball",
+        "why": "Spell on one champion is a bad trade"
+      }
+    ],
+    "notes": "It can't hit air and its dash chains through groups: drop one air unit or one tank, never a line of small troops."
+  },
+  "Hunter": {
+    "air": false,
+    "counters": [
+      {
+        "card": "Musketeer",
+        "spot": "behind_tower",
+        "why": "Outranges it (6 vs 4); pellets spread at range",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Fireball",
+        "spot": "on_top",
+        "why": "Fireball plus tower finishes it",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Dart Goblin",
+        "spot": "behind_tower",
+        "why": "Long range chips it from safety",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Firecracker",
+        "spot": "behind_tower",
+        "why": "Range 6 splash; Hunter can't reach it",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Magic Archer",
+        "spot": "behind_tower",
+        "why": "Range 7 outranges it",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Mini P.E.K.K.A",
+        "spot": "path",
+        "why": "Drop close so it hits first; tower helps",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Royal Ghost",
+        "spot": "path",
+        "why": "Invisible approach, splash finishes it",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "P.E.K.K.A",
+        "spot": "path",
+        "why": "Tanks the shotgun and one-shots it",
+        "elixir_trade": "negative"
+      }
+    ],
+    "avoid": [
+      {
+        "card": "Minion Horde",
+        "why": "Shotgun pellets kill the group"
+      },
+      {
+        "card": "Skeleton Army",
+        "why": "Shotgun wipes it point blank"
+      },
+      {
+        "card": "Goblin Gang",
+        "why": "Shredded by pellets"
+      },
+      {
+        "card": "Bats",
+        "why": "Shotgun clears them in one shot"
+      }
+    ],
+    "notes": "Deadly up close, weak at range: outrange it from behind the tower or spell it with tower help; never drop swarms next to it."
+  },
+  "Inferno Tower": {
+    "air": false,
+    "counters": [
+      {
+        "card": "Zap",
+        "spot": "on_top",
+        "why": "Resets the beam for cheap",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Electro Spirit",
+        "spot": "on_top",
+        "why": "Stun resets the beam for 1 elixir",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Electro Wizard",
+        "spot": "path",
+        "why": "Every shot resets the beam",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Lightning",
+        "spot": "on_top",
+        "why": "Heavy building damage and resets it",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Earthquake",
+        "spot": "on_top",
+        "why": "Extra building damage melts it",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Skeleton Army",
+        "spot": "path",
+        "why": "Many targets waste the single beam",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Goblin Gang",
+        "spot": "path",
+        "why": "Cheap bodies distract the beam",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Electro Dragon",
+        "spot": "path",
+        "why": "Chain stun keeps resetting the beam",
+        "elixir_trade": "even"
+      }
+    ],
+    "avoid": [
+      {
+        "card": "Giant",
+        "why": "Single tank melts in the beam"
+      },
+      {
+        "card": "Golem",
+        "why": "Melts unless the beam is reset"
+      },
+      {
+        "card": "P.E.K.K.A",
+        "why": "Melts before reaching it"
+      },
+      {
+        "card": "Mega Knight",
+        "why": "Melts in the ramped beam"
+      }
+    ],
+    "notes": "It can't cross the river: don't push a lone tank into it; reset it (Zap, E-Spirit, E-Wiz), spell it, or distract with swarms and wait out its short life."
+  },
+  "Mega Knight": {
+    "air": false,
+    "counters": [
+      {
+        "card": "Inferno Tower",
+        "spot": "middle",
+        "why": "Pulls it centre and melts it",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Inferno Dragon",
+        "spot": "path",
+        "why": "It can't hit air; beam melts it",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Mini P.E.K.K.A",
+        "spot": "path",
+        "why": "Big hits plus tower kill it for 4",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Minion Horde",
+        "spot": "path",
+        "why": "Air DPS it can't touch",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Tesla",
+        "spot": "middle",
+        "why": "Pulls it centre into both towers",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "P.E.K.K.A",
+        "spot": "path",
+        "why": "Wins the duel and counterpushes",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Minions",
+        "spot": "path",
+        "why": "Free air damage",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Mega Minion",
+        "spot": "path",
+        "why": "Air DPS, survives with tower help",
+        "elixir_trade": "positive"
+      }
+    ],
+    "avoid": [
+      {
+        "card": "Skeleton Army",
+        "why": "Jump or spawn splash wipes it"
+      },
+      {
+        "card": "Goblin Gang",
+        "why": "Dies to the landing splash"
+      },
+      {
+        "card": "Barbarians",
+        "why": "Splash shreds the group"
+      },
+      {
+        "card": "Rocket",
+        "why": "Spelling a lone tank is a bad trade"
+      }
+    ],
+    "notes": "Pull it to the middle with a building, then shred it with air DPS or Inferno; never drop swarms where it lands."
+  },
+  "Minion Horde": {
+    "air": true,
+    "counters": [
+      {
+        "card": "Arrows",
+        "spot": "on_top",
+        "why": "Kills all six for 3",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Fireball",
+        "spot": "on_top",
+        "why": "Kills the clump",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Poison",
+        "spot": "on_top",
+        "why": "Kills all minions in the cloud",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Baby Dragon",
+        "spot": "path",
+        "why": "Splash clears them, tanks the hits",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Firecracker",
+        "spot": "behind_tower",
+        "why": "Range 6 splash clears them",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Skeleton Dragons",
+        "spot": "path",
+        "why": "Two splash fliers wipe them",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Wizard",
+        "spot": "behind_tower",
+        "why": "Splash fireballs clear the group",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Executioner",
+        "spot": "behind_tower",
+        "why": "Axe hits the whole line twice",
+        "elixir_trade": "even"
+      }
+    ],
+    "avoid": [
+      {
+        "card": "Zap",
+        "why": "Doesn't kill them"
+      },
+      {
+        "card": "Musketeer",
+        "why": "Single target; swarmed"
+      },
+      {
+        "card": "Inferno Dragon",
+        "why": "Single target; swarmed"
+      },
+      {
+        "card": "Mega Knight",
+        "why": "Can't hit air"
+      }
+    ],
+    "notes": "Air swarm: Arrows or Fireball right on it, or a splash unit; never single-target defenders."
+  },
+  "Musketeer": {
+    "air": false,
+    "counters": [
+      {
+        "card": "Fireball",
+        "spot": "on_top",
+        "why": "Fireball plus tower kills it",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Knight",
+        "spot": "path",
+        "why": "Cheap tank that walks up and kills it",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Mini P.E.K.K.A",
+        "spot": "path",
+        "why": "Two hits kill it",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Goblins",
+        "spot": "on_top",
+        "why": "Drop right on it; instant kill",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Skeleton Army",
+        "spot": "on_top",
+        "why": "Swarm on top kills it fast",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Valkyrie",
+        "spot": "path",
+        "why": "Tanks the shots and kills it",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Bandit",
+        "spot": "path",
+        "why": "Dash skips the first shots",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Royal Ghost",
+        "spot": "path",
+        "why": "Invisible until it strikes",
+        "elixir_trade": "positive"
+      }
+    ],
+    "avoid": [
+      {
+        "card": "Bats",
+        "why": "One shot per bat"
+      },
+      {
+        "card": "Minions",
+        "why": "Picked off one at a time"
+      },
+      {
+        "card": "Archers",
+        "why": "Outranged 6 vs 5"
+      },
+      {
+        "card": "Zap",
+        "why": "Doesn't kill it"
+      }
+    ],
+    "notes": "Ranged and fragile: get a cheap melee unit right next to it or Fireball it with tower help; don't trade at range."
+  },
+  "Princess": {
+    "air": false,
+    "counters": [
+      {
+        "card": "The Log",
+        "spot": "on_top",
+        "why": "Kills it for 2",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Barbarian Barrel",
+        "spot": "on_top",
+        "why": "Kills it for 2",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Arrows",
+        "spot": "on_top",
+        "why": "Kills it plus any support",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Goblins",
+        "spot": "on_top",
+        "why": "Drop on it; dies at once",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Royal Delivery",
+        "spot": "on_top",
+        "why": "Kills it and the recruit counterpushes",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Knight",
+        "spot": "path",
+        "why": "Walks through its arrows and kills it",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Miner",
+        "spot": "on_top",
+        "why": "Lands on it anywhere",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Bandit",
+        "spot": "path",
+        "why": "Dash closes the gap fast",
+        "elixir_trade": "even"
+      }
+    ],
+    "avoid": [
+      {
+        "card": "Skeleton Army",
+        "why": "Splash arrows wipe it"
+      },
+      {
+        "card": "Goblin Gang",
+        "why": "Splash arrows wipe it"
+      },
+      {
+        "card": "Minion Horde",
+        "why": "Splash arrows wipe it"
+      },
+      {
+        "card": "Bats",
+        "why": "Splash arrows wipe it"
+      }
+    ],
+    "notes": "Tiny HP: Log or Barbarian Barrel kills it; never walk swarms through its splash arrows."
+  },
+  "Royal Giant": {
+    "air": false,
+    "counters": [
+      {
+        "card": "Mini P.E.K.K.A",
+        "spot": "path",
+        "why": "It can't hit troops; Mini P melts it",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Inferno Tower",
+        "spot": "middle",
+        "why": "Outranges it (6 vs 5) and melts it",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Barbarians",
+        "spot": "on_top",
+        "why": "Surround it and shred it",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Skeleton Army",
+        "spot": "on_top",
+        "why": "Cheap DPS it can't hit",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Inferno Dragon",
+        "spot": "path",
+        "why": "Beam melts it from the air",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Goblin Gang",
+        "spot": "on_top",
+        "why": "Cheap DPS it ignores",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Minion Horde",
+        "spot": "path",
+        "why": "Air DPS it can't touch",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "P.E.K.K.A",
+        "spot": "path",
+        "why": "Kills it and counterpushes",
+        "elixir_trade": "even"
+      }
+    ],
+    "avoid": [
+      {
+        "card": "Rocket",
+        "why": "Doesn't stop it"
+      },
+      {
+        "card": "Fireball",
+        "why": "Barely dents it"
+      },
+      {
+        "card": "Archers",
+        "why": "Too little DPS; tower falls"
+      },
+      {
+        "card": "Ice Spirit",
+        "why": "Only a short delay"
+      }
+    ],
+    "notes": "Only hits buildings and outranges some: drop high DPS right on it as soon as it crosses; watch for Fisherman or splash support."
+  },
+  "Skeleton Dragons": {
+    "air": true,
+    "counters": [
+      {
+        "card": "Fireball",
+        "spot": "on_top",
+        "why": "Kills both if they are together",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Electro Wizard",
+        "spot": "behind_tower",
+        "why": "Split shot hits both dragons",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Musketeer",
+        "spot": "behind_tower",
+        "why": "Outranges their splash",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Hunter",
+        "spot": "middle",
+        "why": "Shotgun hits both up close",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Firecracker",
+        "spot": "behind_tower",
+        "why": "Range 6 splash hits both",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Tesla",
+        "spot": "middle",
+        "why": "Pulls and zaps them in both towers' range",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Mega Minion",
+        "spot": "path",
+        "why": "Tanky air DPS",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Wizard",
+        "spot": "behind_tower",
+        "why": "Splash hits both",
+        "elixir_trade": "negative"
+      }
+    ],
+    "avoid": [
+      {
+        "card": "Minion Horde",
+        "why": "Splash wipes it"
+      },
+      {
+        "card": "Bats",
+        "why": "Splash wipes them"
+      },
+      {
+        "card": "Minions",
+        "why": "Splash wipes them"
+      },
+      {
+        "card": "Skeleton Army",
+        "why": "Can't hit air"
+      }
+    ],
+    "notes": "Two splash fliers: Fireball them together or use a ranged unit behind the tower; no swarms."
+  },
+  "Tesla": {
+    "air": false,
+    "counters": [
+      {
+        "card": "Earthquake",
+        "spot": "on_top",
+        "why": "Extra building damage, even while hidden",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Fireball",
+        "spot": "on_top",
+        "why": "Chips it and hits nearby troops",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Lightning",
+        "spot": "on_top",
+        "why": "Heavy damage, hits its support too",
+        "elixir_trade": "negative"
+      },
+      {
+        "card": "Miner",
+        "spot": "on_top",
+        "why": "Tanks it while chipping",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Magic Archer",
+        "spot": "path",
+        "why": "Outranges it (7 vs 5.5)",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Musketeer",
+        "spot": "path",
+        "why": "Outranges it slightly",
+        "elixir_trade": "even"
+      },
+      {
+        "card": "Rocket",
+        "spot": "on_top",
+        "why": "Heavy building damage",
+        "elixir_trade": "negative"
+      },
+      {
+        "card": "Princess",
+        "spot": "path",
+        "why": "Range 9 hits it from far away",
+        "elixir_trade": "positive"
+      }
+    ],
+    "avoid": [
+      {
+        "card": "Hog Rider",
+        "why": "Tesla plus tower stop it"
+      },
+      {
+        "card": "Goblin Barrel",
+        "why": "Goblins zapped fast"
+      },
+      {
+        "card": "Wall Breakers",
+        "why": "Zapped before they arrive"
+      },
+      {
+        "card": "Bats",
+        "why": "Zapped quickly"
+      }
+    ],
+    "notes": "It can't cross the river and hides underground: chip it with Earthquake or spells, outrange it, or wait out its life; don't run small win conditions into it."
+  },
+  "Witch": {
+    "air": false,
+    "counters": [
+      {
+        "card": "Valkyrie",
+        "spot": "path",
+        "why": "Spins through skeletons and kills the Witch",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Fireball",
+        "spot": "on_top",
+        "why": "Fireball plus tower kills it",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Poison",
+        "spot": "on_top",
+        "why": "Kills skeletons and chips the Witch",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Dark Prince",
+        "spot": "path",
+        "why": "Splash charge kills skeletons and Witch",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Royal Ghost",
+        "spot": "path",
+        "why": "Invisible splash; kills skeletons too",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Bandit",
+        "spot": "path",
+        "why": "Dash past the skeletons",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Knight",
+        "spot": "path",
+        "why": "Tanky; walks through and kills it",
+        "elixir_trade": "positive"
+      },
+      {
+        "card": "Lightning",
+        "spot": "on_top",
+        "why": "Kills it with tower help",
+        "elixir_trade": "even"
+      }
+    ],
+    "avoid": [
+      {
+        "card": "Minion Horde",
+        "why": "Splash wipes it"
+      },
+      {
+        "card": "Skeleton Army",
+        "why": "Splash wipes it"
+      },
+      {
+        "card": "Goblin Gang",
+        "why": "Splash wipes it"
+      },
+      {
+        "card": "Inferno Tower",
+        "why": "Skeletons pull the beam off"
+      }
+    ],
+    "notes": "Kill it fast before skeletons pile up: splash melee or Fireball/Poison with tower help; no swarms."
+  }
+}

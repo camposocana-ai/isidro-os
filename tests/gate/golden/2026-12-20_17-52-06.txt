@@ -1,0 +1,346 @@
+ 762.2s 2:56 elix 7 | me 1750/1750 them 2030/2030 | empty,empty,empty,empty | WAIT — No threat. Save elixir (7/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 762.6s 2:56 elix 7 | me 1750/1750 them 2030/2030 | Mini PEKKA,?,empty,empty | PLAY Mini PEKKA @ in the right lane, in front of my tower — Attacker crossing right. Mini PEKKA in its path kills tanks; survivors counter-push for free. [defend-tank]
+ 763.4s 2:55 elix 7 | me 1750/1750 them 2030/2030 | Mini PEKKA,Archers,Musketeer,Arrows | WAIT — No threat. Save elixir (7/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 763.9s 2:55 elix 8 | me 1750/1750 them 2030/2030 | Mini PEKKA,Archers,Musketeer,Arrows | WAIT — No threat. Save elixir (8/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 765.6s 2:53 elix 8 | me 1750/1750 them 2030/2030 | Mini PEKKA,Archers,Musketeer,Arrows | PLAY Mini PEKKA @ in the left lane, in front of my tower — Attacker crossing left. Mini PEKKA in its path kills tanks; survivors counter-push for free. [defend-tank]
+ 766.2s 2:53 elix 8 | me 1750/1750 them 2030/2030 |  | WAIT — Attacker right but 8 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 766.7s 2:52 elix 9 | me 1750/1750 them 2030/2030 | Mini PEKKA,Archers,Musketeer,Arrows | PLAY Mini PEKKA @ in the right lane, in front of my tower — Attacker crossing right. Mini PEKKA in its path kills tanks; survivors counter-push for free. [defend-tank]
+ 766.9s  >> THEIR DECK (1/8): Giant; win condition Giant; holding Mini PEKKA for their Giant
+ 766.9s 2:52 elix 9 | me 1750/1750 them 2030/2030 | Mini PEKKA,Archers,Musketeer,Arrows | PLAY Mini PEKKA @ in the left lane, in front of my tower — Attacker crossing left. Mini PEKKA in its path kills tanks; survivors counter-push for free. [defend-tank]
+ 767.1s  >> THEIR CYCLE: Giant just played: away for ~4 plays
+ 767.1s 2:52 elix 9 | me 1750/1750 them 2030/2030 | Mini PEKKA,Archers,Musketeer,Arrows | PLAY Mini PEKKA @ in the right lane, in front of my tower — Attacker crossing right. Mini PEKKA in its path kills tanks; survivors counter-push for free. [defend-tank]
+ 767.8s 2:52 elix 9 | me 1750/1750 them 2030/2030 | empty,Archers,Musketeer,Arrows | PLAY Musketeer @ 2.5 tiles behind my Mini PEKKA, away from their Giant — Attacker crossing right; answer before it reaches the tower. Musketeer backs my Mini PEKKA from behind, in reach of their Giant. [defend-ranged]
+ 768.2s 2:50 elix 5 | me 1750/1750 them 2030/2030 | empty,Archers,Musketeer,Arrows | WAIT — Their right push (~5.0 elixir) is still ~8.6 s from my tower: answer it at the tower, where the tower helps, not at the bridge; keep the elixir till then. [cheap-push]
+ 768.5s  >> THEIR CYCLE: Giant just played: away for ~3 plays
+ 768.6s 2:50 elix 5 | me 1750/1750 them 2030/2030 | empty,Archers,Musketeer,Arrows | WAIT — Their right push (~5.0 elixir) is still ~8.5 s from my tower: answer it at the tower, where the tower helps, not at the bridge; keep the elixir till then. [cheap-push]
+ 768.8s 2:50 elix 5 | me 1750/1750 them 2030/2030 | Spear Goblins,Archers,Musketeer,Arrows | WAIT — Their right push (~5.0 elixir) is still ~8.2 s from my tower: answer it at the tower, where the tower helps, not at the bridge; keep the elixir till then. [cheap-push]
+ 769.0s 2:50 elix 5 | me 1750/1750 them 2030/2030 | Spear Goblins,Archers,Musketeer,Arrows | WAIT — Their right push (~5.0 elixir) is still ~6.7 s from my tower: answer it at the tower, where the tower helps, not at the bridge; keep the elixir till then. [cheap-push]
+ 769.2s 2:50 elix 5 | me 1750/1750 them 2030/2030 | Spear Goblins,Archers,Musketeer,Arrows | WAIT — Their right push (~5.0 elixir) is still ~7.6 s from my tower: answer it at the tower, where the tower helps, not at the bridge; keep the elixir till then. [cheap-push]
+ 769.3s 2:49 elix 5 | me 1750/1750 them 2030/2030 | Spear Goblins,Archers,Musketeer,Arrows | WAIT — Their right push (~5.0 elixir) takes ~0 HP off my tower in the next 10 s: nothing to answer yet; keep the elixir and answer it when it would hurt. [cheap-push]
+ 769.6s 2:49 elix 6 | me 1750/1750 them 2030/2030 | Spear Goblins,Archers,Musketeer,Arrows | WAIT — Their right push (~5.0 elixir) is still ~6.7 s from my tower: answer it at the tower, where the tower helps, not at the bridge; keep the elixir till then. [cheap-push]
+ 769.7s 2:49 elix 6 | me 1750/1750 them 2030/2030 | Spear Goblins,Archers,Musketeer,Arrows | WAIT — Their right push (~5.0 elixir) is still ~7.1 s from my tower: answer it at the tower, where the tower helps, not at the bridge; keep the elixir till then. [cheap-push]
+ 770.0s 2:49 elix 6 | me 1750/1750 them 2030/2030 | Spear Goblins,Archers,Musketeer,Arrows | WAIT — Their right push (~5.0 elixir) is still ~7.0 s from my tower: answer it at the tower, where the tower helps, not at the bridge; keep the elixir till then. [cheap-push]
+ 770.1s 2:49 elix 6 | me 1750/1750 them 2030/2030 | Spear Goblins,Archers,Musketeer,Arrows | WAIT — Their right push (~5.0 elixir) is still ~6.7 s from my tower: answer it at the tower, where the tower helps, not at the bridge; keep the elixir till then. [cheap-push]
+ 770.3s 2:49 elix 6 | me 1750/1750 them 2030/2030 | Spear Goblins,Archers,Musketeer,Arrows | WAIT — Their right push (~5.0 elixir) is still ~9.5 s from my tower: answer it at the tower, where the tower helps, not at the bridge; keep the elixir till then. [cheap-push]
+ 770.5s 2:48 elix 6 | me 1750/1750 them 2030/2030 | Spear Goblins,Archers,Musketeer,Arrows | WAIT — Their right push (~5.0 elixir) is still ~6.2 s from my tower: answer it at the tower, where the tower helps, not at the bridge; keep the elixir till then. [cheap-push]
+ 770.7s 2:48 elix 6 | me 1750/1750 them 2030/2030 | Spear Goblins,Archers,Musketeer,Arrows | PLAY Musketeer @ 2.5 tiles behind my Mini PEKKA, away from their Giant — Attacker crossing right; answer before it reaches the tower. Musketeer backs my Mini PEKKA from behind, in reach of their Giant. [defend-ranged]
+ 771.1s 2:48 elix 6 | me 1750/1750 them 2030/2030 | Spear Goblins,Archers,Musketeer,Arrows | WAIT — Their right push (~5.0 elixir) is still ~5.2 s from my tower: answer it at the tower, where the tower helps, not at the bridge; keep the elixir till then. [cheap-push]
+ 771.2s 2:47 elix 6 | me 1750/1750 them 2030/2030 | Spear Goblins,Archers,Musketeer,Arrows | PLAY Musketeer @ where my left tower and it both hit their attacker on its path — Attacker crossing left; answer before it reaches the tower. Musketeer and my tower both hit their attacker where it stops. [value +6.3 vs wait -49.0: defend left: prevents 377 HP (10.3), trade -4.0, survives 0.0, table +0.0, style x1.00] [defend-ranged]
+ 771.9s 2:47 elix 6 | me 1750/1750 them 2030/2030 | Spear Goblins,Archers,empty,Arrows | PLAY Spear Goblins @ 3 tiles beside the attacker, toward the middle (moved into the right lane: never the top middle) (moved 45 px: not the same spot as my last drops) (deploy-lead: ahead on their path, their front troop ~1.8 s away, was 0.3 s) — Pull the attacker away from my tower into range of both towers. [kite-centre]
+ 772.3s  >> THEIR DECK (2/8): Giant, Tombstone; win condition Giant; holding Mini PEKKA for their Giant
+ 772.6s 2:46 elix 3 | me -/1750 them 2030/2030 | Spear Goblins,Archers,empty,Arrows | PLAY Spear Goblins @ where my right tower and it both hit their Giant on its path — Attacker crossing right; answer before it reaches the tower. Spear Goblins and my tower both hit their Giant where it stops. [defend-ranged]
+ 773.1s 2:46 elix 3 | me -/1750 them 2030/2030 | empty,Giant,empty,Arrows | WAIT — Attacker right but 3 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 773.3s 2:46 elix 1 | me -/1750 them 2030/2030 | empty,Archers,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 773.7s  >> THEIR CYCLE: Giant just played: away for ~2 plays
+ 773.7s  >> THEIR STYLE: aggression 0.67 (their pushes over the river 1 of 1), push ~4.5 elixir, right lane 80%, defend at bridge 0/0, punish 0/0
+ 774.4s 2:44 elix 1 | me 1750/1750 them 2030/2030 | Knight,Archers,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 774.8s  >> THEIR CYCLE: Giant maybe back (3 plays since)
+ 775.2s 2:44 elix 2 | me 1750/1750 them 2030/2030 | Knight,Archers,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 777.9s 2:41 elix 3 | me 1750/1750 them 2030/2030 | Knight,Archers,Giant,Arrows | WAIT — Attacker right but 3 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 778.5s 2:40 elix 3 | me 1750/- them 2030/2030 | Knight,Archers,Giant,Arrows | PLAY Archers @ where my right tower and it both hit their attacker on its path — 3 troops coming right; a ranged troop behind the tower lets the tower help. Archers and my tower both hit their attacker where it stops. [value +8.5 vs Arrows -3.6: defend right: prevents 368 HP (10.1), trade -3.0, survives 0.0, table +0.0, style x1.20] [defend-swarm]
+ 779.0s 2:40 elix 3 | me 1750/- them 2030/2030 | Knight,empty,Giant,Arrows | WAIT — No threat. Save elixir (3/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 779.2s 2:40 elix 0 | me 1750/- them 2030/2030 | Knight,empty,Giant,Arrows | WAIT — No threat. Save elixir (0/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 779.8s 2:39 elix 0 | me 1750/1606 them 2030/2030 | Knight,empty,Giant,Arrows | WAIT — Attacker right but 0 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 780.8s 2:38 elix 1 | me 1750/1606 them 2030/2030 | Knight,Minions,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 780.9s 2:38 elix 1 | me 1750/1606 them 2030/2030 | Knight,Minions,Giant,Arrows | WAIT — Attacker left but 1 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 781.3s  >> THEIR CYCLE: Giant due (4 plays since); likely hand: Giant
+ 781.3s 2:37 elix 1 | me 1750/1606 them 2030/2030 | Knight,Minions,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 782.9s 2:36 elix 1 | me 1750/1606 them 2030/2030 | Knight,Minions,Giant,Arrows | WAIT — Attacker left but 1 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 783.3s 2:36 elix 1 | me 1750/1606 them 2030/2030 | Knight,Minions,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 783.5s 2:35 elix 2 | me 1750/1606 them 2030/2030 | Knight,Minions,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 783.9s 2:35 elix 2 | me 1750/1606 them 2030/2030 | Knight,Minions,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 785.0s 2:34 elix 2 | me 1750/1558 them 2030/2030 | Knight,Minions,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 786.3s 2:33 elix 3 | me 1750/1558 them 2030/2030 | Knight,Minions,Giant,Arrows | PLAY Knight @ in the right lane, in front of my tower (moved 45 px: not the same spot as my last drops) — Attacker crossing right; Knight is the cheapest troop that can hold it. [defend-knight]
+ 786.8s 2:32 elix 3 | me 1750/1558 them 2030/2030 | empty,Minions,Giant,Arrows | WAIT — No threat. Save elixir (3/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 787.1s 2:31 elix 0 | me 1750/1558 them 2030/2030 | empty,Arrows,Giant,? | WAIT — No threat. Save elixir (0/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 789.2s 2:30 elix 1 | me 1750/1558 them 1758/2030 | Knight,Minions,Giant,Arrows | WAIT — No threat. Save elixir (1/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 791.0s  >> THEIR CYCLE: Giant due (5 plays since); likely hand: Giant, Tombstone
+ 791.9s 2:27 elix 2 | me 1750/1558 them 1350/2030 | Mini PEKKA,Minions,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 793.7s  >> THEIR STYLE: aggression 0.50 (their pushes over the river 1 of 2), push ~4.5 elixir, right lane 75%, defend at bridge 1/1, punish 0/1
+ 793.9s 2:25 elix 2 | me 1750/1558 them 1350/2030 | Mini PEKKA,Minions,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 794.7s 2:24 elix 3 | me 1750/1558 them 1350/2030 | Mini PEKKA,Minions,Giant,Arrows | PLAY Arrows @ 2 rows ahead of the 3 troops walking down the left lane — 3 small troops bunched; lead the spell 2 tiles for the lag. [arrows-lead]
+ 795.2s 2:24 elix 3 | me 1750/1558 them 1350/2030 | Mini PEKKA,empty,Giant,Arrows | PLAY Arrows @ 2 rows ahead of the 3 troops walking down the left lane — 3 small troops bunched; lead the spell 2 tiles for the lag. [arrows-lead]
+ 795.6s 2:23 elix 0 | me 1750/1558 them 1350/2030 | Knight,empty,Giant,Arrows | WAIT — Attacker left but 0 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 797.5s 2:21 elix 1 | me 1750/1558 them 1350/2030 | Knight,Musketeer,Giant,Arrows | WAIT — Attacker left but 1 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 797.9s 2:21 elix 1 | me 1750/1558 them 1350/2030 | Mini PEKKA,Musketeer,Giant,Arrows | WAIT — Attacker left but 1 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 799.6s  enemy buildings: (571,290)
+ 799.7s  enemy buildings: 
+ 800.0s  enemy buildings: (571,290)
+ 800.5s 2:18 elix 2 | me 1549/1558 them 1350/2030 | Mini PEKKA,Musketeer,Giant,Arrows | WAIT — Attacker left but 2 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 801.0s  enemy buildings: 
+ 801.8s 2:17 elix 2 | me 1082/1558 them 1350/2030 | Mini PEKKA,Musketeer,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 803.4s 2:15 elix 3 | me 1082/1558 them 1350/2030 | Mini PEKKA,Musketeer,Giant,Arrows | WAIT — No threat. Save elixir (3/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 803.6s  >> THEIR CYCLE: Giant due (6 plays since); likely hand: Giant, Tombstone
+ 805.3s 2:13 elix 3 | me 1482/1558 them 1350/2030 | Mini PEKKA,Musketeer,Giant,Arrows | WAIT — Attacker left but 3 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 805.5s 2:13 elix 3 | me 1482/1558 them 1350/2030 | Mini PEKKA,Musketeer,Giant,Arrows | WAIT — Attacker right but 3 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 806.0s 2:13 elix 4 | me 1482/1558 them 1350/2030 | Mini PEKKA,Musketeer,Giant,Arrows | PLAY Mini PEKKA @ in the right lane, in front of my tower (moved 30 px: not the same spot as my last drops) — Attacker crossing right. Mini PEKKA in its path kills tanks; survivors counter-push for free. [defend-tank]
+ 806.3s 2:13 elix 4 | me 1482/1558 them 1350/2030 | Mini PEKKA,Musketeer,Giant,Arrows | PLAY Mini PEKKA @ in the right lane, in front of my tower (moved 30 px: not the same spot as my last drops) — Attacker crossing right. Mini PEKKA in its path kills tanks; survivors counter-push for free. [defend-tank]
+ 806.4s 2:12 elix 4 | me 1482/1558 them 1350/2030 | Mini PEKKA,Musketeer,Giant,Arrows | PLAY Mini PEKKA @ in the right lane, in front of my tower (moved 30 px: not the same spot as my last drops) — Attacker crossing right. Mini PEKKA in its path kills tanks; survivors counter-push for free. [defend-tank]
+ 806.6s 2:12 elix 4 | me 1482/1558 them 1350/2030 | Mini PEKKA,Musketeer,Giant,Arrows | PLAY Mini PEKKA @ in the right lane, in front of my tower — Attacker crossing right. Mini PEKKA in its path kills tanks; survivors counter-push for free. [value +15.4 vs Arrows -2.9: defend right: prevents 725 HP (19.9), trade -4.0, survives 0.0, table +0.0, style x0.97] [defend-tank]
+ 807.1s 2:12 elix 4 | me 1482/1558 them 1350/2030 | empty,Musketeer,Giant,Arrows | WAIT — Their right push (~1.5 elixir) is still ~5.5 s from my tower: answer it at the tower, where the tower helps, not at the bridge; keep the elixir till then. [cheap-push]
+ 807.5s 2:11 elix 0 | me 1482/1558 them 1350/2030 | empty,Musketeer,Giant,Arrows | WAIT — Attacker right but 0 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 808.9s 2:10 elix 1 | me 1482/1558 them 1350/2030 | Archers,Musketeer,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 811.6s 2:07 elix 1 | me 1482/1558 them 1216/2030 | Spear Goblins,Musketeer,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for Spear Goblins; wait and let the tower work. [defend-wait]
+ 811.8s 2:07 elix 2 | me 1482/1558 them 1216/2030 | Spear Goblins,Musketeer,Giant,Arrows | PLAY Spear Goblins @ 3 tiles beside the attacker, toward the middle — Pull the attacker away from my tower into range of both towers. [kite-centre]
+ 812.3s 2:07 elix 2 | me 1482/1558 them 1149/2030 | empty,Musketeer,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 812.5s 2:07 elix 0 | me 1482/1558 them 1149/2030 | empty,Musketeer,Giant,Arrows | WAIT — No threat. Save elixir (0/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 813.3s 2:06 elix 0 | me 1482/1558 them 1149/2030 | empty,Musketeer,Giant,Arrows | WAIT — Attacker left but 0 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 813.7s 2:05 elix 0 | me 1482/1558 them 1149/2030 | Knight,Musketeer,Giant,Arrows | WAIT — No threat. Save elixir (0/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 813.8s  >> THEIR STYLE: aggression 0.50 (their pushes over the river 3 of 6), push ~4.2 elixir, right lane 78%, defend at bridge 2/3, punish 1/3
+ 814.8s 2:04 elix 1 | me 1482/1558 them 1149/2030 | Archers,Musketeer,Giant,Arrows | WAIT — No threat. Save elixir (1/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 817.1s  >> THEIR CYCLE: Giant due (7 plays since); likely hand: Giant, Tombstone
+ 817.4s 2:02 elix 2 | me 1482/1558 them 1149/2030 | Archers,Musketeer,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 820.2s 1:59 elix 3 | me 1482/1558 them 1047/2030 | Archers,Musketeer,Giant,Arrows | WAIT — No threat. Save elixir (3/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 821.3s 1:57 elix 3 | me 1482/1558 them 996/2030 | Archers,Musketeer,Giant,Arrows | WAIT — Attacker left but 3 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 821.7s  >> THEIR CYCLE: Giant due (8 plays since); likely hand: Giant, Tombstone
+ 821.7s 1:57 elix 3 | me 1482/1558 them 996/2030 | Archers,Musketeer,Giant,Arrows | WAIT — Their right push (~5.0 elixir) takes ~0 HP off my tower in the next 10 s: nothing to answer yet; keep the elixir and answer it when it would hurt. [cheap-push]
+ 821.9s 1:57 elix 3 | me 1482/1558 them 996/2030 | Archers,Musketeer,Giant,Arrows | WAIT — Their right push (~1.5 elixir) is still ~5.2 s from my tower: answer it at the tower, where the tower helps, not at the bridge; keep the elixir till then. [cheap-push]
+ 822.0s 1:57 elix 3 | me -/1558 them 945/2030 | Archers,Musketeer,Giant,Arrows | PLAY Archers @ where my right tower and it both hit their attacker on its path (not the spot of my last drops) — Attacker crossing right; answer before it reaches the tower. Archers and my tower both hit their attacker where it stops. [defend-ranged]
+ 822.3s 1:57 elix 3 | me -/1558 them 945/2030 | Archers,Musketeer,Giant,Arrows | PLAY Archers @ where my right tower and it both hit their attacker on its path (not the spot of my last drops) — Attacker crossing right; answer before it reaches the tower. Archers and my tower both hit their attacker where it stops. [defend-ranged]
+ 822.4s 1:56 elix 3 | me 1482/1558 them 945/2030 | Archers,Musketeer,Giant,Arrows | PLAY Archers @ where my right tower and it both hit their attacker on its path — Attacker crossing right; answer before it reaches the tower. Archers and my tower both hit their attacker where it stops. [defend-ranged]
+ 822.6s 1:56 elix 3 | me 1482/1558 them 945/2030 | Archers,Musketeer,Giant,Arrows | PLAY Archers @ where my right tower and it both hit their attacker on its path — Attacker crossing right; answer before it reaches the tower. Archers and my tower both hit their attacker where it stops. [defend-ranged]
+ 823.5s  >> THEIR CYCLE: Giant due (9 plays since); likely hand: Giant, Tombstone
+ 823.5s 1:56 elix 4 | me -/1558 them 945/2030 | empty,Musketeer,Giant,Arrows | WAIT — Their left push (~3.0 elixir) is still ~8.2 s from my tower: answer it at the tower, where the tower helps, not at the bridge; keep the elixir till then. [cheap-push]
+ 823.8s 1:55 elix 1 | me 1482/- them 945/2030 | empty,Musketeer,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 824.1s  >> KNOWN DECK: 2 earlier matches with these cards also had Fireball, Goblin Cage, Goblin Hut, Goblins
+ 824.1s  >> THEIR DECK (3/8): Giant, Tombstone, Knight; win condition Giant; holding Mini PEKKA for their Giant
+ 824.3s  >> THEIR CYCLE: Giant due (9 plays since); likely hand: Giant, Tombstone, Fireball, Goblin Cage
+ 824.3s 1:54 elix 1 | me -/- them 945/2030 | empty,Musketeer,Giant,Arrows | WAIT — Attacker left but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 824.7s 1:54 elix 1 | me -/1558 them 945/2030 | Knight,Musketeer,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 825.7s 1:53 elix 2 | me -/1558 them 945/2030 | Knight,Musketeer,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 827.1s 1:52 elix 2 | me -/- them 945/2030 | Knight,Musketeer,Giant,Arrows | WAIT — Attacker left but 2 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 827.2s 1:52 elix 2 | me 1482/1086 them 945/2030 | Knight,Musketeer,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 827.5s 1:52 elix 2 | me 1482/1086 them 945/2030 | Knight,Musketeer,Giant,Arrows | WAIT — Attacker left but 2 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 828.6s 1:50 elix 3 | me -/1086 them 945/2030 | Knight,Musketeer,Giant,Arrows | PLAY Knight @ in the left lane, in front of my tower (deploy-lead: ahead on their path, their Knight ~1.9 s away, was 0.6 s) — Attacker crossing left; Knight is the cheapest troop that can hold it. [defend-knight]
+ 829.0s 1:50 elix 3 | me -/1086 them 945/2030 | empty,Musketeer,Giant,Arrows | WAIT — Attacker left but 3 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 829.3s 1:50 elix 2 | me -/1086 them 945/2030 | empty,Musketeer,Giant,Arrows | WAIT — Attacker left but 2 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 829.4s 1:49 elix 0 | me -/1086 them 945/2030 | empty,Musketeer,Giant,Arrows | WAIT — Attacker left but 0 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 831.4s 1:48 elix 1 | me -/1086 them 945/2030 | Minions,Musketeer,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 831.5s 1:47 elix 1 | me 1482/1086 them 945/2030 | Minions,Musketeer,Giant,Arrows | WAIT — Attacker left but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 833.4s 1:45 elix 1 | me 1367/1086 them 945/2030 | Minions,Musketeer,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 833.7s 1:45 elix 1 | me 1367/1086 them 945/2030 | Minions,Musketeer,Giant,Arrows | WAIT — Attacker left but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 834.0s  >> THEIR STYLE: aggression 0.50 (their pushes over the river 4 of 8), push ~5.0 elixir, right lane 75%, defend at bridge 3/4, punish 2/4
+ 834.3s 1:45 elix 2 | me 1367/1086 them 945/2030 | Minions,Musketeer,Giant,Arrows | WAIT — Attacker left but 2 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 836.6s 1:42 elix 2 | me 1137/1086 them 945/2030 | Minions,Musketeer,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 837.6s 1:42 elix 3 | me 1137/1086 them 945/2030 | Minions,Musketeer,Giant,Arrows | PLAY Minions @ where my right tower and it both hit their attacker on its path — Attacker crossing right; answer before it reaches the tower. Minions and my tower both hit their attacker where it stops. [defend-ranged]
+ 838.6s 1:41 elix 3 | me 1137/1086 them 945/2030 | Minions,Musketeer,Giant,Arrows | WAIT — No threat. Save elixir (3/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 839.1s  enemy buildings: (632,204)
+ 839.3s  >> THEIR CYCLE: Giant due (11 plays since); likely hand: Giant, Tombstone, Fireball, Goblin Cage
+ 839.8s 1:39 elix 3 | me 1137/1086 them 945/2030 | Minions,Musketeer,Giant,Arrows | PLAY Minions @ where my right tower and it both hit their attacker on its path — Attacker crossing right; answer before it reaches the tower. Minions and my tower both hit their attacker where it stops. [defend-ranged]
+ 840.1s 1:39 elix 4 | me 1137/1086 them 945/2030 | Minions,Musketeer,Giant,Arrows | WAIT — No threat. Save elixir (4/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 842.6s 1:36 elix 5 | me 1137/1086 them 945/2030 | Minions,Musketeer,Giant,Arrows | WAIT — No threat. Save elixir (5/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 843.7s 1:35 elix 5 | me 1137/1086 them 945/2030 | Minions,Musketeer,Giant,Arrows | PLAY Musketeer @ where my left tower and it both hit their attacker on its path — Attacker crossing left; answer before it reaches the tower. Musketeer and my tower both hit their attacker where it stops. [defend-ranged]
+ 844.4s  enemy buildings: 
+ 844.4s 1:35 elix 5 | me 1137/1086 them 945/2030 | Minions,empty,Giant,Arrows | WAIT — No threat. Save elixir (5/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 844.5s  enemy buildings: (632,204)
+ 844.5s 1:34 elix 3 | me 1137/1086 them 945/2030 | Minions,empty,Giant,Arrows | WAIT — No threat. Save elixir (3/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 844.9s 1:34 elix 1 | me 1137/1086 them 945/2030 | Minions,empty,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 845.3s 1:33 elix 1 | me 1137/1086 them 945/2030 | Minions,empty,Giant,Arrows | WAIT — No threat. Save elixir (1/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 845.6s 1:33 elix 2 | me 1137/1086 them 945/2030 | Minions,Knight,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 845.8s 1:33 elix 2 | me 1137/1086 them 945/2030 | Minions,Mini PEKKA,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 846.2s 1:33 elix 2 | me 1137/1086 them 945/2030 | Minions,Mini PEKKA,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 847.4s 1:31 elix 2 | me 1137/1086 them 945/2030 | Minions,Mini PEKKA,Giant,Arrows | WAIT — Attacker left but 2 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 847.8s 1:31 elix 2 | me 1137/1086 them 945/2030 | Minions,Mini PEKKA,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 848.2s 1:31 elix 3 | me 1137/1086 them 945/2030 | Minions,Archers,Giant,Arrows | WAIT — No threat. Save elixir (3/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 848.8s 1:30 elix 3 | me 1137/1086 them 945/2030 | Minions,Mini PEKKA,Giant,Arrows | PLAY Minions @ where my left tower and it both hit their attacker on its path (not the spot of my last drops) — Attacker crossing left; answer before it reaches the tower. Minions and my tower both hit their attacker where it stops. [defend-ranged]
+ 849.3s 1:30 elix 3 | me -/1086 them 945/2030 | empty,Mini PEKKA,Giant,Arrows | WAIT — No threat. Save elixir (3/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 849.5s 1:30 elix 2 | me -/1086 them 945/2030 | empty,Knight,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 849.5s 1:29 elix 0 | me -/1086 them 945/2030 | empty,Knight,Giant,Arrows | WAIT — No threat. Save elixir (0/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 850.1s  >> THEIR CYCLE: Giant due (12 plays since); likely hand: Giant, Tombstone, Fireball, Goblin Cage
+ 851.0s 1:28 elix 1 | me 1137/1086 them 819/2030 | Archers,Knight,Giant,Arrows | WAIT — No threat. Save elixir (1/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 853.5s 1:25 elix 1 | me 1137/1086 them 819/2030 | Archers,Mini PEKKA,Giant,Arrows | WAIT — Attacker left but 1 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 853.8s 1:25 elix 2 | me 1137/1086 them 819/2030 | Spear Goblins,Mini PEKKA,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 854.0s  >> THEIR STYLE: aggression 0.42 (their pushes over the river 4 of 10), push ~4.9 elixir, right lane 73%, defend at bridge 3/5, punish 2/6
+ 856.1s 1:23 elix 2 | me 1137/1086 them 819/2030 | Spear Goblins,Mini PEKKA,Giant,Arrows | PLAY Spear Goblins @ 3 tiles beside the attacker, toward the middle (moved into the right lane: never the top middle) (deploy-lead: ahead on their path, their front troop ~1.8 s away, was 0.6 s) — Pull the attacker away from my tower into range of both towers. [kite-centre]
+ 856.6s 1:22 elix 2 | me 1137/1086 them 819/2030 | empty,Archers,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 857.0s 1:22 elix 1 | me 1137/1086 them 819/2030 | empty,Knight,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 857.2s 1:22 elix 1 | me 1137/1086 them 819/2030 | empty,Mini PEKKA,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 859.5s 1:19 elix 2 | me 1137/1086 them 819/2030 | Archers,Mini PEKKA,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 860.1s 1:19 elix 2 | me 1137/1086 them 819/2030 | Archers,Mini PEKKA,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 861.2s 1:18 elix 2 | me 1137/1086 them 819/2030 | Archers,Mini PEKKA,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 862.4s 1:16 elix 3 | me 1137/1086 them 819/2030 | Archers,Mini PEKKA,Giant,Arrows | WAIT — No threat. Save elixir (3/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 862.8s  >> KNOWN DECK: 12 earlier matches with these cards also had Archers, Fireball, Goblin Hut
+ 862.8s  >> THEIR DECK (4/8): Giant, Tombstone, Knight, Goblins; win condition Giant; holding Mini PEKKA for their Giant
+ 863.0s  >> THEIR CYCLE: Giant due (12 plays since); likely hand: Giant, Tombstone, Goblins, Archers
+ 863.4s  enemy buildings: 
+ 865.0s 1:14 elix 4 | me 1137/1086 them 819/2030 | Archers,Mini PEKKA,Giant,Arrows | PLAY Archers @ where my right tower and it both hit their Goblins on its path — Goblins coming right: Archers counters it (Out of the Goblins' reach behind the tower; the tower and Archers kill them before they arrive (opponent review Dec 20); trade even). Archers and my tower both hit their Goblins where it stops. [defend-counter]
+ 865.7s  >> THEIR CYCLE: Giant due (13 plays since); likely hand: Giant, Tombstone, Knight, Goblins
+ 865.7s 1:14 elix 4 | me 1137/1086 them 819/2030 | empty,Mini PEKKA,Giant,Arrows | WAIT — No threat. Save elixir (4/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 865.8s 1:13 elix 2 | me 1137/- them 683/2030 | empty,Mini PEKKA,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 866.0s 1:13 elix 1 | me 1137/- them 683/2030 | empty,Mini PEKKA,Giant,Arrows | WAIT — No threat. Save elixir (1/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 867.9s 1:11 elix 2 | me 1137/1086 them 547/2030 | Knight,Mini PEKKA,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 868.0s  >> THEIR CYCLE: Giant due (14 plays since); likely hand: Giant, Tombstone, Knight, Goblins
+ 869.1s 1:10 elix 2 | me 1137/1086 them 547/1978 | Knight,Mini PEKKA,Giant,Arrows | WAIT — Attacker left but 2 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 869.5s 1:09 elix 2 | me 1137/1086 them 547/1978 | Knight,Mini PEKKA,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 869.8s 1:09 elix 2 | me 1137/1086 them 547/1928 | Knight,Mini PEKKA,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 870.8s 1:08 elix 3 | me 1137/1086 them 547/1928 | Knight,Archers,Giant,Arrows | PLAY Knight @ in the left lane, in front of my tower (moved 45 px: not the same spot as my last drops) — Attacker crossing left; Knight is the cheapest troop that can hold it. [defend-knight]
+ 871.8s 1:07 elix 3 | me 1137/1086 them 547/1877 | empty,Knight,Giant,Arrows | PLAY Knight @ in the left lane, in front of my tower (moved 45 px: not the same spot as my last drops) (deploy-lead: ahead on their path, their front troop ~1.8 s away, was 1.3 s) — Attacker crossing left; Knight is the cheapest troop that can hold it. [defend-knight]
+ 872.0s  >> THEIR CYCLE: Giant due (14 plays since); likely hand: Giant, Tombstone, Goblins, Archers
+ 872.2s 1:07 elix 0 | me 1137/1086 them 547/1877 | empty,Knight,Giant,Arrows | WAIT — Attacker left but 0 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 873.5s 1:05 elix 1 | me 1137/1086 them 547/1877 | Musketeer,Knight,Giant,Arrows | WAIT — Attacker left but 1 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 874.0s  >> THEIR STYLE: aggression 0.38 (their pushes over the river 4 of 11), push ~5.0 elixir, right lane 71%, defend at bridge 4/6, punish 2/7
+ 874.0s 1:05 elix 1 | me 1137/1086 them 547/1877 | Musketeer,Mini PEKKA,Giant,Arrows | WAIT — Attacker left but 1 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 876.0s 1:03 elix 1 | me 1137/1086 them 547/1877 | Musketeer,Mini PEKKA,Giant,Arrows | WAIT — No threat. Save elixir (1/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 876.6s 1:02 elix 2 | me 1137/1086 them 547/1877 | Musketeer,Mini PEKKA,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 877.3s  >> THEIR CYCLE: Giant due (15 plays since); likely hand: Giant, Tombstone, Goblins, Archers
+ 878.8s 1:00 elix 3 | me 1137/1086 them 547/1877 | Musketeer,Mini PEKKA,Giant,Arrows | WAIT — Attacker left but 3 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 879.4s  >> THEIR CYCLE: Giant due (15 plays since); likely hand: Giant, Goblins, Archers, Fireball
+ 879.4s 0:59 elix 3 | me 1137/1086 them 547/1877 | Musketeer,Mini PEKKA,Giant,Arrows | PLAY Arrows @ on the 4 troops parked in the left lane — 4 small troops bunched and not moving: one Arrows kills them all (3 elixir for more). [arrows-locked]
+ 880.0s 0:59 elix 3 | me 1137/1086 them 547/1877 | Musketeer,Mini PEKKA,Giant,Arrows | WAIT — Attacker left but 3 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 880.2s 0:59 elix 4 | me 1137/1086 them 547/1877 | Musketeer,Mini PEKKA,Giant,Arrows | PLAY Mini PEKKA @ in the left lane, in front of my tower (moved 45 px: not the same spot as my last drops) (deploy-lead: ahead on their path, their Knight ~1.9 s away, was 1.3 s) — Attacker crossing left. Mini PEKKA in its path kills tanks; survivors counter-push for free. [value +28.5 vs Musketeer +11.3: defend left: prevents 691 HP (30.1), trade -1.0, survives 0.0, table +0.0, style x0.98] [defend-tank]
+ 880.9s 0:59 elix 4 | me 1137/1086 them 547/1877 | Musketeer,empty,Giant,Arrows | WAIT — No threat. Save elixir (4/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 880.9s 0:58 elix 3 | me 1137/1086 them 547/1877 | Musketeer,empty,Giant,Arrows | WAIT — No threat. Save elixir (3/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 881.2s 0:58 elix 0 | me 1137/1086 them 547/1877 | Musketeer,empty,Giant,Arrows | WAIT — No threat. Save elixir (0/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 881.5s 0:57 elix 1 | me 1137/1086 them 547/1877 | Musketeer,empty,Giant,Arrows | WAIT — No threat. Save elixir (1/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 882.1s  >> THEIR CYCLE: Giant due (16 plays since); likely hand: Giant, Goblins, Archers, Fireball
+ 883.0s 0:56 elix 2 | me 1137/1086 them 547/1877 | Musketeer,Minions,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 884.4s 0:54 elix 3 | me 1137/1086 them 547/1737 | Musketeer,Minions,Giant,Arrows | WAIT — No threat. Save elixir (3/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 885.7s -:-- elix 4 | me 1137/1086 them 547/1737 | Musketeer,Minions,Giant,Arrows | WAIT — Their right push (~3.0 elixir) takes ~0 HP off my tower in the next 10 s: nothing to answer yet; keep the elixir and answer it when it would hurt. [cheap-push]
+ 885.8s -:-- elix 4 | me 1137/1086 them 547/1737 | Musketeer,Minions,Giant,Arrows | PLAY Musketeer @ where my right tower and it both hit their attacker on its path (not the spot of my last drops) — Attacker crossing right; answer before it reaches the tower. Musketeer and my tower both hit their attacker where it stops. [defend-ranged]
+ 886.1s -:-- elix 4 | me 1137/1086 them 547/1737 | Musketeer,Minions,Giant,Arrows | PLAY Musketeer @ where my right tower and it both hit their attacker on its path — Attacker crossing right; answer before it reaches the tower. Musketeer and my tower both hit their attacker where it stops. [defend-ranged]
+ 886.2s -:-- elix 4 | me 1137/1086 them 547/1737 | Musketeer,Minions,Giant,Arrows | PLAY Musketeer @ where my right tower and it both hit their attacker on its path — Attacker crossing right; answer before it reaches the tower. Musketeer and my tower both hit their attacker where it stops. [defend-ranged]
+ 886.4s -:-- elix 4 | me 1137/1086 them 547/1737 | Musketeer,Minions,Giant,Arrows | PLAY Musketeer @ where my right tower and it both hit their attacker on its path — Attacker crossing right; answer before it reaches the tower. Musketeer and my tower both hit their attacker where it stops. [defend-ranged]
+ 886.6s 0:52 elix 4 | me 1137/1086 them 547/1737 | Musketeer,Minions,Giant,Arrows | PLAY Musketeer @ where my right tower and it both hit their attacker on its path — Attacker crossing right; answer before it reaches the tower. Musketeer and my tower both hit their attacker where it stops. [defend-ranged]
+ 886.8s 0:52 elix 4 | me 1137/1086 them 547/1737 | Musketeer,Minions,Giant,Arrows | PLAY Musketeer @ where my right tower and it both hit their attacker on its path — Attacker crossing right; answer before it reaches the tower. Musketeer and my tower both hit their attacker where it stops. [defend-ranged]
+ 887.0s 0:52 elix 4 | me 1137/1086 them 547/1737 | Musketeer,Minions,Giant,Arrows | PLAY Musketeer @ where my right tower and it both hit their attacker on its path (not the spot of my last drops) — Attacker crossing right; answer before it reaches the tower. Musketeer and my tower both hit their attacker where it stops. [defend-ranged]
+ 887.2s 0:52 elix 5 | me 1137/1086 them 547/1737 | Musketeer,Minions,Giant,Arrows | PLAY Musketeer @ where my right tower and it both hit their attacker on its path (not the spot of my last drops) — Attacker crossing right; answer before it reaches the tower. Musketeer and my tower both hit their attacker where it stops. [defend-ranged]
+ 887.3s 0:51 elix 5 | me 1137/1086 them 547/1737 | Musketeer,Minions,Giant,Arrows | PLAY Musketeer @ where my right tower and it both hit their attacker on its path (not the spot of my last drops) — Attacker crossing right; answer before it reaches the tower. Musketeer and my tower both hit their attacker where it stops. [defend-ranged]
+ 888.0s  >> THEIR CYCLE: Giant due (17 plays since); likely hand: Giant, Goblins, Archers, Fireball
+ 888.0s 0:51 elix 5 | me 1137/1086 them 547/1737 | empty,Minions,Giant,Arrows | PLAY Minions @ behind my left tower — Attacker crossing left; answer before it reaches the tower. [defend-ranged]
+ 888.1s 0:51 elix 3 | me 1137/1086 them 547/1737 | empty,Minions,Giant,Arrows | PLAY Minions @ behind my left tower — Attacker crossing left; answer before it reaches the tower. [value +14.4 vs wait -27.9: defend right: prevents 635 HP (17.4), trade -3.0, survives 0.0, table +0.0, style x1.01] [defend-ranged]
+ 888.5s 0:50 elix 2 | me 1137/1086 them 547/1737 | empty,Minions,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 889.3s 0:49 elix 2 | me 1137/1086 them 547/1737 | Spear Goblins,Minions,Giant,Arrows | PLAY Spear Goblins @ behind my right tower, King side — 4 troops coming right; a ranged troop behind the tower lets the tower help. [defend-swarm]
+ 890.0s 0:49 elix 2 | me 1137/1086 them 547/1737 | empty,Minions,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 890.3s 0:49 elix 1 | me 1137/1086 them -/1737 | empty,Minions,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 891.4s 0:48 elix 2 | me 1137/952 them 547/1737 | Archers,Minions,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 892.7s 0:46 elix 3 | me 1137/885 them 547/1737 | Archers,Minions,Giant,Arrows | PLAY Arrows @ on the 3 troops parked in the right lane — 3 small troops bunched and not moving: one Arrows kills them all (3 elixir for more). [value +26.5 vs Archers +23.5: defend right: prevents 587 HP (27.6), trade -0.8, survives 0.0, table +0.0, style x0.99] [arrows-locked]
+ 893.3s  >> THEIR CYCLE: Giant due (18 plays since); likely hand: Giant, Goblins, Archers, Fireball
+ 893.3s 0:46 elix 3 | me 1137/885 them 547/1737 | empty,Minions,Giant,Arrows | PLAY Arrows @ on the 5 troops parked in the right lane — 5 small troops bunched and not moving: one Arrows kills them all (3 elixir for more). [arrows-locked]
+ 893.6s 0:45 elix 0 | me 1137/- them 547/1737 | empty,?,Giant,Arrows | WAIT — Attacker right but 0 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 894.7s  >> THEIR STYLE: aggression 0.41 (their pushes over the river 6 of 15), push ~4.8 elixir, right lane 67%, defend at bridge 6/8, punish 4/9
+ 895.2s 0:45 elix 1 | me 1137/- them 547/1737 | empty,Minions,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 895.5s 0:44 elix 1 | me 1137/633 them 547/1737 | Knight,Minions,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 896.7s 0:47 elix 2 | me 1137/633 them 547/1737 | Knight,Minions,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 897.1s 0:47 elix 2 | me 1137/633 them 547/1737 | Knight,Minions,Giant,Arrows | WAIT — Attacker left but 2 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 897.3s 0:47 elix 2 | me 1137/633 them 547/1737 | Knight,Minions,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 898.3s 0:42 elix 3 | me 1137/633 them 75/1737 | Knight,Minions,Giant,Arrows | PLAY Knight @ in the left lane, in front of my tower — Attacker crossing left; Knight is the cheapest troop that can hold it. [defend-knight]
+ 898.9s  >> THEIR CYCLE: Giant due (19 plays since); likely hand: Tombstone, Giant, Goblins, Archers
+ 899.1s 0:40 elix 4 | me 1137/633 them 75/1737 | Knight,Minions,Giant,Arrows | PLAY Knight @ in the right lane, in front of my tower (moved 45 px: not the same spot as my last drops) — Attacker crossing right; Knight is the cheapest troop that can hold it. [defend-knight]
+ 899.2s 0:40 elix 4 | me 1137/633 them 75/1737 | empty,Minions,Giant,Arrows | PLAY Minions @ behind my left tower — Attacker crossing left; answer before it reaches the tower. [value +6.8 vs wait -12.8: defend left: prevents 336 HP (9.2), trade -3.0, survives 0.8, table +0.0, style x0.98] [defend-ranged]
+ 899.4s 0:40 elix 3 | me 1137/633 them 75/1737 | empty,Minions,Giant,Arrows | PLAY Minions @ behind my left tower — Attacker crossing left; answer before it reaches the tower. [defend-ranged]
+ 900.2s 0:40 elix 1 | me 1137/633 them 75/1737 | empty,Minions,Giant,Arrows | WAIT — Attacker left but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 900.8s 0:39 elix 1 | me 1137/633 them 75/1737 | empty,Minions,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 901.0s 0:39 elix 2 | me 1137/633 them 75/1737 | Mini PEKKA,Minions,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 901.4s 0:38 elix 2 | me 1137/633 them 75/1737 | Mini PEKKA,Minions,Giant,Arrows | WAIT — Attacker left but 2 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 902.6s 0:38 elix 3 | me 1137/633 them 75/1737 | Mini PEKKA,Minions,Giant,Arrows | PLAY Minions @ behind my left tower, King side — 3 troops coming left; a ranged troop behind the tower lets the tower help. [value +17.1 vs Arrows +6.0: defend left: prevents 691 HP (18.9), trade -1.5, survives 0.0, table +0.0, style x0.98] [defend-swarm]
+ 903.5s 0:36 elix 4 | me 1137/633 them 75/1737 | Mini PEKKA,Minions,Giant,Arrows | PLAY Mini PEKKA @ in the left lane, in front of my tower (moved 60 px: not the same spot as my last drops) — Attacker crossing left. Mini PEKKA in its path kills tanks; survivors counter-push for free. [value +15.9 vs Minions +7.0: defend left: prevents 728 HP (20.0), trade -4.0, survives 0.0, table +0.0, style x1.00] [defend-tank]
+ 903.9s 0:35 elix 1 | me -/633 them 75/1737 | Mini PEKKA,empty,Giant,Arrows | WAIT — Attacker left but 1 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 904.1s 0:35 elix 1 | me -/633 them 75/1737 | Mini PEKKA,empty,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 904.2s 0:35 elix 2 | me 1137/633 them 75/1737 | Musketeer,empty,Giant,Arrows | WAIT — Attacker left but 2 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 904.6s 0:34 elix 2 | me 1137/633 them 75/1737 | Mini PEKKA,Musketeer,Giant,Arrows | WAIT — Attacker left but 2 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 905.3s 0:33 elix 3 | me 1137/633 them 75/1737 | Mini PEKKA,Musketeer,Giant,Arrows | WAIT — Attacker left but 3 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 905.9s  >> THEIR CYCLE: Giant due (20 plays since); likely hand: Tombstone, Giant, Goblins, Archers
+ 906.3s -:-- elix 3 | me 1137/633 them 75/1737 | Mini PEKKA,Musketeer,Giant,Arrows | WAIT — No threat. Save elixir (3/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 906.7s 0:32 elix 3 | me 1137/633 them 75/1737 | Mini PEKKA,Musketeer,Giant,Arrows | WAIT — Attacker left but 3 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 906.8s 0:32 elix 4 | me 1137/633 them 75/1737 | Mini PEKKA,Musketeer,Giant,Arrows | PLAY Mini PEKKA @ in the right lane, in front of my tower (moved 55 px: not the same spot as my last drops) — Attacker crossing right. Mini PEKKA in its path kills tanks; survivors counter-push for free. [defend-tank]
+ 907.5s 0:32 elix 4 | me 1137/633 them 75/1737 | empty,Musketeer,Giant,Arrows | WAIT — held: Mini PEKKA already defending right (went down 0.0 s ago); one defender per push. [defence-budget]
+ 907.6s 0:31 elix 4 | me 1137/633 them 75/1737 | empty,Musketeer,Giant,Arrows | WAIT — held: Mini PEKKA already defending left (went down 3.4 s ago); one defender per push. [defence-budget]
+ 908.0s 0:31 elix 0 | me 1137/633 them 75/1737 | empty,Musketeer,Giant,Arrows | WAIT — No threat. Save elixir (0/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 908.2s 0:31 elix 1 | me 1137/633 them 75/1737 | empty,Musketeer,Giant,Arrows | WAIT — No threat. Save elixir (1/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 908.4s  enemy buildings: (571,290)
+ 908.7s  >> THEIR CYCLE: Giant due (21 plays since); likely hand: Tombstone, Giant, Goblins, Archers
+ 909.6s 0:29 elix 2 | me 1137/633 them 75/1737 | Spear Goblins,Musketeer,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 909.8s  enemy buildings: 
+ 909.8s 0:29 elix 2 | me 1137/633 them 75/1737 | Spear Goblins,Musketeer,Giant,Arrows | PLAY Spear Goblins @ 3 tiles beside the attacker, toward the middle — Pull the attacker away from my tower into range of both towers. [kite-centre]
+ 910.4s  >> THEIR CYCLE: Giant due (22 plays since); likely hand: Tombstone, Giant, Goblins, Archers
+ 910.4s 0:29 elix 2 | me 1137/633 them 75/1737 | empty,Musketeer,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 910.8s 0:28 elix 0 | me 1137/633 them 75/1737 | empty,Musketeer,Giant,Arrows | WAIT — Attacker right but 0 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 910.9s 0:28 elix 1 | me 1137/633 them 75/1737 | empty,Musketeer,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 911.5s 0:27 elix 1 | me 1137/633 them 75/1737 | Mini PEKKA,Musketeer,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 911.7s 0:27 elix 1 | me 1137/633 them 75/1737 | Archers,Musketeer,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 912.4s 0:26 elix 2 | me 1137/633 them 75/1737 | Archers,Musketeer,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 913.9s 0:25 elix 3 | me 1137/633 them 75/1737 | Archers,Musketeer,Giant,Arrows | WAIT — Their right push (~1.5 elixir) takes ~0 HP off my tower in the next 10 s: nothing to answer yet; keep the elixir and answer it when it would hurt. [cheap-push]
+ 914.1s 0:25 elix 3 | me 1137/633 them 75/1737 | Archers,Musketeer,Giant,Arrows | WAIT — Their right push (~1.0 elixir) takes ~0 HP off my tower in the next 10 s: nothing to answer yet; keep the elixir and answer it when it would hurt. [cheap-push]
+ 914.5s 0:24 elix 3 | me 1137/633 them 75/1737 | Archers,Musketeer,Giant,Arrows | WAIT — Their right push (~0.3 elixir) takes ~0 HP off my tower in the next 10 s: nothing to answer yet; keep the elixir and answer it when it would hurt. [cheap-push]
+ 914.7s  >> THEIR STYLE: aggression 0.40 (their pushes over the river 7 of 18), push ~4.9 elixir, right lane 64%, defend at bridge 7/9, punish 5/11
+ 914.9s 0:24 elix 3 | me 1137/633 them 75/1737 | Archers,Musketeer,Giant,Arrows | WAIT — Their right push (~0.8 elixir) takes ~0 HP off my tower in the next 10 s: nothing to answer yet; keep the elixir and answer it when it would hurt. [cheap-push]
+ 915.3s 0:24 elix 4 | me 1137/633 them 75/1737 | Archers,Musketeer,Giant,Arrows | WAIT — Their right push (~0.3 elixir) takes ~0 HP off my tower in the next 10 s: nothing to answer yet; keep the elixir and answer it when it would hurt. [cheap-push]
+ 915.6s 0:23 elix 4 | me 1137/633 them 75/1737 | Archers,Musketeer,Giant,Arrows | WAIT — No threat. Save elixir (4/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 915.8s  >> THEIR CYCLE: Giant due (23 plays since); likely hand: Knight, Tombstone, Giant, Goblins
+ 916.1s 0:23 elix 4 | me 1137/633 them 75/1737 | Archers,Musketeer,Giant,Arrows | PLAY Musketeer @ where my left tower and it both hit their attacker on its path (not the spot of my last drops) — Attacker crossing left; answer before it reaches the tower. Musketeer and my tower both hit their attacker where it stops. [defend-ranged]
+ 916.8s  >> THEIR CYCLE: Giant due (24 plays since); likely hand: Knight, Tombstone, Giant, Goblins
+ 916.8s 0:23 elix 5 | me 1137/633 them 75/1737 | Archers,empty,Giant,Arrows | WAIT — No threat. Save elixir (5/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 916.9s  >> THEIR CYCLE: Giant due (24 plays since); likely hand: Knight, Giant, Goblins, Archers
+ 916.9s 0:22 elix 4 | me 1137/633 them 75/1737 | Archers,empty,Giant,Arrows | WAIT — No threat. Save elixir (4/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 917.1s 0:22 elix 1 | me 1137/633 them 75/1737 | Archers,empty,Giant,Arrows | WAIT — No threat. Save elixir (1/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 918.0s 0:21 elix 2 | me 1137/633 them 75/1737 | Archers,Knight,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 919.3s 0:20 elix 3 | me 1137/633 them 75/1737 | Archers,Knight,Giant,Arrows | WAIT — No threat. Save elixir (3/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 920.7s  >> THEIR CYCLE: Giant due (25 plays since); likely hand: Knight, Giant, Goblins, Archers
+ 920.7s 0:18 elix 4 | me 1137/633 them 75/1112 | Archers,Knight,Giant,Arrows | WAIT — No threat. Save elixir (4/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 920.9s  >> THEIR CYCLE: Giant due (25 plays since); likely hand: Knight, Giant, Archers, Fireball
+ 921.7s 0:17 elix 4 | me 137/633 them 75/1010 | Archers,Knight,Giant,Arrows | WAIT — Attacker left but 4 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 922.0s 0:17 elix 4 | me 137/633 them 75/959 | Archers,Knight,Giant,Arrows | WAIT — No threat. Save elixir (4/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 922.2s 0:17 elix 5 | me 137/633 them 75/959 | Archers,Knight,Giant,Arrows | WAIT — No threat. Save elixir (5/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 922.9s 0:16 elix 5 | me 137/633 them 75/385 | Archers,Knight,Giant,Arrows | PLAY Knight @ in the left lane, in front of my tower (moved 75 px: not the same spot as my last drops) — Attacker crossing left; Knight is the cheapest troop that can hold it. [defend-knight]
+ 923.6s  >> THEIR CYCLE: Giant due (26 plays since); likely hand: Knight, Giant, Archers, Fireball
+ 923.6s  enemy buildings: (347,210)
+ 923.6s 0:16 elix 3 | me 137/633 them 75/385 | Archers,empty,Giant,Arrows | WAIT — No threat. Save elixir (3/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 923.7s  enemy buildings: 
+ 923.9s 0:15 elix 3 | me 1137/633 them 75/334 | Archers,empty,Giant,Arrows | PLAY Archers @ behind my right tower (moved 45 px: not the same spot as my last drops) — Attacker crossing right; answer before it reaches the tower. [defend-ranged]
+ 924.3s 0:15 elix 3 | me 1137/633 them 75/232 | Archers,empty,Giant,Arrows | WAIT — No threat. Save elixir (3/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 924.7s 0:14 elix 3 | me 1137/633 them 75/232 | Archers,Minions,Giant,Arrows | WAIT — held: Knight already defending left (went down 1.1 s ago); one defender per push. [defence-budget]
+ 924.8s 0:14 elix 3 | me 1137/633 them 75/181 | Archers,Minions,Giant,Arrows | WAIT — held: Knight already defending left (went down 1.2 s ago); one defender per push. [defence-budget]
+ 925.0s 0:14 elix 4 | me 1137/633 them 75/181 | Archers,Minions,Giant,Arrows | WAIT — held: Knight already defending left (went down 1.5 s ago); one defender per push. [defence-budget]
+ 925.2s 0:14 elix 4 | me 1137/633 them 75/181 | Archers,Minions,Giant,Arrows | PLAY Archers @ where my right tower and it both hit their attacker on its path — Attacker crossing right; answer before it reaches the tower. Archers and my tower both hit their attacker where it stops. [value +6.7 vs wait -13.2: defend right: prevents 336 HP (9.2), trade -3.0, survives 0.5, table +0.0, style x1.01] [defend-ranged]
+ 925.8s 0:13 elix 4 | me 1137/633 them 75/181 | Archers,Minions,Giant,Arrows | PLAY Archers @ where my right tower and it both hit their attacker on its path — Attacker crossing right; answer before it reaches the tower. Archers and my tower both hit their attacker where it stops. [defend-ranged]
+ 926.3s 0:13 elix 4 | me 1137/633 them 75/130 | empty,Minions,Giant,Arrows | WAIT — Their left push (~1.5 elixir) takes ~0 HP off my tower in the next 10 s: nothing to answer yet; keep the elixir and answer it when it would hurt. [cheap-push]
+ 926.7s 0:12 elix 2 | me 1137/- them 75/130 | empty,Minions,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 927.3s 0:12 elix 2 | me 1137/- them 75/130 | empty,Minions,Giant,Arrows | WAIT — Attacker left but 2 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 927.4s 0:11 elix 2 | me 1137/633 them 75/130 | Mini PEKKA,Minions,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for Mini PEKKA; wait and let the tower work. [defend-wait]
+ 927.6s 0:11 elix 2 | me 1137/633 them 75/130 | Archers,Minions,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 928.1s 0:11 elix 3 | me 1137/633 them 75/130 | Mini PEKKA,Minions,Giant,Arrows | WAIT — Their right push (~1.5 elixir) takes ~0 HP off my tower in the next 10 s: nothing to answer yet; keep the elixir and answer it when it would hurt. [cheap-push]
+ 928.2s  >> THEIR CYCLE: Giant due (27 plays since); likely hand: Knight, Tombstone, Giant, Archers
+ 928.2s 0:11 elix 3 | me 1137/633 them 75/130 | Mini PEKKA,Minions,Giant,Arrows | WAIT — Their left push (~1.5 elixir) takes ~0 HP off my tower in the next 10 s: nothing to answer yet; keep the elixir and answer it when it would hurt. [cheap-push]
+ 928.6s 0:10 elix 3 | me 1137/633 them 75/130 | Mini PEKKA,Minions,Giant,Arrows | WAIT — Their right push (~3.0 elixir) takes ~0 HP off my tower in the next 10 s: nothing to answer yet; keep the elixir and answer it when it would hurt. [cheap-push]
+ 928.8s  >> THEIR CYCLE: Giant due (28 plays since); likely hand: Knight, Tombstone, Giant, Archers
+ 929.1s 0:10 elix 4 | me 1137/633 them 75/130 | Mini PEKKA,Minions,Giant,Arrows | PLAY Arrows @ 2 rows ahead of the 3 troops walking down the right lane — 3 small troops bunched; lead the spell 2 tiles for the lag. [arrows-lead]
+ 930.3s  >> KNOWN DECK: 5 earlier matches with these cards also had Archers, Fireball
+ 930.3s  >> THEIR DECK (5/8): Giant, Tombstone, Knight, Goblins, Minions; win condition Giant; holding Mini PEKKA for their Giant
+ 930.8s 0:08 elix 1 | me 1137/633 them 75/130 | empty,Minions,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 931.9s 0:07 elix 2 | me 1137/633 them 75/130 | Spear Goblins,Minions,Giant,Arrows | PLAY Spear Goblins @ where my right tower and it both hit their Minions on its path — Minions coming right: Spear Goblins counters it ([mechanics Dec 20] Three spears hit air from range 5; 2 for 3. Ours L4 vs their L6 Minions: win with 2 of 3 left.; trade positive). Spear Goblins and my tower both hit their Minions where it stops. [defend-counter]
+ 932.6s 0:07 elix 2 | me 1137/633 them 75/130 | empty,Minions,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 932.9s -:-- elix 0 | me 1137/- them 75/130 | empty,Minions,Giant,Arrows | WAIT — Attacker right but 0 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 933.5s 0:05 elix 1 | me 1137/- them 75/130 | empty,Minions,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 933.7s  >> THEIR CYCLE: Giant due (29 plays since); likely hand: Knight, Tombstone, Giant, Goblins
+ 934.4s 0:05 elix 1 | me 1137/633 them 75/130 | Musketeer,Minions,Giant,Arrows | WAIT — Attacker left but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 934.6s 0:04 elix 1 | me 1137/633 them 75/130 | Musketeer,Minions,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 934.8s  >> THEIR STYLE: aggression 0.41 (their pushes over the river 8 of 20), push ~6.0 elixir, right lane 56%, defend at bridge 8/11, punish 5/12
+ 934.8s 0:04 elix 2 | me 1137/633 them 75/130 | Musketeer,Minions,Giant,Arrows | WAIT — Attacker right but 2 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 935.7s  >> THEIR CYCLE: Giant due (30 plays since); likely hand: Knight, Tombstone, Giant, Goblins
+ 936.3s 0:03 elix 3 | me 1137/633 them 75/130 | Musketeer,Minions,Giant,Arrows | PLAY Minions @ behind my right tower — Attacker crossing right; answer before it reaches the tower. [defend-ranged]
+ 936.8s  >> THEIR CYCLE: Giant due (31 plays since); likely hand: Knight, Tombstone, Giant, Goblins
+ 936.8s 0:02 elix 3 | me 1137/633 them 75/130 | Musketeer,empty,Giant,Arrows | WAIT — Attacker right but 3 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 937.0s 0:02 elix 0 | me 1137/633 them 75/130 | Musketeer,empty,Giant,Arrows | WAIT — Attacker right but 0 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 937.6s 0:01 elix 1 | me 1137/633 them 75/130 | Musketeer,empty,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 938.0s 0:01 elix 1 | me 1137/633 them 75/130 | Musketeer,Knight,Giant,Arrows | WAIT — Attacker right but 1 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 938.3s  >> THEIR CYCLE: Giant due (32 plays since); likely hand: Knight, Tombstone, Minions, Giant
+ 938.7s 2:00 elix 1 | me 1137/633 them 75/130 | Musketeer,Knight,Giant,Arrows | WAIT — Attacker left but 1 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 938.9s 2:00 elix 2 | me 1137/633 them 75/130 | Musketeer,Knight,Giant,Arrows | WAIT — Attacker left but 2 elixir is not enough for Knight; wait and let the tower work. [defend-wait]
+ 939.7s  enemy buildings: (381,258)
+ 940.0s  enemy buildings: 
+ 940.2s  >> THEIR CYCLE: Giant due (33 plays since); likely hand: Knight, Tombstone, Minions, Giant
+ 940.2s 1:59 elix 2 | me 1137/633 them 75/130 | Musketeer,Knight,Giant,Arrows | WAIT — No threat. Save elixir (2/10) so the next push can be met; attack only with elixir left to defend. [save]
+ 940.6s 1:58 elix 3 | me 1137/633 them 75/130 | Musketeer,Knight,Giant,Arrows | PLAY Arrows @ 2 rows ahead of the 5 troops walking down the left lane — 5 small troops bunched; lead the spell 2 tiles for the lag. [arrows-lead]
+ 940.9s  >> THEIR CYCLE: Giant due (34 plays since); likely hand: Knight, Tombstone, Minions, Giant
+ 940.9s 1:58 elix 3 | me 1137/633 them 75/130 | Musketeer,Knight,Giant,Arrows | PLAY Arrows @ 2 rows ahead of the 4 troops walking down the left lane — 4 small troops bunched; lead the spell 2 tiles for the lag. [arrows-lead]
+ 941.1s 1:58 elix 3 | me 1137/633 them 75/130 | Musketeer,Knight,Giant,Arrows | PLAY Arrows @ 2 rows ahead of the 4 troops walking down the left lane — 4 small troops bunched; lead the spell 2 tiles for the lag. [arrows-lead]
+ 941.3s  >> THEIR CYCLE: Giant just played: away for ~2 plays; likely hand: Knight, Tombstone, Minions, Goblins
+ 942.3s  enemy buildings: (347,210)
+ 942.3s 1:57 elix 1 | me 1137/633 them 75/130 | Musketeer,empty,Giant,Arrows | WAIT — Attacker left but 1 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 943.0s  enemy buildings: 
+ 943.1s 1:56 elix 2 | me 1137/633 them 75/130 | Musketeer,Archers,Giant,Arrows | WAIT — Attacker left but 2 elixir is not enough for a defender; wait and let the tower work. [defend-wait]
+ 944.4s  >> THEIR CYCLE: Giant maybe back (3 plays since); likely hand: Knight, Tombstone, Minions, Goblins
+ 944.6s 1:54 elix 3 | me 1137/633 them 75/79 | Musketeer,Archers,Giant,Arrows | PLAY Arrows @ on the 6 troops parked in the left lane — 6 small troops bunched and not moving: one Arrows kills them all (3 elixir for more). [arrows-locked]
+ 945.1s 1:54 elix 3 | me 1137/633 them 75/79 | Musketeer,Archers,Giant,Arrows | PLAY Archers @ at the right bridge, with my push (moved 45 px: not the same spot as my last drops) — Race: my push takes their right tower (79 HP) in ~5.8 s, theirs takes my left tower in ~11.8 s; crowns 0-0 -> 1-0 (overtime: the first tower wins). Archers speeds mine. [race-push]
+ 945.3s 1:54 elix 3 | me 1137/633 them 75/79 | Musketeer,Archers,Giant,Arrows | PLAY Archers @ at the right bridge, with my push (moved 45 px: not the same spot as my last drops) — Race: my push takes their right tower (79 HP) in ~5.8 s, theirs takes my left tower in ~11.5 s; crowns 0-0 -> 1-0 (overtime: the first tower wins). Archers speeds mine. [race-push]
+ 945.5s  >> THEIR CYCLE: Giant due (4 plays since); likely hand: Knight, Tombstone, Giant, Minions

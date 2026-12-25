@@ -1,0 +1,231 @@
+{
+ "about": "How troops interact: targeting, lock-on, charges, stuns, ranges, deploy, death damage. Per-card numbers live in data/card-mechanics.json (2023 data; S90 changes in meta.json).",
+ "built": "2026-12-20",
+ "by": "strategy research agent (web, public pages only; facts reworded)",
+ "grid": "X 0-18 from the left wall, Y 0-32 from MY back wall (data/arena-tactics.md). Left-lane numbers; right lane X -> 18 - X.",
+ "confidence": "high = 2+ sources or numbers that match data/card-mechanics.json; medium = one good source; low = sources disagree or unverified",
+ "levels": "numbers quoted from guides are Level 11 unless noted; our bot plays ~L3-5 cards vs ~L6 enemies (outbox/2026-12-20-card-mechanics.md)",
+ "rules": [
+  {
+   "id": "building-targeters",
+   "rule": "Hog Rider, Giant, Golem, Balloon, Royal Hogs, Battle Ram, Ram Rider (rider hits troops), Royal Giant, Electro Giant, Goblin Giant, Elixir Golem, Wall Breakers, Lava Hound go for the nearest building and ignore troops (except where noted).",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-hog-cycle-deck",
+    "https://trophycoach.com/guides/giant-guide",
+    "https://trophycoach.com/guides/how-to-counter-royal-hogs-deck",
+    "https://trophycoach.com/guides/how-to-counter-balloon-deck",
+    "data/card-mechanics.json (ours, from RoyaleAPI cr-api-data)"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "lock-on",
+   "rule": "Once an attacker has locked on your tower, a building dropped later does NOT pull it (Hog, Battle Ram, Balloon). X-Bow keeps its target until it dies or is interrupted.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-hog-cycle-deck",
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck",
+    "https://trophycoach.com/guides/how-to-counter-balloon-deck",
+    "https://trophycoach.com/guides/how-to-counter-xbow-deck"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "pull-range",
+   "rule": "A building only pulls if the attacker sees it before your tower: place it inside the attacker's sight (Giant sight 7.5, Battle Ram 6.5) and closer than the tower. Our computed best tiles per attacker: card-mechanics.json derived.pulls and pull_latest_drop_Y.",
+   "sources": [
+    "https://trophycoach.com/guides/giant-guide",
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck",
+    "data/card-mechanics.json (ours, from RoyaleAPI cr-api-data)"
+   ],
+   "confidence": "high",
+   "numbers": {
+    "giant_sight": 7.5,
+    "battle_ram_sight": 6.5
+   }
+  },
+  {
+   "id": "river-jumpers",
+   "rule": "Hog Rider, Royal Hogs and Ram Rider jump the river anywhere; Battle Ram, Prince, Dark Prince, Giant walk over a bridge.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-royal-hogs-deck",
+    "data/arena-tactics.json (ours)"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "charges",
+   "rule": "Prince doubles its next hit after 2.5 tiles unstopped (783 L11); Dark Prince after 3 tiles (532 splash) and has a 240 shield; Battle Ram/Ram Rider charge; a stun or a troop in the path resets the charge.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-prince-dark-prince-double-prince-decks",
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck"
+   ],
+   "confidence": "high",
+   "numbers": {
+    "prince_charge_tiles": 2.5,
+    "dark_prince_charge_tiles": 3.0
+   }
+  },
+  {
+   "id": "stun-reset",
+   "rule": "Zap and Electro Wizard stun 0.5 s; Zap, Electro Wizard, Electro Spirit, Ice Spirit reset Inferno Tower/Inferno Dragon ramps and charges. Reset an Inferno at its top step; stun a Ram as its charge starts. The Log does not reset Inferno.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck",
+    "https://trophycoach.com/guides/how-to-counter-logbait-deck",
+    "https://trophycoach.com/guides/how-to-play-beatdown-decks",
+    "https://trophycoach.com/guides/how-to-counter-prince-dark-prince-double-prince-decks"
+   ],
+   "confidence": "high",
+   "numbers": {
+    "stun_s": 0.5
+   }
+  },
+  {
+   "id": "inferno-ramp",
+   "rule": "Inferno Tower steps up every ~1.5 s to 847 per tick at L11; Lightning resets but does not kill it (1,057 vs 1,748 HP).",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-play-beatdown-decks",
+    "https://trophycoach.com/guides/how-to-counter-hog-cycle-deck"
+   ],
+   "confidence": "high",
+   "numbers": {
+    "top_tick_L11": 847,
+    "step_s": 1.5
+   }
+  },
+  {
+   "id": "mega-knight-jump",
+   "rule": "Mega Knight jumps at ground targets 3.5-5 tiles away (~2x damage), walks inside 3.5; deploy splash hits what is under it; splash radius 1.3.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-mega-knight-deck"
+   ],
+   "confidence": "high",
+   "numbers": {
+    "jump_min": 3.5,
+    "jump_max": 5.0,
+    "splash_r": 1.3,
+    "deploy_s": 1.0
+   }
+  },
+  {
+   "id": "bandit-dash",
+   "rule": "Bandit dashes at targets 3.5-6 tiles away for 389 (L11) and cannot be hit while dashing.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck"
+   ],
+   "confidence": "high",
+   "numbers": {
+    "dash_min": 3.5,
+    "dash_max": 6
+   }
+  },
+  {
+   "id": "death-damage",
+   "rule": "Balloon drops a 240 bomb on death (L11); Golem's death damage wipes swarms; Giant Skeleton's bomb clears pushes; Elixir Golem splits and gives the defender elixir.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-balloon-deck",
+    "https://trophycoach.com/guides/how-to-counter-beatdown-decks",
+    "https://games.gg/clash-royale/guides/best-clash-royale-decks-top-meta-decks-full-card-lists/",
+    "https://trophycoach.com/guides/elixir-management-mastery-guide"
+   ],
+   "confidence": "high",
+   "numbers": {
+    "balloon_death_L11": 240
+   }
+  },
+  {
+   "id": "knockback",
+   "rule": "Evo Battle Ram knocks troops back 2 tiles while charging; Evo Cannon barrage knocks back (0.75 s delay); The Log and Fireball push small troops back.",
+   "sources": [
+    "https://trophycoach.com/guides/evolution-tier-list-december-2026",
+    "https://trophycoach.com/guides/clash-royale-fight-the-holiday-spirit-season-90-guide"
+   ],
+   "confidence": "medium",
+   "numbers": {
+    "evo_ram_knockback_tiles": 2
+   }
+  },
+  {
+   "id": "deploy-times",
+   "rule": "Most troops take ~1 s to deploy (Mega Knight 1 s); X-Bow 3.5 s (act during it); Goblin Barrel goblins hit 0.3 s after landing. Exact per-card deploy_s is in card-mechanics.json units[].deploy_s.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-mega-knight-deck",
+    "https://trophycoach.com/guides/how-to-counter-xbow-deck",
+    "https://trophycoach.com/guides/how-to-counter-logbait-deck",
+    "data/card-mechanics.json (ours, from RoyaleAPI cr-api-data)"
+   ],
+   "confidence": "high",
+   "numbers": {
+    "xbow_deploy_s": 3.5,
+    "barrel_first_hit_s": 0.3
+   }
+  },
+  {
+   "id": "tornado",
+   "rule": "Tornado radius 5.5 tiles, ~2 s pull; cannot move buildings; drags troops onto the King to wake it.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-hog-cycle-deck",
+    "https://trophycoach.com/guides/how-to-counter-xbow-deck",
+    "https://trophycoach.com/guides/how-to-counter-balloon-deck"
+   ],
+   "confidence": "high",
+   "numbers": {
+    "radius": 5.5
+   }
+  },
+  {
+   "id": "spell-radii",
+   "rule": "Rocket radius 2; Freeze radius 3, 3.5 s; Arrows a 4-tile circle (3 volleys); Fireball ~2.5; Vines/Void 2.5; Goblin Curse 3.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-logbait-deck",
+    "https://trophycoach.com/guides/how-to-counter-balloon-deck",
+    "data/card-mechanics.json (ours, from RoyaleAPI cr-api-data)",
+    "https://www.pockettactics.com/clash-royale/cards"
+   ],
+   "confidence": "medium",
+   "numbers": {
+    "rocket": 2,
+    "freeze": 3,
+    "freeze_s": 3.5,
+    "arrows": 4,
+    "fireball": 2.5
+   }
+  },
+  {
+   "id": "crown-tower-reduction",
+   "rule": "Spells do reduced damage to Crown Towers (Fireball 159, Rocket 342, Lightning 265, Log 35 at L11; Fireball cut 172->159 on Sep 8 2026).",
+   "sources": [
+    "https://trophycoach.com/guides/spell-cycling-strategy-guide"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "air-ground",
+   "rule": "Mega Knight, P.E.K.K.A, Valkyrie, Giant Skeleton, Golem, X-Bow, Mortar, Cannoneer tower troop cannot hit air.",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-mega-knight-deck",
+    "https://trophycoach.com/guides/how-to-counter-xbow-deck",
+    "https://trophycoach.com/tools/tower-troop-compare"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "cycle",
+   "rule": "A played card returns after 4 more plays; Hero/Champion abilities are once per deployment (Boss Bandit excepted).",
+   "sources": [
+    "https://trophycoach.com/guides/elixir-management-mastery-guide",
+    "https://trophycoach.com/tools/meta-tracker/goblinstein"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "retarget-general",
+   "rule": "Ground troops attack the nearest target they can see; when that target dies they pick the next nearest. Pulling = giving them a nearer target before they lock on. (General mechanic; the exact retarget rules were not on the pages read.)",
+   "sources": [
+    "https://trophycoach.com/guides/how-to-counter-hog-cycle-deck",
+    "https://trophycoach.com/guides/how-to-counter-bridge-spam-deck",
+    "data/arena-tactics.json (ours)"
+   ],
+   "confidence": "medium"
+  }
+ ]
+}

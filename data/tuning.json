@@ -1,0 +1,18 @@
+{
+ "accounts": {
+  "account-a": {
+   "reserveDelta": 1,
+   "slowDrag": false,
+   "knobs": {}
+  },
+  "account-c": {
+   "reserveDelta": 1,
+   "slowDrag": false,
+   "knobs": {}
+  }
+ },
+ "pins": {
+  "reserveDelta": 1,
+  "_why": "review Dec 20 2026 B7: 60% wins at +1 (101-68) vs 41% at 0; auto-tune flipped it 52 times on noise. Isidro: \"Yes, start in that order (Recommended)\"."
+ }
+}

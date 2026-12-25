@@ -1,0 +1,159 @@
+{
+ "about": "Tower troops, Princess and King Tower numbers, and King activation.",
+ "built": "2026-12-20",
+ "by": "strategy research agent (web, public pages only; facts reworded)",
+ "grid": "X 0-18 from the left wall, Y 0-32 from MY back wall (data/arena-tactics.md). Left-lane numbers; right lane X -> 18 - X.",
+ "confidence": "high = 2+ sources or numbers that match data/card-mechanics.json; medium = one good source; low = sources disagree or unverified",
+ "levels": "numbers quoted from guides are Level 11 unless noted; our bot plays ~L3-5 cards vs ~L6 enemies (outbox/2026-12-20-card-mechanics.md)",
+ "princess_tower_by_level": {
+  "from_level": 1,
+  "hp": [
+   1400,
+   1512,
+   1624,
+   1750,
+   1890,
+   2030,
+   2184,
+   2352,
+   2534,
+   2786,
+   3052,
+   3346,
+   3668,
+   4032,
+   4424,
+   4858
+  ],
+  "damage": [
+   50,
+   54,
+   58,
+   62,
+   67,
+   72,
+   78,
+   84,
+   90,
+   99,
+   109,
+   119,
+   131,
+   144,
+   158,
+   174
+  ],
+  "source": "data/card-mechanics.json (ours, from RoyaleAPI cr-api-data)",
+  "note": "our logs read full tower HP exactly on these values (outbox/2026-12-20-card-mechanics.md)",
+  "l16_note": "L16 HP 4858 and King 7728 read in our Ultimate Champion replays; L16 damage 174 is one ~10% step (est); data/card-overrides.json levels"
+ },
+ "king_tower_by_level": {
+  "from_level": 1,
+  "hp": [
+   2400,
+   2568,
+   2736,
+   2904,
+   3096,
+   3312,
+   3528,
+   3768,
+   4008,
+   4392,
+   4824,
+   5304,
+   5832,
+   6408,
+   7032,
+   7728
+  ],
+  "source": "data/card-mechanics.json (ours, from RoyaleAPI cr-api-data)"
+ },
+ "geometry": {
+  "princess": {
+   "tile": [
+    [
+     3.5,
+     6.5
+    ],
+    [
+     14.5,
+     6.5
+    ]
+   ],
+   "range": 7.5,
+   "hit_speed": 0.8,
+   "radius": 1.0
+  },
+  "king": {
+   "tile": [
+    9.0,
+    3.0
+   ],
+   "range": 7.0,
+   "hit_speed": 1.0,
+   "radius": 1.4
+  }
+ },
+ "tower_troops": [
+  {
+   "name": "Tower Princess",
+   "hp": 3052,
+   "damage": 109,
+   "hit_speed_s": 0.8,
+   "range": 7.5,
+   "targets": "air+ground",
+   "ability": "none, the baseline",
+   "damage_note": "L11, as princess_tower_by_level.damage[L11]; was 84 (the L8 value), fixed Dec 20 2026 (review A4)"
+  },
+  {
+   "name": "Cannoneer",
+   "hp": 2680,
+   "damage": 252,
+   "hit_speed_s": 2.5,
+   "range": 7.0,
+   "targets": "ground only",
+   "ability": "big single shots; cannot hit Balloon/Lava Hound/Minions; weak vs swarms",
+   "play_against": "air win conditions and swarms"
+  },
+  {
+   "name": "Dagger Duchess",
+   "hp": 2730,
+   "damage": 64,
+   "hit_speed_s": 0.6,
+   "range": 7.0,
+   "targets": "air+ground",
+   "ability": "stores daggers (up to 8, ~1 per 0.9 s) while idle and bursts them on the next target",
+   "play_against": "send a cheap troop first to empty the stack, then the real push"
+  },
+  {
+   "name": "Royal Chef",
+   "hp": 2870,
+   "damage": 76,
+   "hit_speed_s": 1.1,
+   "range": 7.0,
+   "targets": "air+ground",
+   "ability": "cooks pancakes that raise a nearby friendly troop one level; halved cook speed since Dec 8 (first level-up 13 s, was 7)"
+  }
+ ],
+ "tower_troop_note": "trophycoach says \"about Level 14\" but its Tower Princess HP (3,052) is our L11 value, and other sites give Cannoneer 2,616 HP / Duchess 3,204 HP at L11: treat these as rough (confidence low). Unlock levels not checked.",
+ "tower_troop_sources": [
+  "https://trophycoach.com/tools/tower-troop-compare",
+  "https://mobilematters.gg/guides/clash-royale/tower-troops-listed"
+ ],
+ "king_activation": {
+  "rules": [
+   "The King Tower sleeps until it takes damage or one of its own Princess Towers falls.",
+   "Wake YOUR King: pull an attacker so it hits the King (a cheap troop touching the King corner), or Tornado an attacker over it; an awake King shoots for the rest of the match (third tower).",
+   "Never wake THEIR King while both their Princess Towers stand: no spells that overlap it, no Log up the middle.",
+   "Losing a Princess Tower wakes the King on that side automatically."
+  ],
+  "our_geometry": "data/card-mechanics.json derived.king_activation_zone_tiles; data/arena-tactics.json king-activation-bait, tornado-king-activation, no-waking-their-king",
+  "sources": [
+   "data/arena-tactics.json (ours)",
+   "https://trophycoach.com/guides/how-to-counter-hog-cycle-deck",
+   "https://trophycoach.com/guides/how-to-counter-balloon-deck"
+  ],
+  "confidence": "medium"
+ }
+}

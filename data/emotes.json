@@ -1,0 +1,16 @@
+{
+  "_note": "Reference px (964x1448 frame), measured on the live emote panel Dec 19 2026. The panel covers the card hand, so an emote is always the bubble tap then one pick (which closes it).",
+  "bubble": [182, 1200],
+  "slots": {
+    "hello": [350, 1214],
+    "wellplayed": [548, 1214],
+    "wow": [742, 1214],
+    "thanks": [350, 1286],
+    "gg": [548, 1286],
+    "oops": [742, 1286],
+    "happy": [304, 948],
+    "angry": [434, 948],
+    "cry": [564, 948],
+    "laugh": [696, 948]
+  }
+}

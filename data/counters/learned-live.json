@@ -1,0 +1,147 @@
+{
+ "Archers": {
+  "air": false,
+  "counters": [
+   {
+    "card": "Arrows",
+    "spot": "on_top",
+    "why": "Learned from losses: in hand and affordable in 25 lost tower moments vs Archers, and the bot waited. Play it sooner. (kills both archers in one cast)",
+    "elixir_trade": "even"
+   },
+   {
+    "card": "Knight",
+    "spot": "path",
+    "why": "Learned from losses: in hand and affordable in 19 lost tower moments vs Archers, and the bot waited. Play it sooner. (tanks and kills them one by one)",
+    "elixir_trade": "even"
+   }
+  ],
+  "avoid": [
+   {
+    "card": "Minions",
+    "why": "Learned from losses: played against Archers in 19 lost tower moments and the tower still lost a big chunk."
+   }
+  ],
+  "notes": "learned from losses (tools/learn-counters.py)"
+ },
+ "Bats": {
+  "air": true,
+  "counters": [
+   {
+    "card": "Arrows",
+    "spot": "on_top",
+    "why": "Learned from losses: in hand and affordable in 18 lost tower moments vs Bats, and the bot waited. Play it sooner. (Wide splash guarantees the kill)",
+    "elixir_trade": "negative"
+   }
+  ],
+  "avoid": [],
+  "notes": "learned from losses (tools/learn-counters.py)"
+ },
+ "Giant": {
+  "air": false,
+  "counters": [
+   {
+    "card": "Mini P.E.K.K.A",
+    "spot": "path",
+    "why": "Learned from losses: in hand and affordable in 32 lost tower moments vs Giant, and the bot waited. Play it sooner. (Huge hits kill the Giant fast and survive)",
+    "elixir_trade": "positive"
+   }
+  ],
+  "avoid": [
+   {
+    "card": "Archers",
+    "why": "Learned from losses: played against Giant in 15 lost tower moments and the tower still lost a big chunk."
+   },
+   {
+    "card": "Knight",
+    "why": "Learned from losses: played against Giant in 14 lost tower moments and the tower still lost a big chunk."
+   }
+  ],
+  "notes": "learned from losses (tools/learn-counters.py)"
+ },
+ "Goblins": {
+  "air": false,
+  "counters": [
+   {
+    "card": "Arrows",
+    "spot": "on_top",
+    "why": "Learned from losses: in hand and affordable in 85 lost tower moments vs Goblins, and the bot waited. Play it sooner. (sure kill, a little overspent)",
+    "elixir_trade": "negative"
+   },
+   {
+    "card": "The Log",
+    "spot": "on_top",
+    "why": "Learned from losses: in hand and affordable in 7 lost tower moments vs Goblins, and the bot waited. Play it sooner. (kills all four in one roll)",
+    "elixir_trade": "even"
+   }
+  ],
+  "avoid": [
+   {
+    "card": "Musketeer",
+    "why": "Learned from losses: played against Goblins in 46 lost tower moments and the tower still lost a big chunk."
+   },
+   {
+    "card": "Knight",
+    "why": "Learned from losses: played against Goblins in 31 lost tower moments and the tower still lost a big chunk."
+   }
+  ],
+  "notes": "learned from losses (tools/learn-counters.py)"
+ },
+ "Knight": {
+  "air": false,
+  "counters": [
+   {
+    "card": "Mini P.E.K.K.A",
+    "spot": "path",
+    "why": "Learned from losses: in hand and affordable in 14 lost tower moments vs Knight, and the bot waited. Play it sooner. (Kills him in a few hits and survives)",
+    "elixir_trade": "even"
+   },
+   {
+    "card": "Musketeer",
+    "spot": "behind_tower",
+    "why": "Learned from losses: in hand and affordable in 14 lost tower moments vs Knight, and the bot waited. Play it sooner. (Shoots him from range with tower help)",
+    "elixir_trade": "even"
+   }
+  ],
+  "avoid": [],
+  "notes": "learned from losses (tools/learn-counters.py)"
+ },
+ "Minions": {
+  "air": true,
+  "counters": [
+   {
+    "card": "Arrows",
+    "spot": "on_top",
+    "why": "Learned from losses: in hand and affordable in 6 lost tower moments vs Minions, and the bot waited. Play it sooner. (Kills all three minions for 3 elixir)",
+    "elixir_trade": "even"
+   }
+  ],
+  "avoid": [],
+  "notes": "learned from losses (tools/learn-counters.py)"
+ },
+ "Musketeer": {
+  "air": false,
+  "counters": [
+   {
+    "card": "Mini P.E.K.K.A",
+    "spot": "path",
+    "why": "Learned from losses: in hand and affordable in 6 lost tower moments vs Musketeer, and the bot waited. Play it sooner. (One hit kills it at equal level)",
+    "elixir_trade": "even"
+   }
+  ],
+  "avoid": [],
+  "notes": "learned from losses (tools/learn-counters.py)"
+ },
+ "Spear Goblins": {
+  "air": false,
+  "counters": [
+   {
+    "card": "Arrows",
+    "spot": "on_top",
+    "why": "Learned from losses: in hand and affordable in 7 lost tower moments vs Spear Goblins, and the bot waited. Play it sooner. (sure kill, small overspend)",
+    "elixir_trade": "negative"
+   }
+  ],
+  "avoid": [],
+  "notes": "learned from losses (tools/learn-counters.py)"
+ }
+}
