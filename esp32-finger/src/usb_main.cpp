@@ -81,6 +81,24 @@ static String ayuHost() { char n[32]; pet_setupSsid(n, sizeof n); String h(n); h
 // USB serial is started by hand (ARDUINO_USB_CDC_ON_BOOT=0): the mouse has to be added before USB starts,
 // or the host never sees it. Flashing over the cable then needs download mode (hold BOOT, tap RESET);
 // normal updates go over Wi-Fi.
+// Bluetooth (Dec 23 2026, the ESP32-S3 boards): when a paired phone is connected the pointer goes to it over Bluetooth,
+// otherwise over the cable as before. Commands can also come over Bluetooth (src/ble/ble_link.h); a board with a key
+// takes only signed ones there too, like over Wi-Fi.
+//   BLE?         state (off | wait | pair | link | yes), name, how often the phone listens, phones remembered
+//   BLE forget   USB serial only: forget every paired phone
+//   PET?         what the pet's board sees: chips, touch, power key, frame times (README "Dec 23 2026" names each field)
+//   PETSW        a scripted page swipe there and back (PET? then shows slide=frames,average ms,slowest ms)
+//   PETTAP x y [ms]            USB serial only: a finger on the board's own screen at x,y (screen pixels) for ms (70)
+//   PETDRAG x1 y1 x2 y2 ms     USB serial only: a finger dragged across the board's own screen
+#ifdef FINGER_BLE
+#include "ble/ble_link.h"
+static inline bool bleOn() { return blelink::ready(); }
+static const char* bleWord() { static const char* w[] = {"off", "wait", "pair", "link", "yes"}; return w[blelink::state()]; }
+#else
+static inline bool bleOn() { return false; }
+namespace blelink { inline void abs(int16_t, int16_t) {} inline void rel(uint8_t, int8_t, int8_t) {} inline void flush() {} }
+#endif
+
 #if !ARDUINO_USB_CDC_ON_BOOT
 static USBCDC USBSerial;
 #define Serial USBSerial
@@ -198,14 +216,19 @@ static void keyCmd(const String& v, String rest) {
   { uint8_t m[8] = {0}, o[32]; fa_hmac_sha256(auth.key, m, sizeof m, o); }
   reply("OK KEY set");
 }
-static void absAt(long x, long y) { ax = constrain(x, 0, 32767); ay = constrain(y, 0, 32767); Abs->at(ax, ay); delay(1); }
+static void absAt(long x, long y) { ax = constrain(x, 0, 32767); ay = constrain(y, 0, 32767); if (bleOn()) blelink::abs(ax, ay); else Abs->at(ax, ay); delay(1); }
+static uint8_t btnNow = 0;                    // the button as we last set it
 static void press(bool d) {
-  pressedAt = d ? max(1UL, millis()) : 0;
-  if (Abs) { Abs->rel(d ? 1 : 0, 0, 0); }
-  else { if (d) Rel->press(MOUSE_LEFT); else Rel->release(MOUSE_LEFT); }
+  pressedAt = d ? max(1UL, millis()) : 0; btnNow = d ? 1 : 0;
+  bool ble = bleOn();
+  if (ble) blelink::rel(btnNow, 0, 0);
+  if (!ble || !d) {                           // a press goes to one link; a release goes to both, so neither can stay down
+    if (Abs) { Abs->rel(d ? 1 : 0, 0, 0); }
+    else { if (d) Rel->press(MOUSE_LEFT); else Rel->release(MOUSE_LEFT); }
+  }
   delay(2);
 }
-static void relStep(int8_t x, int8_t y) { Rel->move(x, y, 0); delay(stepMs); }
+static void relStep(int8_t x, int8_t y) { if (bleOn()) blelink::rel(btnNow, x, y); else Rel->move(x, y, 0); delay(stepMs); }
 static void moveBy(long dx, long dy) {
   while (dx != 0 || dy != 0) {
     int8_t sx = (int8_t)constrain(dx, -chunk, chunk), sy = (int8_t)constrain(dy, -chunk, chunk);
@@ -240,6 +263,18 @@ static void runOne(String l) {
   String v = (sp < 0 ? l : l.substring(0, sp)); v.toUpperCase();
   String rest = (sp < 0 ? String("") : l.substring(sp + 1)); rest.trim();
   if (v == "KEY" || v == "KEY?") { keyCmd(v, rest); return; }
+#ifdef FINGER_BLE
+  if (v == "BLE?" || v == "BLE") {
+    rest.toLowerCase();
+    if (rest == "forget") {
+      if (!fromUsb) { reply("ERR BLE forget: USB serial only"); return; }
+      blelink::forget(); reply("OK BLE forgot every phone"); return;
+    }
+    if (rest.length()) { reply("ERR BLE? | BLE forget"); return; }
+    char n[32]; pet_setupSsid(n, sizeof n);
+    reply(String("OK BLE ") + bleWord() + " name=" + n + " every=" + String(blelink::intervalMs()) + "ms phones=" + String(blelink::bonds()) + " heap=" + String(ESP.getFreeHeap())); return;
+  }
+#endif
   if (v == "LED") {
     ledOn = rest != "0" && rest != "off"; prefs.putBool("led", ledOn);
     reply(ledOn ? "OK LED on" : "OK LED off"); return;
@@ -257,9 +292,22 @@ static void runOne(String l) {
     int j = i; while (j < (int)rest.length() && rest[j] != ' ') j++;
     a[n++] = rest.substring(i, j).toInt(); i = j;
   }
+#ifdef IOSAYUDANTE
+  // Clash Pilot: what the board's own page says (PILOT?), what the app tells it (PILOT state=...), and the gate: until
+  // a finger accepts the warning on the board's screen, and while Stop is pressed there, nothing that moves or presses
+  // the phone's pointer runs. U (release) always runs, so a press can never be left down.
+  if (v == "PILOT" || v == "PILOT?") { char b[220]; pet_setTapInfo(settleMs, holdMs, stepMs, Abs != nullptr); pet_pilot(v == "PILOT?" ? "" : rest.c_str(), fromUsb, b, sizeof b); reply(b); return; }
+  if (v == "A" || v == "AT" || v == "AD" || v == "RM" || v == "M" || v == "H" || v == "T" || v == "G" || v == "D" || v == "C") {
+    const int gate = pet_pilotGate();
+    if (gate) { pet_pilotRefused(); reply(gate == 1 ? "ERR ban-warning: accept on the board" : "ERR stopped: press Start on the board"); return; } }
+#endif
   if (v == "P") {
     String w = WiFi.isConnected() ? WiFi.localIP().toString() + " net=" + WiFi.SSID() + " rssi=" + String(WiFi.RSSI()) : String("no-wifi");
-    reply(String(auth.keyed ? "OK finger 4 usb " : "OK finger 3 usb ") + (Abs ? "abs " : "rel ") + w + " up=" + String(millis() / 1000) + " n=" + String(nCmds) + (USB ? " host=yes" : " host=no")); return; }
+    reply(String(auth.keyed ? "OK finger 4 usb " : "OK finger 3 usb ") + (Abs ? "abs " : "rel ") + w + " up=" + String(millis() / 1000) + " n=" + String(nCmds) + (USB ? " host=yes" : " host=no")
+#ifdef FINGER_BLE
+          + " ble=" + bleWord()
+#endif
+          ); return; }
   else if (v == "R")  { storeExactFloor(); reply("OK R (restarting)"); Serial.flush(); delay(300); ESP.restart(); return; }
   else if (v == "A")  { if (!needAbs()) return; if (n < 2) { reply("ERR A x y"); return; } absAt(a[0], a[1]); }
   else if (v == "AT") { if (!needAbs()) return; if (n < 2) { reply("ERR AT x y"); return; } absAt(a[0], a[1]); delay(settleMs); press(true); delay(holdMs); press(false); }
@@ -268,7 +316,7 @@ static void runOne(String l) {
   // RM dx dy: a plain relative nudge through the absolute board's second report (Dec 20 2026 test: does iOS still move
   // the pointer for ordinary mouse motion when it ignores the absolute reports?)
   else if (v == "RM" && Abs) { if (n < 2) { reply("ERR RM dx dy"); return; }
-    long dx = a[0], dy = a[1]; while (dx || dy) { int8_t sx = (int8_t)constrain(dx, -8, 8), sy = (int8_t)constrain(dy, -8, 8); Abs->rel(0, sx, sy); dx -= sx; dy -= sy; delay(4); } }
+    long dx = a[0], dy = a[1]; while (dx || dy) { int8_t sx = (int8_t)constrain(dx, -8, 8), sy = (int8_t)constrain(dy, -8, 8); if (bleOn()) blelink::rel(btnNow, sx, sy); else Abs->rel(0, sx, sy); dx -= sx; dy -= sy; delay(4); } }
   else if (v == "M")  { if (!needRel()) return; if (n < 2) { reply("ERR M dx dy"); return; } moveBy(a[0], a[1]); }
   else if (v == "K")  { if (n < 1) { reply("ERR K n"); return; } chunk = constrain(a[0], 1, 127); }
   else if (v == "S")  { if (n < 1) { reply("ERR S stepms"); return; } stepMs = constrain(a[0], 1, 50); }
@@ -280,7 +328,22 @@ static void runOne(String l) {
   else if (v == "U")  press(false);
   else if (v == "C")  { press(true); delay(40); press(false); }
   else if (v == "W")  delay(constrain(a[0], 0, 2000));
+#ifdef IOSAYUDANTE
+  else if (v == "PET?") { char b[640]; pet_debug(b, sizeof b); reply(b); return; }
+  // the settings a person may change (name, language, sound, light, 12/24 h clock, background): from the app over
+  // Wi-Fi or Bluetooth, or the cable. "CFG?" reads them, "CFG key=value" changes one.
+  else if (v == "CFG" || v == "CFG?") { char b[260]; pet_cfg(v == "CFG?" ? "" : rest.c_str(), b, sizeof b); reply(b); return; }
+  // a finger that is not there, for driving and timing the screens from the Mac. USB serial only: what the screen asks
+  // a person to accept must not be answerable from the phone or the network.
+  else if (v == "PETTAP" || v == "PETDRAG") {
+    if (!fromUsb) { reply("ERR " + v + ": USB serial only"); return; }
+    if (v == "PETTAP") { if (n < 2) { reply("ERR PETTAP x y [ms]"); return; } pet_demoTouch(a[0], a[1], a[0], a[1], n > 2 ? a[2] : 70); }
+    else { if (n < 5) { reply("ERR PETDRAG x1 y1 x2 y2 ms"); return; } pet_demoTouch(a[0], a[1], a[2], a[3], a[4]); }
+    reply("OK " + l); return; }
+  else if (v == "PETSW") { pet_demoSwipe(); reply("OK"); return; }   // a scripted page swipe, to time swipe frames without a finger   // what the pet's board sees (chips, touch, power key)
+#endif
   else { reply("ERR unknown " + l); return; }
+  if (bleOn()) blelink::flush();               // the last position of this command is on its way before we say OK
   nCmds++; blueUntil = millis() + 60;
   if (v == "AT" || v == "AD" || v == "T" || v == "G" || v == "C" || v == "D") lastTouch = millis();
 #ifdef IOSAYUDANTE
@@ -614,8 +677,26 @@ static String netSwitch(int i, const char* label) {
     "</button> <span style='color:#888'>(tap to switch " + (on ? "off" : "on") + ")</span></form>";
 }
 
+#ifdef IOSAYUDANTE
+// The Clash Pilot app looks for a board called "clash-finger.local" and for nothing else, so it never found a board
+// that only answers as "iosayudante-xxxx.local" (found Dec 25 2026, Isidro: "board still doesnt work with clash
+// pilot?"). So this board answers to that name too, unless another board on the network already has it.
+#include <mdns.h>
+static void aliasName() {
+  mdns_delegate_hostname_remove("clash-finger");
+  if (WiFi.getMode() != WIFI_STA || !WiFi.isConnected()) return;
+  esp_ip4_addr_t other;
+  if (mdns_query_a("clash-finger", 700, &other) == ESP_OK && other.addr != (uint32_t)WiFi.localIP()) return;
+  mdns_ip_addr_t a; memset(&a, 0, sizeof a);
+  a.addr.type = ESP_IPADDR_TYPE_V4; a.addr.u_addr.ip4.addr = (uint32_t)WiFi.localIP();
+  mdns_delegate_hostname_add("clash-finger", &a);
+}
+#else
+static void aliasName() {}
+#endif
+
 static void startCommands() {
-  MDNS.begin(HOST_NAME);
+  MDNS.begin(HOST_NAME); aliasName();
   web.on("/wifi", HTTP_GET, []() {
     web.send(200, "text/html",
       "<meta name=viewport content='width=device-width'><body style='font-family:-apple-system,sans-serif;padding:20px;background:#0e0f13;color:#eee'>"
@@ -747,6 +828,9 @@ void setup() {
 #ifdef IOSAYUDANTE
   USB.PID(0x81F4); USB.productName("iosayudante"); USB.begin();
   { char mac[24]; pet_macString(mac, sizeof mac); Serial.printf("iosayudante %s MAC %s\n", IOSAYUDANTE_VERSION, mac); }
+#ifdef FINGER_BLE
+  { char n[32]; pet_setupSsid(n, sizeof n); if (!blelink::begin(n)) Serial.println("Bluetooth is off (it did not start); the cable and Wi-Fi work as before"); }
+#endif
 #else
   USB.PID(0x81F3); USB.productName("Clash Finger 2"); USB.begin();
 #endif
@@ -805,7 +889,7 @@ void loop() {
     if (WiFi.getMode() == WIFI_STA && !WiFi.isConnected()) {
       if (!downSince) downSince = millis();
       if (millis() - downSince > 3000) {
-        if (joinSaved(6000)) { MDNS.end(); MDNS.begin(HOST_NAME); MDNS.addService("http", "tcp", 80); udp.stop(); udp.begin(4210); }
+        if (joinSaved(6000)) { MDNS.end(); MDNS.begin(HOST_NAME); aliasName(); MDNS.addService("http", "tcp", 80); udp.stop(); udp.begin(4210); }
         downSince = 0;
       }
     } else downSince = 0;
@@ -826,6 +910,24 @@ void loop() {
   web.handleClient();
 #ifdef IOSAYUDANTE
   updTick();
+  { static int was = -1; const int g = pet_pilotGate();                              // Stop (or the warning) just closed the gate: let go of the phone
+    if (g != was) { if (g && pressedAt) press(false); was = g; }
+    static unsigned long at = 0; if (millis() - at > 500) { at = millis(); pet_setTapInfo(settleMs, holdMs, stepMs, Abs != nullptr); } }
+#endif
+#ifdef FINGER_BLE
+  blelink::tick();
+  { static uint32_t shown = 0xFFFFFFFFu; uint32_t c = blelink::passkey();        // pairing: Zumbi holds up the code
+    if (c != shown) { shown = c; char s[8] = ""; if (c != 0xFFFFFFFFu) snprintf(s, sizeof s, "%06u", (unsigned)c); pet_setPairCode(s); }
+    static bool was = false; bool r = blelink::ready();
+    if (r != was) { was = r; pet_setBle(r); if (!r && pressedAt) press(false); Serial.println(r ? "BLE: a paired phone is connected" : "BLE: the phone is gone"); } }
+  { static int st = -1, ph = -1; static unsigned long at = 0;                      // what the Settings page says about Bluetooth
+    if (millis() - at > 1000) { at = millis(); int s1 = blelink::state(), p1 = blelink::bonds(); if (s1 != st || p1 != ph) { st = s1; ph = p1; pet_setBleInfo(s1, p1); } } }
+  { char b[512];                                                                   // commands a paired phone wrote
+    while (blelink::readLine(b, sizeof b)) {
+      lastNetCmd = max(1UL, millis());
+      runNet(b, strlen(b)); blelink::reply(lastReply);
+      if (auth.wantRefresh()) storeFloor(auth.floorFor());
+    } }
 #endif
   if (WiFi.isConnected() && strlen(OTA_PASS) > 0) ArduinoOTA.handle();
   int len = udp.parsePacket();

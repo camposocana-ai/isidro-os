@@ -19,7 +19,7 @@ nunca lo uses en una cuenta que no estés dispuesto a perder. Lo usas bajo tu pr
 
 | Folder | What it is |
 |---|---|
-| `esp32-finger/` | The board firmware (PlatformIO, ESP32-S2 and ESP32-S3). See its own README for boards, flashing and commands. |
+| `esp32-finger/` | The board firmware, Isidro OS 1.6.0 (PlatformIO, ESP32-S2 and ESP32-S3, including the Waveshare 1.8" touch AMOLED board with Bluetooth). See its own README for boards, flashing and commands; pictures of every screen are in `esp32-finger/preview/`. |
 | `iphone-bot/` | Clash Pilot, the iPhone app that reads the screen and sends taps to the board. |
 | `Sources/` | The game logic (reading the screen, choosing plays) and the Mac control app. |
 | `data/` | Game logic data: card facts, counters, strategy and tuning. |
@@ -38,7 +38,7 @@ nunca lo uses en una cuenta que no estés dispuesto a perder. Lo usas bajo tu pr
 
 ## Board updates
 
-Signed update files for the boards are published on this repository's Releases page. The board checks the signature
+Signed update files for the boards will be published on this repository's Releases page (none yet). The board checks the signature
 before it installs anything and keeps the previous version to fall back to.
 
 ## Not affiliated
